@@ -6,89 +6,171 @@
 <title>Hassan Mobile &amp; Repairing Centre — Your Phone, Fixed Right | Faisalabad</title>
 <meta name="description" content="Sample website for Hassan Mobile &amp; Repairing Centre, 1023-C, Faisalabad. Call +92 300 0144400.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--p:#3730a3;--pd:#1e1b4b;--a:#fbbf24}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+:root{--navy:#0b0e1e;--navy2:#12172e;--card:#151b36;--indigo:#4f46e5;--cyan:#22d3ee;--amber:#fbbf24;--tx:#eef1ff;--mut:#9aa3c7;--line:#262d4d;--wa:#25D366}
 html{scroll-behavior:smooth}
-body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--navy);line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
-.banner b{color:#fde68a}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
-.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
-.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
-.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+.banner{background:#1e1b4b;color:#c7d2fe;text-align:center;font-size:13.5px;padding:9px 12px;letter-spacing:.3px}
+.banner b{color:var(--amber)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,14,30,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--indigo),var(--cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;font-family:'Space Grotesk',sans-serif;flex:none}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;line-height:1.15}
+.brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:14px;font-weight:500;color:var(--mut)}
 .nav nav a{text-decoration:none}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--p);color:#fff}
-.btn-w{background:#25D366;color:#fff}
-.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav nav a:hover{color:var(--cyan)}
+.btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.5)}
+.btn-ind{background:var(--indigo);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{border-color:var(--cyan);color:var(--cyan);background:transparent}
 .nav .btn{padding:9px 16px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
-.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
-.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
-section{padding:56px 0}
-h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
-.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card h3{font-size:19px;margin-bottom:6px}
-.card p{color:var(--mut);font-size:15px}
-.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
-.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
-.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
-.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about p{max-width:720px;color:var(--mut);font-size:17px}
-.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
-.tick{display:flex;gap:10px;align-items:flex-start}
-.tick b{color:var(--p);font-size:18px}
-.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-.contact-card h2{color:#fff}
-.contact-card p{opacity:.92}
-.kv{margin:16px 0;font-size:16px}
-.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
-.contact-card .btn{margin-top:8px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-summary{font-weight:600;cursor:pointer;font-size:16px}
-details p{color:var(--mut);margin-top:8px;font-size:15px}
-footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
-footer b{color:#fff}
-footer .fine{opacity:.75;font-size:13px;margin-top:8px}
-@media(max-width:720px){
-  .nav nav{display:none}
-  .contact-card{grid-template-columns:1fr}
-  section{padding:40px 0}
-  .hero{padding:48px 0 40px}
-}
-/* --- Classic styling + light animations (4 Dec 2026) --- */
-/* Classic touch: a short gold rule under every section heading */
-h2{position:relative;padding-bottom:12px}
-h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
-/* Hero entrance — bold and quick */
+/* hero — split with circuit glow */
+.hero{position:relative;padding:64px 0 60px;overflow:hidden;background:radial-gradient(700px 380px at 85% 10%,rgba(79,70,229,.35),transparent 65%),radial-gradient(500px 300px at 5% 90%,rgba(34,211,238,.14),transparent 60%),var(--navy)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,255,.06) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-block;background:rgba(79,70,229,.25);border:1px solid rgba(129,140,248,.5);color:#c7d2fe;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(36px,5.5vw,56px);line-height:1.06;margin:20px 0 14px;font-weight:700}
+.hero h1 span{background:linear-gradient(90deg,var(--cyan),#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:17.5px;color:var(--mut);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.chip{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;color:#dbe2ff}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:20px;width:100%;height:440px;object-fit:cover;border:1px solid var(--line);box-shadow:0 24px 48px rgba(0,0,0,.5)}
+.hero-badge{position:absolute;right:16px;top:16px;background:rgba(11,14,30,.9);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13.5px;font-weight:700;color:var(--cyan);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.hero h1{animation:fadeUp .6s ease both}
-.hero .lead{animation:fadeUp .6s .1s ease both}
-.hero .cta{animation:fadeUp .6s .2s ease both}
-.hero .chips{animation:fadeUp .6s .3s ease both}
-/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.hero .eyebrow{animation:fadeUp .5s ease both}
+.hero h1{animation:fadeUp .5s .08s ease both}
+.hero .lead{animation:fadeUp .5s .16s ease both}
+.hero .cta{animation:fadeUp .5s .24s ease both}
+.hero .hero-chips{animation:fadeUp .5s .32s ease both}
+.hero-photo{animation:fadeUp .6s .2s ease both}
+/* sections */
+section{padding:62px 0}
+.kicker{color:var(--cyan);font-weight:800;font-size:13px;letter-spacing:2.5px;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.12;margin:10px 0 12px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:32px}
+/* repair grid — tech cards with price bar */
+.repair-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rep{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.rep:hover{transform:translateY(-6px);border-color:var(--cyan);box-shadow:0 18px 36px rgba(0,0,0,.45)}
+.rep img{width:100%;height:160px;object-fit:cover}
+.rep .rb{padding:20px 22px}
+.rep h3{font-size:18.5px}
+.rep p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.rep .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.rep .fee{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;color:var(--cyan)}
+.sample-tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--amber);background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.4);border-radius:999px;padding:2px 9px}
+.rep .mini{font-size:13px;font-weight:700;color:var(--cyan);text-decoration:none}
+.note{background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.35);border-radius:12px;padding:14px 18px;font-size:14.5px;color:#fde68a;margin-top:22px}
+/* how it works — horizontal timeline */
+.how{background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;transition:transform .22s ease,border-color .22s ease}
+.step:hover{transform:translateY(-5px);border-color:var(--indigo)}
+.step .num{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;color:var(--indigo);line-height:1}
+.step h3{font-size:19px;margin:12px 0 6px}
+.step p{color:var(--mut);font-size:15px}
+.step .arr{position:absolute;top:34px;right:22px;color:var(--cyan);font-size:22px;font-weight:700}
+/* accessories banner */
+.acc-banner{position:relative;border-radius:18px;overflow:hidden}
+.acc-banner img{width:100%;height:280px;object-fit:cover}
+.acc-banner .acc-in{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,14,30,.92) 0%,rgba(11,14,30,.35) 70%);display:flex;align-items:center;padding:30px}
+.acc-banner span{font-family:'Space Grotesk',sans-serif;font-size:clamp(19px,3vw,26px);font-weight:700;color:#fff}
+/* about */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:center}
+.about-grid p{color:var(--mut);font-size:16.5px}
+.ticks{margin-top:24px;display:grid;gap:12px}
+.tick{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .2s ease,border-color .2s ease}
+.tick:hover{transform:translateX(4px);border-color:var(--cyan)}
+.tick b{color:var(--cyan);font-size:19px;line-height:1.2}
+.tick strong{display:block;font-size:16px}
+.tick span{color:var(--mut);font-size:14.5px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.contact-card{background:linear-gradient(135deg,#1e1b4b,#12172e);border:1px solid var(--line);border-radius:22px;padding:34px 30px}
+.contact-card h2{color:#fff}
+.contact-card p{color:#c7d2fe}
+.kv{margin:16px 0;font-size:16px}
+.kv b{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cyan)}
+.kv a{color:#fff;text-decoration:none}
+.contact-card .btn{display:block;text-align:center;margin-top:12px}
+.contact-card .btn:first-child{margin-top:8px}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:16.5px;font-family:'Space Grotesk',sans-serif}
+details p{color:var(--mut);margin-top:8px;font-size:15px}
+/* footer */
+footer{background:#070912;color:#8b93b8;padding:34px 0;font-size:14px}
+footer b{color:#fff}
+footer .fine{opacity:.8;font-size:13px;margin-top:8px}
+/* scroll reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 .rv.in{opacity:1;transform:none}
-/* Bold hover: cards lift, buttons rise */
-.card{transition:transform .22s ease,box-shadow .22s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
-.btn{transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
-.tick b{display:inline-block;transition:transform .2s ease}
-.tick:hover b{transform:scale(1.25)}
+
+/* --- POLISH PASS (4 Dec 2026): marquee, stats, stagger, sheen, progress --- */
+
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav nav a:hover::after{transform:scaleX(1)}
+
+
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:135%}
+
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:#22d3ee;z-index:99}
+
+
+.marquee{overflow:hidden;padding:12px 0;white-space:nowrap;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:15px;background:linear-gradient(90deg,#4f46e5,#312e81);color:#fff}
+.marquee span{display:inline-block;padding-left:100%;animation:mq 24s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+
+
+.stats{background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 0;text-align:center}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,5vw,48px);font-weight:900;color:var(--cyan);line-height:1}
+.stat span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.stats-grid{grid-template-columns:1fr;gap:10px;padding:22px 0}}
+
+
+.hero-photo img{animation:heroSettle 9s ease-out both}
+@keyframes heroSettle{from{transform:scale(1.07)}to{transform:scale(1)}}
+
+
+.rep img{transition:transform .35s ease}
+.rep:hover img{transform:scale(1.06)}
+.rep:hover{box-shadow:0 18px 36px rgba(34,211,238,.18)}
+.repair-grid .rep:nth-child(2){transition-delay:.06s}
+.repair-grid .rep:nth-child(3){transition-delay:.12s}
+.repair-grid .rep:nth-child(4){transition-delay:.18s}
+.repair-grid .rep:nth-child(5){transition-delay:.24s}
+.repair-grid .rep:nth-child(6){transition-delay:.3s}
+.flow .step:nth-child(2){transition-delay:.1s}
+.flow .step:nth-child(3){transition-delay:.2s}
+
+
+@media(max-width:780px){
+  .nav nav{display:none}
+  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .repair-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  #about .ticks{grid-template-columns:1fr!important}
+  .hero-photo img{height:320px}
+  section{padding:46px 0}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -97,76 +179,121 @@ h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);bor
 <header><div class="nav">
 <div class="logo">HM</div>
 <div class="brand">Hassan Mobile &amp; Repairing Centre<small>Mobile Shop &amp; Repairing &middot; Faisalabad</small></div>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-p" href="tel:+923000144400">Call Now</a>
+<nav><a href="#repairs">Repairs</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-ind" href="tel:+923000144400">Call Now</a>
 </div></header>
-<section class="hero"><div class="wrap">
+
+<section class="hero"><div class="wrap hero-grid">
+<div>
 <span class="eyebrow">Mobile Shop &amp; Repairing</span>
-<h1>Your Phone, Fixed Right — Same Day</h1>
+<h1>Your Phone,<br><span>Fixed Right</span><br>— Same Day</h1>
 <p class="lead">Hassan Mobile &amp; Repairing Centre in Faisalabad — mobile repairing, accessories and software services, daily from 9 AM to 11 PM.</p>
 <div class="cta">
-<a class="btn btn-w" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">&#128172; WhatsApp Us</a>
-<a class="btn btn-o" style="background:#fff" href="tel:+923000144400">&#9742; +92 300 0144400</a>
+<a class="btn btn-wa" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">&#128172; WhatsApp Us</a>
+<a class="btn btn-line" href="tel:+923000144400">&#9742; +92 300 0144400</a>
 </div>
-<div class="chips">
+<div class="hero-chips">
 <span class="chip">&#9200; Daily 9 AM – 11 PM</span>
 <span class="chip">&#9873; 1023-C, Faisalabad</span>
+<span class="chip">&#10003; Checkup first — charges told in advance</span>
+</div>
+</div>
+<div class="hero-photo">
+<img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1000&q=70" alt="Mobile phone being repaired">
+<div class="hero-badge">Same-day repairs — ask on WhatsApp</div>
 </div>
 </div></section>
-<div class="strip">Screen Repair &amp;#10022; Battery &amp;#10022; Software &amp;#10022; Accessories</div>
-<section id="services"><div class="wrap">
-<h2>Repair &amp; Accessories</h2>
-<p class="sub">Expert mobile repairing and genuine accessories — sample charges below. Final charges depend on your phone model and problem.</p>
-<div class="grid">
-<div class="card rv"><h3>Screen Replacement (Sample)</h3><p>Broken or cracked screen replaced with care.</p><div class="price">Rs. 2,500<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Battery Replacement (Sample)</h3><p>New battery for phones that drain too fast.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Charging Port Repair (Sample)</h3><p>Charging problems fixed — port cleaning and replacement.</p><div class="price">Rs. 1,000<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Software &amp; Unlocking (Sample)</h3><p>Software updates, flashing and unlocking.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Water Damage Repair (Sample)</h3><p>Water-damaged phones checked and repaired.</p><div class="price">Rs. 2,000<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Mobile Accessories</h3><p>Covers, protectors, chargers, handsfree and more.</p><div class="price" style="font-size:15px">Price on call</div></div>
+
+<div class="marquee"><span>Screen Repair &nbsp;&#10022;&nbsp; Battery &nbsp;&#10022;&nbsp; Software &nbsp;&#10022;&nbsp; Accessories &nbsp;&#10022;&nbsp; Screen Repair &nbsp;&#10022;&nbsp; Battery &nbsp;&#10022;&nbsp; Software &nbsp;&#10022;&nbsp; Accessories &nbsp;&#10022;&nbsp;</span></div>
+<div class="stats"><div class="wrap stats-grid">
+<div class="stat rv"><b><span class="count" data-count="6">0</span></b><span>Repair &amp; accessory options</span></div>
+<div class="stat rv"><b><span class="count" data-count="3">0</span></b><span>Simple steps — checkup first</span></div>
+<div class="stat rv"><b><span class="count" data-count="9">0</span> AM</b><span>Open daily, till 11 PM</span></div>
+</div></div>
+<section id="repairs"><div class="wrap">
+<span class="kicker rv">Repair &amp; Accessories</span>
+<h2 class="rv">Expert Repairs, Fair Charges</h2>
+<p class="sub rv">Expert mobile repairing and genuine accessories — sample charges below. Final charges depend on your phone model and problem.</p>
+<div class="repair-grid">
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=900&q=70" alt="Phone screen repair" loading="lazy"><div class="rb"><h3>Screen Replacement</h3><p>Broken or cracked screen replaced with care.</p><div class="price-row"><span class="fee">Rs. 2,500 <span class="sample-tag">SAMPLE</span></span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=900&q=70" alt="Phone battery replacement" loading="lazy"><div class="rb"><h3>Battery Replacement</h3><p>New battery for phones that drain too fast.</p><div class="price-row"><span class="fee">Rs. 1,500 <span class="sample-tag">SAMPLE</span></span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=900&q=70" alt="Charging port repair" loading="lazy"><div class="rb"><h3>Charging Port Repair</h3><p>Charging problems fixed — port cleaning and replacement.</p><div class="price-row"><span class="fee">Rs. 1,000 <span class="sample-tag">SAMPLE</span></span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="Software and unlocking services" loading="lazy"><div class="rb"><h3>Software &amp; Unlocking</h3><p>Software updates, flashing and unlocking.</p><div class="price-row"><span class="fee">Rs. 800 <span class="sample-tag">SAMPLE</span></span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1596558450268-9c27524ba856?auto=format&fit=crop&w=900&q=70" alt="Water damage phone repair" loading="lazy"><div class="rb"><h3>Water Damage Repair</h3><p>Water-damaged phones checked and repaired.</p><div class="price-row"><span class="fee">Rs. 2,000 <span class="sample-tag">SAMPLE</span></span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
+<article class="rep rv"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=70" alt="Mobile accessories" loading="lazy"><div class="rb"><h3>Mobile Accessories</h3><p>Covers, protectors, chargers, handsfree and more.</p><div class="price-row"><span class="fee" style="font-size:16px">Price on call</span><a class="mini" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">Ask &rarr;</a></div></div></article>
 </div>
 <div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Hassan Mobile &amp; Repairing Centre&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
-<section class="about" id="about"><div class="wrap">
-<h2>About Hassan Mobile &amp; Repairing Centre</h2>
-<p>Hassan Mobile &amp; Repairing Centre is located at 1023-C, Faisalabad, open daily from 9 AM to 11 PM. Bring your phone for a checkup — the problem and charges are explained before any repair begins.</p>
-<div class="ticks">
-<div class="tick rv"><b>&#10003;</b><div><strong>Checkup First</strong><br><span style="color:var(--mut)">Your phone is checked and the fault explained before repair.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Fair Charges</strong><br><span style="color:var(--mut)">Charges told in advance — no hidden costs.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>All Brands</strong><br><span style="color:var(--mut)">Repairing and accessories for all common mobile brands.</span></div></div>
+
+<section class="how" id="how"><div class="wrap">
+<span class="kicker rv">How It Works</span>
+<h2 class="rv">Checkup First — No Surprises</h2>
+<p class="sub rv">Bring your phone for a checkup — the problem and charges are explained before any repair begins.</p>
+<div class="flow">
+<div class="step rv"><span class="arr">&rarr;</span><div class="num">01</div><h3>Bring Your Phone</h3><p>Bring your phone to the shop at 1023-C, Faisalabad — open daily from 9 AM to 11 PM.</p></div>
+<div class="step rv"><span class="arr">&rarr;</span><div class="num">02</div><h3>Checkup &amp; Charges</h3><p>Your phone is checked and the fault explained. Charges are told in advance — no hidden costs.</p></div>
+<div class="step rv"><div class="num">03</div><h3>Repair Begins</h3><p>Once you agree, the repair begins. Many repairs are done the same day.</p></div>
 </div>
 </div></section>
-<section id="visit"><div class="wrap">
-<div class="contact-card rv">
-<div>
-<h2>Visit Us / Contact</h2>
-<p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
-<div class="kv"><b>Phone</b><a href="tel:+923000144400" style="color:#fff">+92 300 0144400</a></div>
+
+<section><div class="wrap">
+<span class="kicker rv">Accessories</span>
+<h2 class="rv">Everything For Your Phone</h2>
+<p class="sub rv">Covers, protectors, chargers, handsfree and more — repairing and accessories for all common mobile brands.</p>
+<div class="acc-banner rv"><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=70" alt="Mobile accessories" loading="lazy"><div class="acc-in"><span>Covers &nbsp;&middot;&nbsp; Protectors &nbsp;&middot;&nbsp; Chargers &nbsp;&middot;&nbsp; Handsfree &amp; More</span></div></div>
+</div></section>
+
+<section style="background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)" id="about"><div class="wrap">
+<div class="rv">
+<span class="kicker">About The Shop</span>
+<h2>About Hassan Mobile &amp; Repairing Centre</h2>
+<p style="max-width:720px">Hassan Mobile &amp; Repairing Centre is located at 1023-C, Faisalabad, open daily from 9 AM to 11 PM. Bring your phone for a checkup — the problem and charges are explained before any repair begins.</p>
+<div class="ticks" style="grid-template-columns:repeat(3,1fr)">
+<div class="tick"><b>&#10003;</b><div><strong>Checkup First</strong><span>Your phone is checked and the fault explained before repair.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Fair Charges</strong><span>Charges told in advance — no hidden costs.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>All Brands</strong><span>Repairing and accessories for all common mobile brands.</span></div></div>
+</div>
+</div>
+</div></section>
+
+<section id="visit"><div class="wrap contact-grid">
+<div class="rv">
+<span class="kicker">Visit Us / Contact</span>
+<h2>Phone Needs Fixing?</h2>
+<p style="color:var(--mut)">Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
+<div class="kv"><b>Phone</b><a href="tel:+923000144400">+92 300 0144400</a></div>
 <div class="kv"><b>Address</b>1023-C, Faisalabad</div>
 <div class="kv"><b>Timings</b>Daily 9 AM – 11 PM</div>
 </div>
-<div>
-<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">&#128172; Chat on WhatsApp</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923000144400">&#9742; Book by Call</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Hassan%20Mobile%20%26%20Repairing%20Centre%2C%201023-C%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
-</div>
+<div class="contact-card rv">
+<h2>Contact Us</h2>
+<p>Send your phone model and problem on WhatsApp for an estimate.</p>
+<a class="btn btn-wa" href="https://wa.me/923000144400?text=Hello%20Hassan%20Mobile%2C%20my%20phone%20needs%20repairing.%20Please%20share%20the%20repair%20charges.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-ind" href="tel:+923000144400">&#9742; Book by Call</a>
+<a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Hassan%20Mobile%20%26%20Repairing%20Centre%2C%201023-C%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
 </div>
 </div></section>
+
 <section id="faq"><div class="wrap">
-<h2>Common Questions</h2>
-<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+<span class="kicker rv">FAQ</span>
+<h2 class="rv">Common Questions</h2>
+<p class="sub rv">Quick answers — for anything else, just call or WhatsApp.</p>
 <details class="rv"><summary>How long does a repair take?</summary><p>It depends on the problem — many repairs are done the same day. Ask on WhatsApp for your model.</p></details>
 <details class="rv"><summary>How much will my repair cost?</summary><p>Charges depend on your phone model and the fault. Send your model and problem on WhatsApp for an estimate.</p></details>
 <details class="rv"><summary>Are the charges on this page final?</summary><p>No — these are sample charges. Final charges are confirmed after checking your phone.</p></details>
 </div></section>
+
 <footer><div class="wrap">
 <b>Hassan Mobile &amp; Repairing Centre</b> &middot; 1023-C, Faisalabad &middot; +92 300 0144400
 <div class="fine">This is a sample website prepared for Hassan Mobile &amp; Repairing Centre — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
 <script>
-// Light scroll reveal — no libraries, ~10 lines
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+// Light scroll reveal — no libraries
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.count,n=0;var iv=setInterval(function(){n++;el.textContent=n;if(n>=t)clearInterval(iv);},120);cio.unobserve(el);});},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el);});})();
 </script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<script>(function(){var p=document.createElement('div');p.className='progress';document.body.appendChild(p);function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?h.scrollTop/m*100:0)+'%';}addEventListener('scroll',u,{passive:true});u();})();</script>
 </body>
 </html>

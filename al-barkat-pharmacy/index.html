@@ -6,89 +6,165 @@
 <title>Al Barkat Pharmacy — Medicines You Can Trust | Faisalabad</title>
 <meta name="description" content="Sample website for Al Barkat Pharmacy, Plot 1026, Faisalabad. Call +92 300 7652417.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--p:#0f766e;--pd:#134e4a;--a:#fbbf24}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+:root{--teal:#0f766e;--teal-d:#134e4a;--teal-soft:#e6f4f2;--bg:#f7faf9;--card:#ffffff;--tx:#10201e;--mut:#51655f;--line:#dbe7e4;--amber:#b45309;--wa:#25D366}
 html{scroll-behavior:smooth}
-body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.65}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces',serif}
+.banner{background:var(--teal-d);color:#d7efeb;text-align:center;font-size:13.5px;padding:9px 12px;letter-spacing:.3px}
 .banner b{color:#fde68a}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
-.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
-.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
-.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.logo{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;font-family:'Fraunces',serif;flex:none}
+.brand{font-family:'Fraunces',serif;font-weight:700;font-size:20px;line-height:1.15}
+.brand small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:14px;font-weight:600;color:var(--mut)}
 .nav nav a{text-decoration:none}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--p);color:#fff}
-.btn-w{background:#25D366;color:#fff}
-.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav nav a:hover{color:var(--teal)}
+.btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,118,110,.18)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{border-color:var(--teal);color:var(--teal);background:#fff}
 .nav .btn{padding:9px 16px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
-.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
-.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
-section{padding:56px 0}
-h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
-.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card h3{font-size:19px;margin-bottom:6px}
-.card p{color:var(--mut);font-size:15px}
-.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
-.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
-.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
-.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about p{max-width:720px;color:var(--mut);font-size:17px}
-.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
-.tick{display:flex;gap:10px;align-items:flex-start}
-.tick b{color:var(--p);font-size:18px}
-.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-.contact-card h2{color:#fff}
-.contact-card p{opacity:.92}
-.kv{margin:16px 0;font-size:16px}
-.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
-.contact-card .btn{margin-top:8px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-summary{font-weight:600;cursor:pointer;font-size:16px}
-details p{color:var(--mut);margin-top:8px;font-size:15px}
-footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
-footer b{color:#fff}
-footer .fine{opacity:.75;font-size:13px;margin-top:8px}
-@media(max-width:720px){
-  .nav nav{display:none}
-  .contact-card{grid-template-columns:1fr}
-  section{padding:40px 0}
-  .hero{padding:48px 0 40px}
-}
-/* --- Classic styling + light animations (4 Dec 2026) --- */
-/* Classic touch: a short gold rule under every section heading */
-h2{position:relative;padding-bottom:12px}
-h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
-/* Hero entrance — bold and quick */
+/* hero — split layout */
+.hero{background:linear-gradient(180deg,#eef7f5 0%,var(--bg) 100%);padding:60px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--teal);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.5px}
+.eyebrow i{width:9px;height:9px;border-radius:50%;background:#22c55e;display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}55%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+.hero h1{font-size:clamp(36px,5.5vw,54px);line-height:1.1;margin:20px 0 14px;font-weight:700}
+.hero h1 em{color:var(--teal);font-style:normal}
+.hero p.lead{font-size:17.5px;color:var(--mut);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px}
+.trust div{font-size:14px;color:var(--mut)}
+.trust b{display:block;font-size:22px;color:var(--teal);font-family:'Fraunces',serif}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:24px;width:100%;height:460px;object-fit:cover;box-shadow:0 24px 48px rgba(15,118,110,.18)}
+.hero-card{position:absolute;left:-18px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;box-shadow:0 14px 30px rgba(16,32,30,.14);max-width:270px;animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.hero-card b{color:var(--teal);font-size:15px}
+.hero-card p{font-size:13.5px;color:var(--mut);margin-top:4px}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.hero h1{animation:fadeUp .6s ease both}
-.hero .lead{animation:fadeUp .6s .1s ease both}
-.hero .cta{animation:fadeUp .6s .2s ease both}
-.hero .chips{animation:fadeUp .6s .3s ease both}
-/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.hero .eyebrow{animation:fadeUp .5s ease both}
+.hero h1{animation:fadeUp .5s .08s ease both}
+.hero .lead{animation:fadeUp .5s .16s ease both}
+.hero .cta{animation:fadeUp .5s .24s ease both}
+.hero .trust{animation:fadeUp .5s .32s ease both}
+.hero-photo{animation:fadeUp .6s .2s ease both}
+/* sections */
+section{padding:62px 0}
+.kicker{color:var(--teal);font-weight:800;font-size:13px;letter-spacing:2.5px;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.15;margin:10px 0 12px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:32px}
+/* how it works — 3 steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;position:relative;transition:transform .22s ease,box-shadow .22s ease}
+.step:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(15,118,110,.12)}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:20px;font-weight:700;margin-bottom:16px}
+.step h3{font-size:20px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;margin-bottom:6px}
+.step p{color:var(--mut);font-size:15px}
+.step .btn{margin-top:16px;padding:10px 18px;font-size:14px}
+/* categories — photo cards */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.cat:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(15,118,110,.13)}
+.cat img{width:100%;height:170px;object-fit:cover}
+.cat .cb{padding:20px 22px}
+.cat h3{font-size:19px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700}
+.cat p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.cat .price{margin-top:12px;font-weight:700;font-size:14.5px;color:var(--teal)}
+/* about split */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:center}
+.about-grid img{border-radius:20px;width:100%;height:400px;object-fit:cover}
+.about-grid p{color:var(--mut);font-size:16.5px}
+.ticks{margin-top:24px;display:grid;gap:12px}
+.tick{display:flex;gap:12px;align-items:flex-start}
+.tick .ck{width:26px;height:26px;flex:none;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;transition:transform .2s ease}
+.tick:hover .ck{transform:scale(1.2)}
+.tick strong{display:block;font-size:16px}
+.tick span{color:var(--mut);font-size:14.5px}
+/* timings strip */
+.timing-strip{background:var(--teal-soft);border:1px solid #bfe3de;border-radius:16px;padding:20px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.timing-strip .clock{font-size:30px}
+.timing-strip b{font-size:16.5px}
+.timing-strip p{color:var(--mut);font-size:14.5px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.contact-card{background:var(--teal-d);color:#fff;border-radius:22px;padding:34px 30px}
+.contact-card h2{color:#fff}
+.contact-card p{color:#cde8e3}
+.kv{margin:16px 0;font-size:16px}
+.kv b{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#7dd3c8}
+.kv a{color:#fff;text-decoration:none}
+.contact-card .btn{display:block;text-align:center;margin-top:12px}
+.contact-card .btn:first-child{margin-top:8px}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:16.5px}
+details p{color:var(--mut);margin-top:8px;font-size:15px}
+/* footer */
+footer{background:var(--teal-d);color:#bcdcd7;padding:34px 0;font-size:14px}
+footer b{color:#fff}
+footer .fine{opacity:.85;font-size:13px;margin-top:8px}
+/* scroll reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 .rv.in{opacity:1;transform:none}
-/* Bold hover: cards lift, buttons rise */
-.card{transition:transform .22s ease,box-shadow .22s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
-.btn{transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
-.tick b{display:inline-block;transition:transform .2s ease}
-.tick:hover b{transform:scale(1.25)}
+
+/* --- POLISH PASS (4 Dec 2026): marquee, stats, stagger, sheen, progress --- */
+
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav nav a:hover::after{transform:scaleX(1)}
+
+
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:135%}
+
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:#0f766e;z-index:99}
+
+
+.marquee{overflow:hidden;padding:12px 0;white-space:nowrap;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:15px;background:var(--teal);color:#fff}
+.marquee span{display:inline-block;padding-left:100%;animation:mq 24s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+
+
+.hero-photo img{animation:heroSettle 9s ease-out both}
+@keyframes heroSettle{from{transform:scale(1.07)}to{transform:scale(1)}}
+
+
+.cat img{transition:transform .35s ease}
+.cat:hover img{transform:scale(1.06)}
+.step .num{transition:background .2s ease,color .2s ease}
+.step:hover .num{background:var(--teal);color:#fff}
+.steps .step:nth-child(2){transition-delay:.08s}
+.steps .step:nth-child(3){transition-delay:.16s}
+.cat-grid .cat:nth-child(2){transition-delay:.06s}
+.cat-grid .cat:nth-child(3){transition-delay:.12s}
+.cat-grid .cat:nth-child(4){transition-delay:.18s}
+.cat-grid .cat:nth-child(5){transition-delay:.24s}
+.cat-grid .cat:nth-child(6){transition-delay:.3s}
+
+
+@media(max-width:780px){
+  .nav nav{display:none}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .steps,.cat-grid{grid-template-columns:1fr}
+  .hero-photo img{height:320px}
+  .hero-card{left:10px}
+  section{padding:46px 0}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -97,76 +173,113 @@ h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);bor
 <header><div class="nav">
 <div class="logo">AB</div>
 <div class="brand">Al Barkat Pharmacy<small>Pharmacy &middot; Faisalabad</small></div>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-p" href="tel:+923007652417">Call Now</a>
+<nav><a href="#how">How It Works</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-teal" href="tel:+923007652417">Call Now</a>
 </div></header>
-<section class="hero"><div class="wrap">
-<span class="eyebrow">Pharmacy</span>
-<h1>Medicines You Can Trust, Close to Home</h1>
+
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow"><i></i> Medicines You Can Trust</span>
+<h1>Medicines You Can Trust, <em>Close to Home</em></h1>
 <p class="lead">Al Barkat Pharmacy in Faisalabad — general medicines, baby care and health essentials. Call or WhatsApp to check availability before you visit.</p>
 <div class="cta">
-<a class="btn btn-w" href="https://wa.me/923007652417?text=Hello%20Al%20Barkat%20Pharmacy%2C%20I%20need%20a%20medicine.%20Please%20confirm%20if%20it%20is%20available.">&#128172; WhatsApp Us</a>
-<a class="btn btn-o" style="background:#fff" href="tel:+923007652417">&#9742; +92 300 7652417</a>
+<a class="btn btn-wa" href="https://wa.me/923007652417?text=Hello%20Al%20Barkat%20Pharmacy%2C%20I%20need%20a%20medicine.%20Please%20confirm%20if%20it%20is%20available.">&#128172; WhatsApp Us</a>
+<a class="btn btn-line" href="tel:+923007652417">&#9742; +92 300 7652417</a>
 </div>
-<div class="chips">
-<span class="chip">&#9200; Call for timings</span>
-<span class="chip">&#9873; Plot 1026, Faisalabad</span>
+<div class="trust">
+<div><b><span class="count" data-count="6">0</span></b>Medicine categories</div>
+<div><b>Plot 1026</b>Faisalabad</div>
+<div><b>Check first</b>Confirm on WhatsApp</div>
+</div>
+</div>
+<div class="hero-photo">
+<img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=1000&q=70" alt="Pharmacy shelves with medicines">
+<div class="hero-card"><b>Check before you come</b><p>Send your medicine name on WhatsApp and we will confirm it is in stock — save a trip.</p></div>
 </div>
 </div></section>
-<div class="strip">General Medicines &amp;#10022; Baby Care &amp;#10022; First Aid &amp;#10022; Health Essentials</div>
-<section id="services"><div class="wrap">
-<h2>What We Keep</h2>
-<p class="sub">Everyday health essentials — call or WhatsApp to confirm availability and price.</p>
-<div class="grid">
-<div class="card rv"><h3>General Medicines</h3><p>Common medicines for fever, pain, cough and daily health needs.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Baby &amp; Mother Care</h3><p>Baby food, diapers and mother-care essentials.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>First Aid Items</h3><p>Bandages, antiseptics and basic first-aid supplies.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Health &amp; Personal Care</h3><p>Vitamins, supplements and personal-care products.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Blood Pressure &amp; Sugar Care</h3><p>Medicines and supplies for BP and sugar patients.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Check Availability</h3><p>Send your prescription or medicine name on WhatsApp — we will confirm.</p><div class="price" style="font-size:15px">Price on call</div></div>
+
+<div class="marquee"><span>General Medicines &nbsp;&#10022;&nbsp; Baby Care &nbsp;&#10022;&nbsp; First Aid &nbsp;&#10022;&nbsp; Health Essentials &nbsp;&#10022;&nbsp; General Medicines &nbsp;&#10022;&nbsp; Baby Care &nbsp;&#10022;&nbsp; First Aid &nbsp;&#10022;&nbsp; Health Essentials &nbsp;&#10022;&nbsp;</span></div>
+<section id="how"><div class="wrap">
+<span class="kicker rv">Easy &amp; Reliable</span>
+<h2 class="rv">Check Availability in 3 Simple Steps</h2>
+<p class="sub rv">No guessing, no wasted trip — confirm your medicine first, then visit.</p>
+<div class="steps">
+<div class="step rv"><div class="num">1</div><h3>Send the Medicine Name</h3><p>Send your prescription or medicine name on WhatsApp.</p><a class="btn btn-teal" href="https://wa.me/923007652417?text=Hello%20Al%20Barkat%20Pharmacy%2C%20I%20need%20a%20medicine.%20Please%20confirm%20if%20it%20is%20available.">Send on WhatsApp</a></div>
+<div class="step rv"><div class="num">2</div><h3>We Confirm Availability</h3><p>We will confirm whether your medicine is in stock, and the price.</p></div>
+<div class="step rv"><div class="num">3</div><h3>Visit &amp; Collect</h3><p>Visit Al Barkat Pharmacy at Plot 1026, Faisalabad, and collect your medicine.</p></div>
 </div>
-<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Al Barkat Pharmacy&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
-<section class="about" id="about"><div class="wrap">
+
+<section id="categories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<span class="kicker rv">What We Keep</span>
+<h2 class="rv">Everyday Health Essentials</h2>
+<p class="sub rv">Everyday health essentials — call or WhatsApp to confirm availability and price.</p>
+<div class="cat-grid">
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=70" alt="General medicines" loading="lazy"><div class="cb"><h3>General Medicines</h3><p>Common medicines for fever, pain, cough and daily health needs.</p><div class="price">Price on call</div></div></article>
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=70" alt="First aid items" loading="lazy"><div class="cb"><h3>First Aid Items</h3><p>Bandages, antiseptics and basic first-aid supplies.</p><div class="price">Price on call</div></div></article>
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=900&q=70" alt="Health and personal care products" loading="lazy"><div class="cb"><h3>Health &amp; Personal Care</h3><p>Vitamins, supplements and personal-care products.</p><div class="price">Price on call</div></div></article>
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=900&q=70" alt="Medicines for blood pressure and sugar care" loading="lazy"><div class="cb"><h3>Blood Pressure &amp; Sugar Care</h3><p>Medicines and supplies for BP and sugar patients.</p><div class="price">Price on call</div></div></article>
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=900&q=70" alt="Baby and mother care essentials" loading="lazy"><div class="cb"><h3>Baby &amp; Mother Care</h3><p>Baby food, diapers and mother-care essentials.</p><div class="price">Price on call</div></div></article>
+<article class="cat rv"><img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=900&q=70" alt="Check medicine availability on WhatsApp" loading="lazy"><div class="cb"><h3>Check Availability</h3><p>Send your prescription or medicine name on WhatsApp — we will confirm.</p><div class="price">Ask on WhatsApp</div></div></article>
+</div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="rv"><img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=900&q=70" alt="Inside the pharmacy" loading="lazy"></div>
+<div class="rv">
+<span class="kicker">About The Pharmacy</span>
 <h2>About Al Barkat Pharmacy</h2>
 <p>Al Barkat Pharmacy is located at Plot 1026, Faisalabad, serving the neighbourhood with general medicines and health essentials. Call or WhatsApp before visiting to confirm that your medicine is in stock.</p>
 <div class="ticks">
-<div class="tick rv"><b>&#10003;</b><div><strong>Check Before You Come</strong><br><span style="color:var(--mut)">Confirm availability on WhatsApp and save a trip.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Everyday Essentials</strong><br><span style="color:var(--mut)">Medicines, baby care and first-aid items in one place.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Fair Prices</strong><br><span style="color:var(--mut)">Prices as per the store — ask on call or WhatsApp.</span></div></div>
+<div class="tick"><span class="ck">&#10003;</span><div><strong>Check Before You Come</strong><span>Confirm availability on WhatsApp and save a trip.</span></div></div>
+<div class="tick"><span class="ck">&#10003;</span><div><strong>Everyday Essentials</strong><span>Medicines, baby care and first-aid items in one place.</span></div></div>
+<div class="tick"><span class="ck">&#10003;</span><div><strong>Fair Prices</strong><span>Prices as per the store — ask on call or WhatsApp.</span></div></div>
+</div>
+<div class="timing-strip rv"><span class="clock">&#9200;</span><div><b>Pharmacy Timings</b><p>Please call for today&#x27;s timings — call or WhatsApp before you visit.</p></div></div>
 </div>
 </div></section>
-<section id="visit"><div class="wrap">
+
+<section id="visit"><div class="wrap contact-grid">
+<div class="rv">
+<span class="kicker">Visit Us / Contact</span>
+<h2>Need a Medicine?</h2>
+<p style="color:var(--mut)">Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
+<div class="kv"><b style="color:var(--teal)">Phone</b><a href="tel:+923007652417" style="color:var(--tx)">+92 300 7652417</a></div>
+<div class="kv"><b style="color:var(--teal)">Address</b>Plot 1026, Faisalabad</div>
+<div class="kv"><b style="color:var(--teal)">Timings</b>Call for timings</div>
+</div>
 <div class="contact-card rv">
-<div>
-<h2>Visit Us / Contact</h2>
-<p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
-<div class="kv"><b>Phone</b><a href="tel:+923007652417" style="color:#fff">+92 300 7652417</a></div>
-<div class="kv"><b>Address</b>Plot 1026, Faisalabad</div>
-<div class="kv"><b>Timings</b>Call for timings</div>
-</div>
-<div>
-<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923007652417?text=Hello%20Al%20Barkat%20Pharmacy%2C%20I%20need%20a%20medicine.%20Please%20confirm%20if%20it%20is%20available.">&#128172; Chat on WhatsApp</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923007652417">&#9742; Book by Call</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Al%20Barkat%20Pharmacy%2C%20Plot%201026%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
-</div>
+<h2>Contact Us</h2>
+<p>Send the medicine name — we will confirm availability and price.</p>
+<a class="btn btn-wa" href="https://wa.me/923007652417?text=Hello%20Al%20Barkat%20Pharmacy%2C%20I%20need%20a%20medicine.%20Please%20confirm%20if%20it%20is%20available.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-line" style="border-color:#fff;color:#fff;background:transparent" href="tel:+923007652417">&#9742; Book by Call</a>
+<a class="btn btn-line" style="border-color:#fff;color:#fff;background:transparent" href="https://www.google.com/maps/search/?api=1&query=Al%20Barkat%20Pharmacy%2C%20Plot%201026%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
 </div>
 </div></section>
-<section id="faq"><div class="wrap">
-<h2>Common Questions</h2>
-<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+<span class="kicker rv">FAQ</span>
+<h2 class="rv">Common Questions</h2>
+<p class="sub rv">Quick answers — for anything else, just call or WhatsApp.</p>
 <details class="rv"><summary>Can I check if a medicine is available?</summary><p>Yes — send the medicine name on WhatsApp and we will confirm.</p></details>
 <details class="rv"><summary>Do you deliver medicines?</summary><p>Please confirm on call or WhatsApp.</p></details>
 <details class="rv"><summary>What are the pharmacy timings?</summary><p>Please call for today&#x27;s timings.</p></details>
 </div></section>
+
 <footer><div class="wrap">
 <b>Al Barkat Pharmacy</b> &middot; Plot 1026, Faisalabad &middot; +92 300 7652417
 <div class="fine">This is a sample website prepared for Al Barkat Pharmacy — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
 <script>
-// Light scroll reveal — no libraries, ~10 lines
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+// Light scroll reveal + counters — no libraries
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.count,n=0;var iv=setInterval(function(){n++;el.textContent=n;if(n>=t)clearInterval(iv);},140);cio.unobserve(el);});},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el);});
+})();
 </script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<script>(function(){var p=document.createElement('div');p.className='progress';document.body.appendChild(p);function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?h.scrollTop/m*100:0)+'%';}addEventListener('scroll',u,{passive:true});u();})();</script>
 </body>
 </html>

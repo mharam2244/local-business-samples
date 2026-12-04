@@ -3,93 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Danny&#x27;s Restaurant — Good Food, Late Nights | Faisalabad</title>
-<meta name="description" content="Sample website for Danny&#x27;s Restaurant, Sitara Villas, Canal Expressway, Faisalabad. Call +92 328 6665556.">
+<title>Danny's Restaurant — Good Food, Late Nights | Faisalabad</title>
+<meta name="description" content="Sample website for Danny's Restaurant, Sitara Villas, Canal Expressway, Faisalabad. Call +92 328 6665556.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--p:#b45309;--pd:#7c2d12;--a:#fbbf24}
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+:root{--bg:#17110c;--bg2:#211712;--card:#241a13;--line:#3d2c1e;--tx:#f5efe6;--mut:#cbb9a4;--amber:#f59e0b;--amber2:#fbbf24;--red:#7c2d12;--wa:#25D366}
 html{scroll-behavior:smooth}
 body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+img{display:block;max-width:100%}
+/* Sample banner */
+.banner{background:#7c2d12;color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
 .banner b{color:#fde68a}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
-.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
-.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
-.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+/* Sticky dark nav */
+header{position:sticky;top:0;z-index:50;background:rgba(23,17,12,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--amber),#b45309);color:#17110c;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Bebas Neue',sans-serif;letter-spacing:1px;flex:none}
+.brand{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:1.5px;line-height:1}
+.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.8px}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:14.5px;font-weight:500;color:var(--mut)}
 .nav nav a{text-decoration:none}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--p);color:#fff}
-.btn-w{background:#25D366;color:#fff}
-.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav nav a:hover{color:var(--amber2)}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.45)}
+.btn-a{background:var(--amber);color:#17110c}
+.btn-w{background:var(--wa);color:#fff}
+.btn-o{border-color:var(--amber);color:var(--amber2);background:transparent}
 .nav .btn{padding:9px 16px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
-.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
-.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
-section{padding:56px 0}
-h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
-.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card h3{font-size:19px;margin-bottom:6px}
-.card p{color:var(--mut);font-size:15px}
-.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
-.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
-.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
-.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about p{max-width:720px;color:var(--mut);font-size:17px}
-.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
-.tick{display:flex;gap:10px;align-items:flex-start}
-.tick b{color:var(--p);font-size:18px}
-.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-.contact-card h2{color:#fff}
-.contact-card p{opacity:.92}
+/* Full-screen food hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;animation:heroZoom 14s ease-out both}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,17,12,.96) 0%,rgba(23,17,12,.82) 45%,rgba(23,17,12,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:72px 20px}
+.eyebrow{display:inline-block;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.55);color:var(--amber2);padding:6px 16px;border-radius:999px;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(56px,9vw,104px);line-height:.95;letter-spacing:1px;margin:20px 0 6px;text-transform:uppercase}
+.hero h1 span{color:var(--amber2)}
+.hero .late{font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,4vw,40px);color:var(--amber2);letter-spacing:2px}
+.hero p.lead{font-size:18px;color:#e8dcc9;max-width:560px;margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 15px;font-size:13.5px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero .eyebrow{animation:fadeUp .6s ease both}
+.hero h1{animation:fadeUp .6s .1s ease both}
+.hero .late{animation:fadeUp .6s .2s ease both}
+.hero .lead{animation:fadeUp .6s .3s ease both}
+.hero .cta{animation:fadeUp .6s .4s ease both}
+.hero .chips{animation:fadeUp .6s .5s ease both}
+/* Late-night band */
+.night{background:linear-gradient(90deg,#b45309,#7c2d12);padding:34px 0}
+.night .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.night h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,4.5vw,44px);letter-spacing:1.5px;line-height:1;flex:1;min-width:260px}
+.night p{color:#fde68a;font-size:16px;flex:1;min-width:240px}
+.night .btn{background:#fff;color:#7c2d12}
+/* Sections */
+section{padding:64px 0}
+h2.sec{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,52px);letter-spacing:1.5px;line-height:1;margin-bottom:6px}
+h2.sec span{color:var(--amber2)}
+.sub{color:var(--mut);max-width:640px;margin-bottom:30px;font-size:16.5px}
+/* Menu photo grid */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.dish:hover{transform:translateY(-7px);box-shadow:0 18px 34px rgba(0,0,0,.5);border-color:var(--amber)}
+.dish img{width:100%;height:190px;object-fit:cover;transition:transform .35s ease}
+.dish:hover img{transform:scale(1.06)}
+.dish .body{padding:20px}
+.dish h3{font-size:20px;margin-bottom:4px}
+.dish p{color:var(--mut);font-size:14.5px}
+.price{margin-top:12px;font-weight:700;font-size:19px;color:var(--amber2)}
+.price small{font-size:11.5px;font-weight:600;color:#92400e;background:#fef3c7;border-radius:999px;padding:2px 9px;margin-left:7px;vertical-align:middle;letter-spacing:.5px}
+.price.plain{font-size:15px;color:var(--mut);font-weight:500}
+.note{background:#2a1f14;border:1px solid #92600f;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#fde68a;margin-top:24px}
+/* Dine-in / takeaway split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.split .photo{min-height:320px;background:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70') center/cover no-repeat}
+.split .ways{display:grid;grid-template-rows:1fr 1fr}
+.way{padding:30px 28px}
+.way:first-child{background:var(--card);border-bottom:1px solid var(--line)}
+.way:last-child{background:#2b1d12}
+.way h3{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1.5px;margin-bottom:6px}
+.way h3 span{color:var(--amber2)}
+.way p{color:var(--mut);font-size:15.5px}
+/* About */
+.about{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about p{max-width:740px;color:var(--mut);font-size:17px}
+.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:30px}
+.tick{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;gap:12px;align-items:flex-start;transition:transform .2s ease,border-color .2s ease}
+.tick:hover{transform:translateY(-4px);border-color:var(--amber)}
+.tick b{color:var(--amber2);font-size:20px;flex:none}
+.tick strong{font-size:16px}
+.tick span{color:var(--mut);font-size:14.5px}
+/* Visit card */
+.visit-card{background:linear-gradient(135deg,#7c2d12,#451a03);border-radius:22px;padding:38px 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+.visit-card h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4vw,44px);letter-spacing:1.5px;line-height:1}
+.visit-card p{opacity:.92;margin-top:6px}
 .kv{margin:16px 0;font-size:16px}
-.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
-.contact-card .btn{margin-top:8px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.kv b{display:block;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;opacity:.75}
+.visit-card .btn{display:block;text-align:center;margin-top:12px}
+.visit-card .btn-o{border-color:#fff;color:#fff}
+/* FAQ */
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
 summary{font-weight:600;cursor:pointer;font-size:16px}
 details p{color:var(--mut);margin-top:8px;font-size:15px}
-footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
+/* Footer */
+footer{background:#100b08;color:#a89a86;padding:36px 0;font-size:14px;border-top:1px solid var(--line)}
 footer b{color:#fff}
-footer .fine{opacity:.75;font-size:13px;margin-top:8px}
-@media(max-width:720px){
-  .nav nav{display:none}
-  .contact-card{grid-template-columns:1fr}
-  section{padding:40px 0}
-  .hero{padding:48px 0 40px}
-}
-/* --- Classic styling + light animations (4 Dec 2026) --- */
-/* Classic touch: a short gold rule under every section heading */
-h2{position:relative;padding-bottom:12px}
-h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
-/* Hero entrance — bold and quick */
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.hero h1{animation:fadeUp .6s ease both}
-.hero .lead{animation:fadeUp .6s .1s ease both}
-.hero .cta{animation:fadeUp .6s .2s ease both}
-.hero .chips{animation:fadeUp .6s .3s ease both}
-/* Scroll reveal — tiny inline JS adds .in when an element enters view */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+footer .fine{opacity:.8;font-size:13px;margin-top:8px}
+/* Scroll reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 .rv.in{opacity:1;transform:none}
-/* Bold hover: cards lift, buttons rise */
-.card{transition:transform .22s ease,box-shadow .22s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
-.btn{transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
-.tick b{display:inline-block;transition:transform .2s ease}
-.tick:hover b{transform:scale(1.25)}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* --- POLISH PASS (4 Dec 2026): marquee, stats, stagger, sheen, progress --- */
+
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:#fbbf24;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav nav a:hover::after{transform:scaleX(1)}
+
+
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:135%}
+
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:#f59e0b;z-index:99}
+
+
+.marquee{overflow:hidden;padding:12px 0;white-space:nowrap;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:15px;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#1f2937}
+.marquee span{display:inline-block;padding-left:100%;animation:mq 24s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+
+
+.stats{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 0;text-align:center}
+.stat b{display:block;font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,5vw,48px);font-weight:900;color:var(--amber2);line-height:1}
+.stat span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.stats-grid{grid-template-columns:1fr;gap:10px;padding:22px 0}}
+
+
+.late{text-shadow:0 0 26px rgba(251,191,36,.5)}
+.split .photo{transition:transform .5s ease}
+.split:hover .photo{transform:scale(1.04)}
+.menu-grid .dish:nth-child(2){transition-delay:.07s}
+.menu-grid .dish:nth-child(3){transition-delay:.14s}
+.menu-grid .dish:nth-child(4){transition-delay:.21s}
+.ticks .tick:nth-child(2){transition-delay:.08s}
+.ticks .tick:nth-child(3){transition-delay:.16s}
+
+
+@media(max-width:760px){
+  .nav nav{display:none}
+  .split{grid-template-columns:1fr}
+  .split .photo{min-height:220px}
+  .visit-card{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .hero{min-height:78vh}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none!important}}
 </style>
 </head>
 <body>
@@ -97,47 +170,75 @@ h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);bor
 <header><div class="nav">
 <div class="logo">DR</div>
 <div class="brand">Danny&#x27;s Restaurant<small>Restaurant &middot; Faisalabad</small></div>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-p" href="tel:+923286665556">Call Now</a>
+<nav><a href="#menu">Menu</a><a href="#ways">Dine-In &amp; Takeaway</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-a" href="tel:+923286665556">Call Now</a>
 </div></header>
+
 <section class="hero"><div class="wrap">
-<span class="eyebrow">Restaurant</span>
-<h1>Good Food, Open Late — Till 2 AM</h1>
+<span class="eyebrow">Restaurant &middot; Canal Expressway</span>
+<h1>Good Food,<br><span>Open Late</span></h1>
+<div class="late">— Till 2 AM —</div>
 <p class="lead">Danny&#x27;s Restaurant on Canal Expressway, Faisalabad — dine in with family and friends, or take away your favourite food, late into the night.</p>
 <div class="cta">
 <a class="btn btn-w" href="https://wa.me/923286665556?text=Hello%20Danny%27s%20Restaurant%2C%20I%20would%20like%20to%20book%20a%20table%20/%20place%20an%20order.%20Please%20share%20the%20menu.">&#128172; WhatsApp Us</a>
-<a class="btn btn-o" style="background:#fff" href="tel:+923286665556">&#9742; +92 328 6665556</a>
+<a class="btn btn-o" href="tel:+923286665556">&#9742; +92 328 6665556</a>
 </div>
 <div class="chips">
 <span class="chip">&#9200; Daily 5 PM – 2 AM</span>
 <span class="chip">&#9873; Sitara Villas, Canal Expy</span>
 </div>
 </div></section>
-<div class="strip">Dine-In &amp;#10022; Takeaway &amp;#10022; Family Dining &amp;#10022; Open Till 2 AM</div>
-<section id="services"><div class="wrap">
-<h2>Eat With Us</h2>
-<p class="sub">Dine in or take away — sample menu below. The restaurant&#x27;s own menu and prices will be added on the final website.</p>
-<div class="grid">
-<div class="card rv"><h3>Dine-In</h3><p>Comfortable dine-in with family and friends, open late till 2 AM.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Takeaway</h3><p>Order your favourite food and take it home, fresh and hot.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Chicken Karahi (Sample)</h3><p>A full karahi, cooked fresh — a house favourite.</p><div class="price">Rs. 1,200<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Biryani (Sample)</h3><p>Fragrant rice and chicken, served hot with raita.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Zinger Burger (Sample)</h3><p>Crispy zinger with fries — a quick favourite.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>BBQ Platter (Sample)</h3><p>Mixed BBQ — tikka, seekh kabab and malai boti.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
+
+<div class="night"><div class="wrap rv">
+<h2>Hungry Late At Night?</h2>
+<p>Serving daily from 5 PM till 2 AM — even late at night. Come for dinner with family, or a late-night meal with friends.</p>
+<a class="btn" href="https://wa.me/923286665556?text=Hello%20Danny%27s%20Restaurant%2C%20I%20would%20like%20to%20book%20a%20table%20/%20place%20an%20order.%20Please%20share%20the%20menu.">Order on WhatsApp</a>
+</div></div>
+<div class="marquee"><span>Dine-In &nbsp;&#10022;&nbsp; Takeaway &nbsp;&#10022;&nbsp; Family Dining &nbsp;&#10022;&nbsp; Open Till 2 AM &nbsp;&#10022;&nbsp; Dine-In &nbsp;&#10022;&nbsp; Takeaway &nbsp;&#10022;&nbsp; Family Dining &nbsp;&#10022;&nbsp; Open Till 2 AM &nbsp;&#10022;&nbsp;</span></div>
+<div class="stats"><div class="wrap stats-grid">
+<div class="stat rv"><b><span class="count" data-count="4">0</span></b><span>Signature dishes (sample)</span></div>
+<div class="stat rv"><b><span class="count" data-count="6">0</span></b><span>Menu options on this page</span></div>
+<div class="stat rv"><b><span class="count" data-count="2">0</span> AM</b><span>Open till, every night</span></div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+<h2 class="sec rv">Eat <span>With Us</span></h2>
+<p class="sub rv">Dine in or take away — sample menu below. The restaurant&#x27;s own menu and prices will be added on the final website.</p>
+<div class="menu-grid">
+<article class="dish rv"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=900&q=70" alt="Chicken Karahi" loading="lazy"><div class="body"><h3>Chicken Karahi (Sample)</h3><p>A full karahi, cooked fresh — a house favourite.</p><div class="price">Rs. 1,200<small>SAMPLE</small></div></div></article>
+<article class="dish rv"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=70" alt="Biryani" loading="lazy"><div class="body"><h3>Biryani (Sample)</h3><p>Fragrant rice and chicken, served hot with raita.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div></article>
+<article class="dish rv"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=70" alt="Zinger Burger" loading="lazy"><div class="body"><h3>Zinger Burger (Sample)</h3><p>Crispy zinger with fries — a quick favourite.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div></article>
+<article class="dish rv"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=70" alt="BBQ Platter" loading="lazy"><div class="body"><h3>BBQ Platter (Sample)</h3><p>Mixed BBQ — tikka, seekh kabab and malai boti.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div></article>
+</div>
+<div class="menu-grid" style="margin-top:20px">
+<article class="dish rv"><div class="body"><h3>Dine-In</h3><p>Comfortable dine-in with family and friends, open late till 2 AM.</p><div class="price plain">Price on call</div></div></article>
+<article class="dish rv"><div class="body"><h3>Takeaway</h3><p>Order your favourite food and take it home, fresh and hot.</p><div class="price plain">Price on call</div></div></article>
 </div>
 <div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Danny&#x27;s Restaurant&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
-<section class="about" id="about"><div class="wrap">
-<h2>About Danny&#x27;s Restaurant</h2>
-<p>Danny&#x27;s Restaurant is located at Sitara Villas, Canal Expressway, Faisalabad, and stays open late — daily from 5 PM till 2 AM. Come for dinner with family, or a late-night meal with friends.</p>
-<div class="ticks">
-<div class="tick rv"><b>&#10003;</b><div><strong>Open Late</strong><br><span style="color:var(--mut)">Serving daily from 5 PM till 2 AM — even late at night.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Family Dining</strong><br><span style="color:var(--mut)">A comfortable place to eat with family and friends.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Takeaway Available</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and take your food home.</span></div></div>
+
+<section id="ways" style="padding-top:0"><div class="wrap">
+<div class="split rv">
+<div class="photo" role="img" aria-label="Dine-in at Danny's Restaurant"></div>
+<div class="ways">
+<div class="way"><h3>Dine-<span>In</span></h3><p>Comfortable dine-in with family and friends, open late till 2 AM.</p></div>
+<div class="way"><h3>Take<span>away</span></h3><p>Order your favourite food and take it home, fresh and hot.</p></div>
+</div>
 </div>
 </div></section>
+
+<section class="about" id="about"><div class="wrap">
+<h2 class="sec rv">About Danny&#x27;s <span>Restaurant</span></h2>
+<p class="rv">Danny&#x27;s Restaurant is located at Sitara Villas, Canal Expressway, Faisalabad, and stays open late — daily from 5 PM till 2 AM. Come for dinner with family, or a late-night meal with friends.</p>
+<div class="ticks">
+<div class="tick rv"><b>&#10003;</b><div><strong>Open Late</strong><br><span>Serving daily from 5 PM till 2 AM — even late at night.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Family Dining</strong><br><span>A comfortable place to eat with family and friends.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Takeaway Available</strong><br><span>Order on call or WhatsApp and take your food home.</span></div></div>
+</div>
+</div></section>
+
 <section id="visit"><div class="wrap">
-<div class="contact-card rv">
+<div class="visit-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -146,27 +247,32 @@ h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);bor
 <div class="kv"><b>Timings</b>Daily 5 PM – 2 AM</div>
 </div>
 <div>
-<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923286665556?text=Hello%20Danny%27s%20Restaurant%2C%20I%20would%20like%20to%20book%20a%20table%20/%20place%20an%20order.%20Please%20share%20the%20menu.">&#128172; Chat on WhatsApp</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923286665556">&#9742; Book by Call</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Danny%27s%20Restaurant%2C%20Sitara%20Villas%2C%20Canal%20Expressway%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
+<a class="btn btn-w" href="https://wa.me/923286665556?text=Hello%20Danny%27s%20Restaurant%2C%20I%20would%20like%20to%20book%20a%20table%20/%20place%20an%20order.%20Please%20share%20the%20menu.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-o" href="tel:+923286665556">&#9742; Book by Call</a>
+<a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&query=Danny%27s%20Restaurant%2C%20Sitara%20Villas%2C%20Canal%20Expressway%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
 </div>
 </div>
 </div></section>
-<section id="faq"><div class="wrap">
-<h2>Common Questions</h2>
-<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+<h2 class="sec rv">Common <span>Questions</span></h2>
+<p class="sub rv">Quick answers — for anything else, just call or WhatsApp.</p>
 <details class="rv"><summary>What time does the restaurant open?</summary><p>Daily from 5 PM till 2 AM.</p></details>
 <details class="rv"><summary>Can I order takeaway?</summary><p>Yes — call or WhatsApp your order and collect it fresh.</p></details>
 <details class="rv"><summary>Are the menu prices on this page final?</summary><p>No — these are sample prices. The restaurant&#x27;s own final menu and prices will be confirmed on call or WhatsApp.</p></details>
 </div></section>
+
 <footer><div class="wrap">
 <b>Danny&#x27;s Restaurant</b> &middot; Sitara Villas, Canal Expressway, Faisalabad &middot; +92 328 6665556
 <div class="fine">This is a sample website prepared for Danny&#x27;s Restaurant — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
 <script>
 // Light scroll reveal — no libraries, ~10 lines
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.count,n=0;var iv=setInterval(function(){n++;el.textContent=n;if(n>=t)clearInterval(iv);},120);cio.unobserve(el);});},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el);});})();
 </script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<script>(function(){var p=document.createElement('div');p.className='progress';document.body.appendChild(p);function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?h.scrollTop/m*100:0)+'%';}addEventListener('scroll',u,{passive:true});u();})();</script>
 </body>
 </html>

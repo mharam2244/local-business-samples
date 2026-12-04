@@ -6,89 +6,166 @@
 <title>Global Fitness Gym — Train Hard, Stay Fit | Faisalabad</title>
 <meta name="description" content="Sample website for Global Fitness Gym, 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad. Call +92 307 1225243.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--p:#65a30d;--pd:#1a2e05;--a:#a3e635}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+:root{--bg:#0c0f0a;--bg2:#141a10;--card:#181f14;--lime:#a3e635;--lime2:#65a30d;--tx:#f4f7ee;--mut:#a8b39a;--line:#2a3324;--wa:#25D366}
 html{scroll-behavior:smooth}
-body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
-.banner b{color:#fde68a}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
-.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
-.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
-.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.display{font-family:'Archivo',sans-serif}
+.banner{background:#1a2e05;color:#e7f9c8;text-align:center;font-size:13.5px;padding:9px 12px;letter-spacing:.4px}
+.banner b{color:var(--lime)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(12,15,10,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.logo{width:46px;height:46px;border-radius:12px;background:var(--lime);color:#0c0f0a;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;font-family:'Archivo',sans-serif;flex:none}
+.brand{font-family:'Archivo',sans-serif;font-weight:800;font-size:19px;line-height:1.15}
+.brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:14px;font-weight:500;color:var(--mut)}
 .nav nav a{text-decoration:none}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--p);color:#fff}
-.btn-w{background:#25D366;color:#fff}
-.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav nav a:hover{color:var(--lime)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.45)}
+.btn-lime{background:var(--lime);color:#0c0f0a}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{border-color:var(--lime);color:var(--lime);background:transparent}
 .nav .btn{padding:9px 16px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
-.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
-.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
-.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
-section{padding:56px 0}
-h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
-.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card h3{font-size:19px;margin-bottom:6px}
-.card p{color:var(--mut);font-size:15px}
-.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
-.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
-.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
-.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about p{max-width:720px;color:var(--mut);font-size:17px}
-.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
-.tick{display:flex;gap:10px;align-items:flex-start}
-.tick b{color:var(--p);font-size:18px}
-.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-.contact-card h2{color:#fff}
-.contact-card p{opacity:.92}
-.kv{margin:16px 0;font-size:16px}
-.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
-.contact-card .btn{margin-top:8px}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-summary{font-weight:600;cursor:pointer;font-size:16px}
+/* hero — full screen photo */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;transform:scale(1.06);animation:heroZoom 9s ease-out both}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,15,10,.94) 0%,rgba(12,15,10,.72) 48%,rgba(12,15,10,.35) 100%)}
+@keyframes heroZoom{from{transform:scale(1.16)}to{transform:scale(1.06)}}
+.hero-in{position:relative;z-index:2;padding:72px 0 64px;width:100%}
+.eyebrow{display:inline-block;background:var(--lime);color:#0c0f0a;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,8vw,88px);font-weight:900;line-height:.98;margin:22px 0 18px;text-transform:uppercase;letter-spacing:-1px}
+.hero h1 span{color:var(--lime)}
+.hero p.lead{font-size:18px;color:#d8e2cc;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;font-size:14.5px;color:#d8e2cc}
+.hero-meta b{display:block;color:var(--lime);font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero .eyebrow{animation:fadeUp .55s ease both}
+.hero h1{animation:fadeUp .55s .1s ease both}
+.hero .lead{animation:fadeUp .55s .2s ease both}
+.hero .cta{animation:fadeUp .55s .3s ease both}
+.hero .hero-meta{animation:fadeUp .55s .4s ease both}
+/* scrolling strip */
+.marquee{background:var(--lime);color:#0c0f0a;overflow:hidden;padding:12px 0;font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+/* stats */
+.stats{background:var(--bg2);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:34px 0;text-align:center}
+.stat b{display:block;font-family:'Archivo',sans-serif;font-size:clamp(34px,5vw,52px);font-weight:900;color:var(--lime);line-height:1}
+.stat span{font-size:14px;color:var(--mut)}
+/* sections */
+section{padding:64px 0}
+.kicker{color:var(--lime);font-weight:800;font-size:13px;letter-spacing:2.5px;text-transform:uppercase}
+h2{font-size:clamp(30px,4.5vw,44px);font-weight:900;line-height:1.08;margin:10px 0 12px;text-transform:uppercase;letter-spacing:-.5px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:32px}
+/* training types — asymmetric photo cards */
+.train-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.train-card{position:relative;border-radius:20px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;transition:transform .25s ease,box-shadow .25s ease}
+.train-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.train-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.train-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,10,0) 35%,rgba(12,15,10,.92) 100%)}
+.train-card .tc-body{position:relative;z-index:2;padding:26px}
+.train-card h3{font-size:26px;font-weight:800;text-transform:uppercase}
+.train-card p{color:#d8e2cc;font-size:15px;margin-top:6px}
+.train-card .tag{display:inline-block;background:var(--lime);color:#0c0f0a;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px;position:relative;transition:transform .25s ease,border-color .25s ease}
+.plan:hover{transform:translateY(-6px);border-color:var(--lime)}
+.plan.hot{border-color:var(--lime);background:#1c2a12}
+.plan .flag{position:absolute;top:-13px;right:20px;background:var(--lime);color:#0c0f0a;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.plan h3{font-size:20px;font-weight:800;text-transform:uppercase}
+.plan p{color:var(--mut);font-size:15px;margin:8px 0 18px}
+.plan .fee{font-family:'Archivo',sans-serif;font-size:38px;font-weight:900;color:var(--lime)}
+.plan .fee small{font-size:14px;font-weight:600;color:var(--mut)}
+.sample-tag{display:inline-block;font-size:11.5px;font-weight:700;color:#f59e0b;background:#451a03;border:1px solid #92400e;border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle}
+.plan .btn{margin-top:20px;width:100%;text-align:center}
+.plan-wide{margin-top:20px;background:linear-gradient(120deg,#1c2a12,#141a10);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;transition:transform .25s ease,border-color .25s ease}
+.plan-wide:hover{transform:translateY(-4px);border-color:var(--lime)}
+.plan-wide .pw-t{flex:1;min-width:240px}
+.plan-wide h3{font-size:22px;font-weight:800;text-transform:uppercase}
+.plan-wide p{color:var(--mut);font-size:15px;margin-top:6px}
+.plan-wide .fee{font-family:'Archivo',sans-serif;font-size:34px;font-weight:900;color:var(--lime);white-space:nowrap}
+/* hours highlight */
+.hours-band{position:relative;border-radius:24px;overflow:hidden}
+.hours-band img{width:100%;height:340px;object-fit:cover}
+.hours-band .hb-in{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,15,10,.95) 0%,rgba(12,15,10,.55) 65%,rgba(12,15,10,.2) 100%);display:flex;flex-direction:column;justify-content:center;padding:36px}
+.hours-band .big{font-family:'Archivo',sans-serif;font-size:clamp(32px,5vw,54px);font-weight:900;color:var(--lime);line-height:1.05}
+.hours-band p{color:#e7f0dc;max-width:520px;margin-top:10px;font-size:16px}
+/* about split */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about-grid img{border-radius:20px;width:100%;height:380px;object-fit:cover}
+.about-grid p{color:var(--mut);font-size:16.5px}
+.ticks{margin-top:24px;display:grid;gap:14px}
+.tick{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .2s ease,border-color .2s ease}
+.tick:hover{transform:translateX(4px);border-color:var(--lime)}
+.tick b{color:var(--lime);font-size:19px;line-height:1.2}
+.tick strong{display:block;font-size:16px}
+.tick span{color:var(--mut);font-size:14.5px}
+/* contact */
+.contact{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px}
+.kv{margin:18px 0;font-size:16px}
+.kv b{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--lime)}
+.kv a{color:#fff;text-decoration:none}
+.contact .btn{display:block;text-align:center;margin-top:12px}
+.contact .btn:first-child{margin-top:0}
+.note{background:#1c2a12;border:1px solid #3f6212;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#d9f99d;margin-top:26px}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:16.5px;font-family:'Archivo',sans-serif}
 details p{color:var(--mut);margin-top:8px;font-size:15px}
-footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
+/* footer */
+footer{background:#080a06;color:#8b9782;padding:34px 0;font-size:14px}
 footer b{color:#fff}
-footer .fine{opacity:.75;font-size:13px;margin-top:8px}
-@media(max-width:720px){
-  .nav nav{display:none}
-  .contact-card{grid-template-columns:1fr}
-  section{padding:40px 0}
-  .hero{padding:48px 0 40px}
-}
-/* --- Classic styling + light animations (4 Dec 2026) --- */
-/* Classic touch: a short gold rule under every section heading */
-h2{position:relative;padding-bottom:12px}
-h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
-/* Hero entrance — bold and quick */
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.hero h1{animation:fadeUp .6s ease both}
-.hero .lead{animation:fadeUp .6s .1s ease both}
-.hero .cta{animation:fadeUp .6s .2s ease both}
-.hero .chips{animation:fadeUp .6s .3s ease both}
-/* Scroll reveal — tiny inline JS adds .in when an element enters view */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+footer .fine{opacity:.8;font-size:13px;margin-top:8px}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 .rv.in{opacity:1;transform:none}
-/* Bold hover: cards lift, buttons rise */
-.card{transition:transform .22s ease,box-shadow .22s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
-.btn{transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
-.tick b{display:inline-block;transition:transform .2s ease}
-.tick:hover b{transform:scale(1.25)}
+
+/* --- POLISH PASS (4 Dec 2026): marquee, stats, stagger, sheen, progress --- */
+
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav nav a:hover::after{transform:scaleX(1)}
+
+
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:135%}
+
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:#a3e635;z-index:99}
+
+
+.train-card img{transition:transform .4s ease}
+.train-card:hover img{transform:scale(1.06)}
+.plan.hot .flag{animation:flagPulse 2.2s ease-in-out infinite}
+@keyframes flagPulse{0%,100%{box-shadow:0 0 0 0 rgba(163,230,53,.55)}55%{box-shadow:0 0 0 8px rgba(163,230,53,0)}}
+.train-grid .train-card:nth-child(2){transition-delay:.1s}
+.plans .plan:nth-child(2){transition-delay:.08s}
+.plans .plan:nth-child(3){transition-delay:.16s}
+.ticks .tick:nth-child(2){transition-delay:.07s}
+.ticks .tick:nth-child(3){transition-delay:.14s}
+
+
+@media(max-width:760px){
+  .nav nav{display:none}
+  .train-grid,.plans,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr;gap:8px}
+  .hero{min-height:78vh}
+  .plan-wide .fee{white-space:normal}
+  section{padding:46px 0}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -97,76 +174,116 @@ h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);bor
 <header><div class="nav">
 <div class="logo">GF</div>
 <div class="brand">Global Fitness Gym<small>Gym &amp; Fitness &middot; Faisalabad</small></div>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
-<a class="btn btn-p" href="tel:+923071225243">Call Now</a>
+<nav><a href="#train">Training</a><a href="#plans">Membership</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-lime" href="tel:+923071225243">Call Now</a>
 </div></header>
-<section class="hero"><div class="wrap">
-<span class="eyebrow">Gym &amp; Fitness</span>
-<h1>Train Hard. Stay Fit. Feel Strong.</h1>
+
+<section class="hero"><div class="hero-bg"></div><div class="wrap hero-in">
+<span class="eyebrow">Gym &amp; Fitness &middot; Faisalabad</span>
+<h1>Train Hard.<br>Stay Fit.<br><span>Feel Strong.</span></h1>
 <p class="lead">Global Fitness Gym at 99 Heights, Samundri Road, Faisalabad — strength training, cardio and fitness guidance, open daily from 6:30 AM to 11:50 PM.</p>
 <div class="cta">
-<a class="btn btn-w" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; WhatsApp Us</a>
-<a class="btn btn-o" style="background:#fff" href="tel:+923071225243">&#9742; +92 307 1225243</a>
+<a class="btn btn-wa" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; WhatsApp Us</a>
+<a class="btn btn-ghost" href="tel:+923071225243">&#9742; +92 307 1225243</a>
 </div>
-<div class="chips">
-<span class="chip">&#9200; Daily 6:30 AM – 11:50 PM</span>
-<span class="chip">&#9873; 99 Heights, Samundri Rd</span>
+<div class="hero-meta">
+<div><b>Timings</b>Daily 6:30 AM – 11:50 PM</div>
+<div><b>Location</b>99 Heights, Samundri Rd</div>
+<div><b>Every Day</b>Train on your own schedule</div>
 </div>
 </div></section>
-<div class="strip">Strength Training &amp;#10022; Cardio &amp;#10022; Weight Loss &amp;#10022; Muscle Building</div>
-<section id="services"><div class="wrap">
-<h2>Train With Us</h2>
-<p class="sub">Fitness for every goal — sample membership plans below. The gym&#x27;s own plans and fees will be added on the final website.</p>
-<div class="grid">
-<div class="card rv"><h3>Strength Training</h3><p>Weight training with proper equipment and guidance.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Cardio</h3><p>Cardio machines for stamina, fitness and fat burning.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card rv"><h3>Monthly Membership (Sample)</h3><p>One month full gym access.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>3-Month Membership (Sample)</h3><p>Three months of training at a better rate.</p><div class="price">Rs. 8,000<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>6-Month Membership (Sample)</h3><p>Six months — for serious, steady results.</p><div class="price">Rs. 15,000<small>SAMPLE</small></div></div>
-<div class="card rv"><h3>Weight Loss &amp; Fitness (Sample)</h3><p>A guided plan for weight loss and fitness.</p><div class="price">Rs. 5,000<small>SAMPLE</small></div></div>
+
+<div class="marquee"><span>Strength Training &nbsp;&#10022;&nbsp; Cardio &nbsp;&#10022;&nbsp; Weight Loss &nbsp;&#10022;&nbsp; Muscle Building &nbsp;&#10022;&nbsp; Strength Training &nbsp;&#10022;&nbsp; Cardio &nbsp;&#10022;&nbsp; Weight Loss &nbsp;&#10022;&nbsp; Muscle Building &nbsp;&#10022;&nbsp;</span></div>
+
+<div class="stats"><div class="wrap stats-grid">
+<div class="stat rv"><b><span class="count" data-count="3">0</span></b><span>Membership plans to choose from</span></div>
+<div class="stat rv"><b><span class="count" data-count="6">0</span></b><span>Training &amp; plan options on this page</span></div>
+<div class="stat rv"><b>6:30 AM – 11:50 PM</b><span>Open daily — long hours, every day</span></div>
+</div></div>
+
+<section id="train"><div class="wrap">
+<span class="kicker rv">Train With Us</span>
+<h2 class="rv">Built For Every Goal</h2>
+<p class="sub rv">Fitness for every goal — sample membership plans below. The gym&#x27;s own plans and fees will be added on the final website.</p>
+<div class="train-grid">
+<article class="train-card rv"><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=900&q=70" alt="Strength training with a barbell" loading="lazy"><div class="tc-body"><span class="tag">Strength Training</span><h3>Strength Training</h3><p>Weight training with proper equipment and guidance.</p></div></article>
+<article class="train-card rv"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="Cardio workout with dumbbells" loading="lazy"><div class="tc-body"><span class="tag">Cardio</span><h3>Cardio</h3><p>Cardio machines for stamina, fitness and fat burning.</p></div></article>
 </div>
+</div></section>
+
+<section id="plans" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<span class="kicker rv">Membership</span>
+<h2 class="rv">Pick Your Plan</h2>
+<p class="sub rv">Simple plans, serious results. Ask on WhatsApp or call to confirm your membership.</p>
+<div class="plans">
+<div class="plan rv"><h3>Monthly Membership</h3><p>One month full gym access.</p><div class="fee">Rs. 3,000<small> / month</small><span class="sample-tag">SAMPLE</span></div><a class="btn btn-lime" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">Join on WhatsApp</a></div>
+<div class="plan hot rv"><span class="flag">Better Rate</span><h3>3-Month Membership</h3><p>Three months of training at a better rate.</p><div class="fee">Rs. 8,000<small> / 3 months</small><span class="sample-tag">SAMPLE</span></div><a class="btn btn-lime" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">Join on WhatsApp</a></div>
+<div class="plan rv"><h3>6-Month Membership</h3><p>Six months — for serious, steady results.</p><div class="fee">Rs. 15,000<small> / 6 months</small><span class="sample-tag">SAMPLE</span></div><a class="btn btn-lime" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">Join on WhatsApp</a></div>
+</div>
+<div class="plan-wide rv"><div class="pw-t"><h3>Weight Loss &amp; Fitness</h3><p>A guided plan for weight loss and fitness.</p></div><div class="fee">Rs. 5,000<span class="sample-tag">SAMPLE</span></div><a class="btn btn-ghost" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">Ask About This Plan</a></div>
 <div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Global Fitness Gym&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
-<section class="about" id="about"><div class="wrap">
+
+<section><div class="wrap">
+<div class="hours-band rv">
+<img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&q=70" alt="Training at the gym" loading="lazy">
+<div class="hb-in"><span class="kicker">Open Long Hours</span><div class="big">6:30 AM – 11:50 PM<br>Every Single Day</div><p>Train before work, after work, or any time in between — the gym is open daily from 6:30 AM to 11:50 PM, so you can train on your own schedule.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+<div class="rv"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=70" alt="Inside the gym" loading="lazy"></div>
+<div class="rv">
+<span class="kicker">About The Gym</span>
 <h2>About Global Fitness Gym</h2>
 <p>Global Fitness Gym is located on the 2nd Floor of 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad. Open daily from 6:30 AM to 11:50 PM, so you can train before work, after work, or any time in between.</p>
 <div class="ticks">
-<div class="tick rv"><b>&#10003;</b><div><strong>Open Long Hours</strong><br><span style="color:var(--mut)">Daily 6:30 AM to 11:50 PM — train on your own schedule.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Full Equipment</strong><br><span style="color:var(--mut)">Strength and cardio equipment for every workout.</span></div></div>
-<div class="tick rv"><b>&#10003;</b><div><strong>Guidance for Every Goal</strong><br><span style="color:var(--mut)">Weight loss, muscle building or general fitness.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Open Long Hours</strong><span>Daily 6:30 AM to 11:50 PM — train on your own schedule.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Full Equipment</strong><span>Strength and cardio equipment for every workout.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Guidance for Every Goal</strong><span>Weight loss, muscle building or general fitness.</span></div></div>
+</div>
 </div>
 </div></section>
-<section id="visit"><div class="wrap">
-<div class="contact-card rv">
-<div>
-<h2>Visit Us / Contact</h2>
-<p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
-<div class="kv"><b>Phone</b><a href="tel:+923071225243" style="color:#fff">+92 307 1225243</a></div>
+
+<section class="contact" id="visit"><div class="wrap contact-grid">
+<div class="rv">
+<span class="kicker">Visit Us / Contact</span>
+<h2>Ready To Start?</h2>
+<p style="color:var(--mut)">Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
+<div class="kv"><b>Phone</b><a href="tel:+923071225243">+92 307 1225243</a></div>
 <div class="kv"><b>Address</b>2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad</div>
 <div class="kv"><b>Timings</b>Daily 6:30 AM – 11:50 PM</div>
 </div>
-<div>
-<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; Chat on WhatsApp</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923071225243">&#9742; Book by Call</a>
-<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Global%20Fitness%20Gym%2C%202nd%20Floor%2C%2099%20Heights%2C%20Samundri%20Road%2C%20near%20Nagina%20Sweets%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
-</div>
+<div class="rv">
+<a class="btn btn-wa" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-lime" href="tel:+923071225243">&#9742; Book by Call</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Global%20Fitness%20Gym%2C%202nd%20Floor%2C%2099%20Heights%2C%20Samundri%20Road%2C%20near%20Nagina%20Sweets%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
 </div>
 </div></section>
+
 <section id="faq"><div class="wrap">
-<h2>Common Questions</h2>
-<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+<span class="kicker rv">FAQ</span>
+<h2 class="rv">Common Questions</h2>
+<p class="sub rv">Quick answers — for anything else, just call or WhatsApp.</p>
 <details class="rv"><summary>What are the gym timings?</summary><p>Daily 6:30 AM to 11:50 PM.</p></details>
 <details class="rv"><summary>How do I join?</summary><p>Call or WhatsApp to confirm your membership — the team will guide you.</p></details>
 <details class="rv"><summary>Are the membership fees on this page final?</summary><p>No — these are sample fees. The gym&#x27;s own final plans and fees will be confirmed on call or WhatsApp.</p></details>
 </div></section>
+
 <footer><div class="wrap">
 <b>Global Fitness Gym</b> &middot; 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad &middot; +92 307 1225243
 <div class="fine">This is a sample website prepared for Global Fitness Gym — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
 <script>
-// Light scroll reveal — no libraries, ~10 lines
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+// Light scroll reveal + counters — no libraries
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.count,n=0;var iv=setInterval(function(){n++;el.textContent=n;if(n>=t)clearInterval(iv);},120);cio.unobserve(el);});},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el);});
+})();
 </script>
-<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.rv{opacity:1!important;transform:none!important}.count{opacity:1}</style></noscript>
+<script>(function(){var p=document.createElement('div');p.className='progress';document.body.appendChild(p);function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?h.scrollTop/m*100:0)+'%';}addEventListener('scroll',u,{passive:true});u();})();</script>
 </body>
 </html>
