@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baba Ji Bakers — Fresh, Every Morning | Faisalabad</title>
+<meta name="description" content="Sample website for Baba Ji Bakers, Ghosia Road, Faisalabad. Call +92 321 7800016.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--p:#92400e;--pd:#451a03;--a:#fbbf24}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
+.banner b{color:#fde68a}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
+.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
+.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
+.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+.nav nav a{text-decoration:none}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-p{background:var(--p);color:#fff}
+.btn-w{background:#25D366;color:#fff}
+.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav .btn{padding:9px 16px;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
+.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
+.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
+section{padding:56px 0}
+h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:15px}
+.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
+.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about p{max-width:720px;color:var(--mut);font-size:17px}
+.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.tick{display:flex;gap:10px;align-items:flex-start}
+.tick b{color:var(--p);font-size:18px}
+.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.contact-card h2{color:#fff}
+.contact-card p{opacity:.92}
+.kv{margin:16px 0;font-size:16px}
+.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
+.contact-card .btn{margin-top:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:600;cursor:pointer;font-size:16px}
+details p{color:var(--mut);margin-top:8px;font-size:15px}
+footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
+footer b{color:#fff}
+footer .fine{opacity:.75;font-size:13px;margin-top:8px}
+@media(max-width:720px){
+  .nav nav{display:none}
+  .contact-card{grid-template-columns:1fr}
+  section{padding:40px 0}
+  .hero{padding:48px 0 40px}
+}
+</style>
+</head>
+<body>
+<div class="banner">&#10022; <b>Sample Website</b> — specially designed for Baba Ji Bakers &middot; &#9742; +92 321 7800016 &middot; &#9873; Ghosia Road, Faisalabad</div>
+<header><div class="nav">
+<div class="logo">BB</div>
+<div class="brand">Baba Ji Bakers<small>Bakery &amp; Sweets &middot; Faisalabad</small></div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-p" href="tel:+923217800016">Call Now</a>
+</div></header>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Bakery &amp; Sweets</span>
+<h1>Fresh Bread, Cakes &amp; Sweets — Every Morning</h1>
+<p class="lead">Baba Ji Bakers on Ghosia Road, Faisalabad — fresh bread, cakes and sweets daily from 6 AM to 9 PM. Order on call or WhatsApp.</p>
+<div class="cta">
+<a class="btn btn-w" href="https://wa.me/923217800016?text=Hello%20Baba%20Ji%20Bakers%2C%20I%20want%20to%20order.%20Please%20share%20today%27s%20fresh%20items%20and%20prices.">&#128172; WhatsApp Us</a>
+<a class="btn btn-o" style="background:#fff" href="tel:+923217800016">&#9742; +92 321 7800016</a>
+</div>
+<div class="chips">
+<span class="chip">&#9200; Daily 6 AM – 9 PM</span>
+<span class="chip">&#9873; Ghosia Road</span>
+</div>
+</div></section>
+<div class="strip">Fresh Bread &amp;#10022; Cakes &amp;#10022; Sweets &amp;#10022; Biscuits &amp; Rusk</div>
+<section id="services"><div class="wrap">
+<h2>Fresh From the Bakery</h2>
+<p class="sub">Baked fresh every morning — sample items below. The bakery&#x27;s own items and prices will be added on the final website.</p>
+<div class="grid">
+<div class="card"><h3>Fresh Bread (Sample)</h3><p>Soft, fresh bread baked every morning.</p><div class="price">Rs. 120<small>SAMPLE</small></div></div>
+<div class="card"><h3>Cake — Per Pound (Sample)</h3><p>Fresh cream cake for birthdays and occasions.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
+<div class="card"><h3>Sweets — Per Kg (Sample)</h3><p>Fresh sweets for every day and every occasion.</p><div class="price">Rs. 700<small>SAMPLE</small></div></div>
+<div class="card"><h3>Biscuits &amp; Rusk (Sample)</h3><p>Crisp biscuits and rusk, baked fresh.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
+<div class="card"><h3>Nimko &amp; Snacks (Sample)</h3><p>Fresh nimko and snacks for tea time.</p><div class="price">Rs. 300<small>SAMPLE</small></div></div>
+<div class="card"><h3>Party Orders</h3><p>Cakes and sweets for weddings, birthdays and events — order in advance.</p><div class="price" style="font-size:15px">Price on call</div></div>
+</div>
+<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Baba Ji Bakers&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+<h2>About Baba Ji Bakers</h2>
+<p>Baba Ji Bakers is located on Ghosia Road, Faisalabad, and opens early — daily from 6 AM to 9 PM. Bread, cakes and sweets are baked fresh every morning for the neighbourhood.</p>
+<div class="ticks">
+<div class="tick"><b>&#10003;</b><div><strong>Baked Fresh Daily</strong><br><span style="color:var(--mut)">Fresh from the oven every morning, from 6 AM.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Cakes for Occasions</strong><br><span style="color:var(--mut)">Birthday and event cakes — order in advance.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Easy Orders</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and collect fresh.</span></div></div>
+</div>
+</div></section>
+<section id="visit"><div class="wrap">
+<div class="contact-card">
+<div>
+<h2>Visit Us / Contact</h2>
+<p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
+<div class="kv"><b>Phone</b><a href="tel:+923217800016" style="color:#fff">+92 321 7800016</a></div>
+<div class="kv"><b>Address</b>Ghosia Road, Faisalabad</div>
+<div class="kv"><b>Timings</b>Daily 6 AM – 9 PM</div>
+</div>
+<div>
+<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923217800016?text=Hello%20Baba%20Ji%20Bakers%2C%20I%20want%20to%20order.%20Please%20share%20today%27s%20fresh%20items%20and%20prices.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923217800016">&#9742; Book by Call</a>
+<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Baba%20Ji%20Bakers%2C%20Ghosia%20Road%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
+</div>
+</div>
+</div></section>
+<section id="faq"><div class="wrap">
+<h2>Common Questions</h2>
+<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+<details><summary>What time does the bakery open?</summary><p>Daily 6 AM to 9 PM.</p></details>
+<details><summary>Can I order a cake for a birthday?</summary><p>Yes — call or WhatsApp in advance with your date and size.</p></details>
+<details><summary>Are the prices on this page final?</summary><p>No — these are sample prices. The bakery&#x27;s own final items and prices will be confirmed on call or WhatsApp.</p></details>
+</div></section>
+<footer><div class="wrap">
+<b>Baba Ji Bakers</b> &middot; Ghosia Road, Faisalabad &middot; +92 321 7800016
+<div class="fine">This is a sample website prepared for Baba Ji Bakers — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
+</div></footer>
+</body>
+</html>

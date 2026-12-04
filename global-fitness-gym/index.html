@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Fitness Gym — Train Hard, Stay Fit | Faisalabad</title>
+<meta name="description" content="Sample website for Global Fitness Gym, 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad. Call +92 307 1225243.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--p:#65a30d;--pd:#1a2e05;--a:#a3e635}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--p:#0f766e;--pd:#0b4f4a;--a:#f59e0b;--bg:#f8fafc;--card:#ffffff;--tx:#0f172a;--mut:#475569;--line:#e2e8f0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--tx);background:var(--bg);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.banner{background:var(--pd);color:#fff;text-align:center;font-size:14px;padding:9px 12px;letter-spacing:.4px}
+.banner b{color:#fde68a}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1080px;margin:0 auto}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;font-family:'Playfair Display',serif;flex:none}
+.brand{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;line-height:1.15}
+.brand small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.6px}
+.nav nav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:500;color:var(--mut)}
+.nav nav a{text-decoration:none}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-p{background:var(--p);color:#fff}
+.btn-w{background:#25D366;color:#fff}
+.btn-o{border-color:var(--p);color:var(--p);background:#fff}
+.nav .btn{padding:9px 16px;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--p),var(--pd) 55%,#111827);color:#fff;padding:64px 0 56px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;max-width:640px}
+.hero p.lead{font-size:18px;opacity:.93;max-width:620px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:13.5px}
+.strip{background:var(--a);color:#1f2937;font-weight:600;letter-spacing:1px;text-align:center;padding:10px;font-size:14px;text-transform:uppercase}
+section{padding:56px 0}
+h2{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:8px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:15px}
+.price{margin-top:14px;font-weight:700;font-size:18px;color:var(--p)}
+.price small{font-size:12px;font-weight:600;color:#b45309;background:#fef3c7;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 18px;font-size:14.5px;color:#78350f;margin-top:22px}
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about p{max-width:720px;color:var(--mut);font-size:17px}
+.ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.tick{display:flex;gap:10px;align-items:flex-start}
+.tick b{color:var(--p);font-size:18px}
+.contact-card{background:var(--pd);color:#fff;border-radius:20px;padding:36px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.contact-card h2{color:#fff}
+.contact-card p{opacity:.92}
+.kv{margin:16px 0;font-size:16px}
+.kv b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.75}
+.contact-card .btn{margin-top:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:600;cursor:pointer;font-size:16px}
+details p{color:var(--mut);margin-top:8px;font-size:15px}
+footer{background:#0f172a;color:#cbd5e1;padding:34px 0;font-size:14px}
+footer b{color:#fff}
+footer .fine{opacity:.75;font-size:13px;margin-top:8px}
+@media(max-width:720px){
+  .nav nav{display:none}
+  .contact-card{grid-template-columns:1fr}
+  section{padding:40px 0}
+  .hero{padding:48px 0 40px}
+}
+</style>
+</head>
+<body>
+<div class="banner">&#10022; <b>Sample Website</b> — specially designed for Global Fitness Gym &middot; &#9742; +92 307 1225243 &middot; &#9873; 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad</div>
+<header><div class="nav">
+<div class="logo">GF</div>
+<div class="brand">Global Fitness Gym<small>Gym &amp; Fitness &middot; Faisalabad</small></div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#visit">Visit Us</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-p" href="tel:+923071225243">Call Now</a>
+</div></header>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Gym &amp; Fitness</span>
+<h1>Train Hard. Stay Fit. Feel Strong.</h1>
+<p class="lead">Global Fitness Gym at 99 Heights, Samundri Road, Faisalabad — strength training, cardio and fitness guidance, open daily from 6:30 AM to 11:50 PM.</p>
+<div class="cta">
+<a class="btn btn-w" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; WhatsApp Us</a>
+<a class="btn btn-o" style="background:#fff" href="tel:+923071225243">&#9742; +92 307 1225243</a>
+</div>
+<div class="chips">
+<span class="chip">&#9200; Daily 6:30 AM – 11:50 PM</span>
+<span class="chip">&#9873; 99 Heights, Samundri Rd</span>
+</div>
+</div></section>
+<div class="strip">Strength Training &amp;#10022; Cardio &amp;#10022; Weight Loss &amp;#10022; Muscle Building</div>
+<section id="services"><div class="wrap">
+<h2>Train With Us</h2>
+<p class="sub">Fitness for every goal — sample membership plans below. The gym&#x27;s own plans and fees will be added on the final website.</p>
+<div class="grid">
+<div class="card"><h3>Strength Training</h3><p>Weight training with proper equipment and guidance.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card"><h3>Cardio</h3><p>Cardio machines for stamina, fitness and fat burning.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card"><h3>Monthly Membership (Sample)</h3><p>One month full gym access.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
+<div class="card"><h3>3-Month Membership (Sample)</h3><p>Three months of training at a better rate.</p><div class="price">Rs. 8,000<small>SAMPLE</small></div></div>
+<div class="card"><h3>6-Month Membership (Sample)</h3><p>Six months — for serious, steady results.</p><div class="price">Rs. 15,000<small>SAMPLE</small></div></div>
+<div class="card"><h3>Weight Loss &amp; Fitness (Sample)</h3><p>A guided plan for weight loss and fitness.</p><div class="price">Rs. 5,000<small>SAMPLE</small></div></div>
+</div>
+<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Global Fitness Gym&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+<h2>About Global Fitness Gym</h2>
+<p>Global Fitness Gym is located on the 2nd Floor of 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad. Open daily from 6:30 AM to 11:50 PM, so you can train before work, after work, or any time in between.</p>
+<div class="ticks">
+<div class="tick"><b>&#10003;</b><div><strong>Open Long Hours</strong><br><span style="color:var(--mut)">Daily 6:30 AM to 11:50 PM — train on your own schedule.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Full Equipment</strong><br><span style="color:var(--mut)">Strength and cardio equipment for every workout.</span></div></div>
+<div class="tick"><b>&#10003;</b><div><strong>Guidance for Every Goal</strong><br><span style="color:var(--mut)">Weight loss, muscle building or general fitness.</span></div></div>
+</div>
+</div></section>
+<section id="visit"><div class="wrap">
+<div class="contact-card">
+<div>
+<h2>Visit Us / Contact</h2>
+<p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
+<div class="kv"><b>Phone</b><a href="tel:+923071225243" style="color:#fff">+92 307 1225243</a></div>
+<div class="kv"><b>Address</b>2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad</div>
+<div class="kv"><b>Timings</b>Daily 6:30 AM – 11:50 PM</div>
+</div>
+<div>
+<a class="btn btn-w" style="display:block;text-align:center" href="https://wa.me/923071225243?text=Hello%20Global%20Fitness%20Gym%2C%20I%20want%20to%20join%20the%20gym.%20Please%20share%20membership%20details.">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="tel:+923071225243">&#9742; Book by Call</a>
+<a class="btn btn-o" style="display:block;text-align:center;margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Global%20Fitness%20Gym%2C%202nd%20Floor%2C%2099%20Heights%2C%20Samundri%20Road%2C%20near%20Nagina%20Sweets%2C%20Faisalabad" target="_blank" rel="noopener">&#9873; Open in Google Maps</a>
+</div>
+</div>
+</div></section>
+<section id="faq"><div class="wrap">
+<h2>Common Questions</h2>
+<p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
+<details><summary>What are the gym timings?</summary><p>Daily 6:30 AM to 11:50 PM.</p></details>
+<details><summary>How do I join?</summary><p>Call or WhatsApp to confirm your membership — the team will guide you.</p></details>
+<details><summary>Are the membership fees on this page final?</summary><p>No — these are sample fees. The gym&#x27;s own final plans and fees will be confirmed on call or WhatsApp.</p></details>
+</div></section>
+<footer><div class="wrap">
+<b>Global Fitness Gym</b> &middot; 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad &middot; +92 307 1225243
+<div class="fine">This is a sample website prepared for Global Fitness Gym — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
+</div></footer>
+</body>
+</html>
