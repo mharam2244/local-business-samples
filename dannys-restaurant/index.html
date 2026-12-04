@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Eat With Us</h2>
 <p class="sub">Dine in or take away — sample menu below. The restaurant&#x27;s own menu and prices will be added on the final website.</p>
 <div class="grid">
-<div class="card"><h3>Dine-In</h3><p>Comfortable dine-in with family and friends, open late till 2 AM.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Takeaway</h3><p>Order your favourite food and take it home, fresh and hot.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Chicken Karahi (Sample)</h3><p>A full karahi, cooked fresh — a house favourite.</p><div class="price">Rs. 1,200<small>SAMPLE</small></div></div>
-<div class="card"><h3>Biryani (Sample)</h3><p>Fragrant rice and chicken, served hot with raita.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
-<div class="card"><h3>Zinger Burger (Sample)</h3><p>Crispy zinger with fries — a quick favourite.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div>
-<div class="card"><h3>BBQ Platter (Sample)</h3><p>Mixed BBQ — tikka, seekh kabab and malai boti.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Dine-In</h3><p>Comfortable dine-in with family and friends, open late till 2 AM.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Takeaway</h3><p>Order your favourite food and take it home, fresh and hot.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Chicken Karahi (Sample)</h3><p>A full karahi, cooked fresh — a house favourite.</p><div class="price">Rs. 1,200<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Biryani (Sample)</h3><p>Fragrant rice and chicken, served hot with raita.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Zinger Burger (Sample)</h3><p>Crispy zinger with fries — a quick favourite.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>BBQ Platter (Sample)</h3><p>Mixed BBQ — tikka, seekh kabab and malai boti.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Danny&#x27;s Restaurant&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Danny&#x27;s Restaurant&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Danny&#x27;s Restaurant</h2>
 <p>Danny&#x27;s Restaurant is located at Sitara Villas, Canal Expressway, Faisalabad, and stays open late — daily from 5 PM till 2 AM. Come for dinner with family, or a late-night meal with friends.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Open Late</strong><br><span style="color:var(--mut)">Serving daily from 5 PM till 2 AM — even late at night.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Family Dining</strong><br><span style="color:var(--mut)">A comfortable place to eat with family and friends.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Takeaway Available</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and take your food home.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Open Late</strong><br><span style="color:var(--mut)">Serving daily from 5 PM till 2 AM — even late at night.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Family Dining</strong><br><span style="color:var(--mut)">A comfortable place to eat with family and friends.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Takeaway Available</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and take your food home.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>What time does the restaurant open?</summary><p>Daily from 5 PM till 2 AM.</p></details>
-<details><summary>Can I order takeaway?</summary><p>Yes — call or WhatsApp your order and collect it fresh.</p></details>
-<details><summary>Are the menu prices on this page final?</summary><p>No — these are sample prices. The restaurant&#x27;s own final menu and prices will be confirmed on call or WhatsApp.</p></details>
+<details class="rv"><summary>What time does the restaurant open?</summary><p>Daily from 5 PM till 2 AM.</p></details>
+<details class="rv"><summary>Can I order takeaway?</summary><p>Yes — call or WhatsApp your order and collect it fresh.</p></details>
+<details class="rv"><summary>Are the menu prices on this page final?</summary><p>No — these are sample prices. The restaurant&#x27;s own final menu and prices will be confirmed on call or WhatsApp.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Danny&#x27;s Restaurant</b> &middot; Sitara Villas, Canal Expressway, Faisalabad &middot; +92 328 6665556
 <div class="fine">This is a sample website prepared for Danny&#x27;s Restaurant — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>

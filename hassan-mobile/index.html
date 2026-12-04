@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Repair &amp; Accessories</h2>
 <p class="sub">Expert mobile repairing and genuine accessories — sample charges below. Final charges depend on your phone model and problem.</p>
 <div class="grid">
-<div class="card"><h3>Screen Replacement (Sample)</h3><p>Broken or cracked screen replaced with care.</p><div class="price">Rs. 2,500<small>SAMPLE</small></div></div>
-<div class="card"><h3>Battery Replacement (Sample)</h3><p>New battery for phones that drain too fast.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
-<div class="card"><h3>Charging Port Repair (Sample)</h3><p>Charging problems fixed — port cleaning and replacement.</p><div class="price">Rs. 1,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Software &amp; Unlocking (Sample)</h3><p>Software updates, flashing and unlocking.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
-<div class="card"><h3>Water Damage Repair (Sample)</h3><p>Water-damaged phones checked and repaired.</p><div class="price">Rs. 2,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Mobile Accessories</h3><p>Covers, protectors, chargers, handsfree and more.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Screen Replacement (Sample)</h3><p>Broken or cracked screen replaced with care.</p><div class="price">Rs. 2,500<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Battery Replacement (Sample)</h3><p>New battery for phones that drain too fast.</p><div class="price">Rs. 1,500<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Charging Port Repair (Sample)</h3><p>Charging problems fixed — port cleaning and replacement.</p><div class="price">Rs. 1,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Software &amp; Unlocking (Sample)</h3><p>Software updates, flashing and unlocking.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Water Damage Repair (Sample)</h3><p>Water-damaged phones checked and repaired.</p><div class="price">Rs. 2,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Mobile Accessories</h3><p>Covers, protectors, chargers, handsfree and more.</p><div class="price" style="font-size:15px">Price on call</div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Hassan Mobile &amp; Repairing Centre&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Hassan Mobile &amp; Repairing Centre&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Hassan Mobile &amp; Repairing Centre</h2>
 <p>Hassan Mobile &amp; Repairing Centre is located at 1023-C, Faisalabad, open daily from 9 AM to 11 PM. Bring your phone for a checkup — the problem and charges are explained before any repair begins.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Checkup First</strong><br><span style="color:var(--mut)">Your phone is checked and the fault explained before repair.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Fair Charges</strong><br><span style="color:var(--mut)">Charges told in advance — no hidden costs.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>All Brands</strong><br><span style="color:var(--mut)">Repairing and accessories for all common mobile brands.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Checkup First</strong><br><span style="color:var(--mut)">Your phone is checked and the fault explained before repair.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Fair Charges</strong><br><span style="color:var(--mut)">Charges told in advance — no hidden costs.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>All Brands</strong><br><span style="color:var(--mut)">Repairing and accessories for all common mobile brands.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>How long does a repair take?</summary><p>It depends on the problem — many repairs are done the same day. Ask on WhatsApp for your model.</p></details>
-<details><summary>How much will my repair cost?</summary><p>Charges depend on your phone model and the fault. Send your model and problem on WhatsApp for an estimate.</p></details>
-<details><summary>Are the charges on this page final?</summary><p>No — these are sample charges. Final charges are confirmed after checking your phone.</p></details>
+<details class="rv"><summary>How long does a repair take?</summary><p>It depends on the problem — many repairs are done the same day. Ask on WhatsApp for your model.</p></details>
+<details class="rv"><summary>How much will my repair cost?</summary><p>Charges depend on your phone model and the fault. Send your model and problem on WhatsApp for an estimate.</p></details>
+<details class="rv"><summary>Are the charges on this page final?</summary><p>No — these are sample charges. Final charges are confirmed after checking your phone.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Hassan Mobile &amp; Repairing Centre</b> &middot; 1023-C, Faisalabad &middot; +92 300 0144400
 <div class="fine">This is a sample website prepared for Hassan Mobile &amp; Repairing Centre — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>

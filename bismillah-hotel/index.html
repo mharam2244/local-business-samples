@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Our Food</h2>
 <p class="sub">Fresh Pakistani food every day — sample menu below. The hotel&#x27;s own menu and prices will be added on the final website.</p>
 <div class="grid">
-<div class="card"><h3>Dine-In</h3><p>Sit and eat comfortably with family and friends.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Takeaway</h3><p>Fresh food packed to take home.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Chicken Karahi (Sample)</h3><p>Desi-style chicken karahi, cooked fresh.</p><div class="price">Rs. 1,100<small>SAMPLE</small></div></div>
-<div class="card"><h3>Chicken Biryani (Sample)</h3><p>Fragrant biryani served with raita and salad.</p><div class="price">Rs. 320<small>SAMPLE</small></div></div>
-<div class="card"><h3>BBQ Tikka (Sample)</h3><p>Charcoal-grilled tikka, served hot.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div>
-<div class="card"><h3>Daal Fry &amp; Naan (Sample)</h3><p>Simple, homely daal fry with fresh naan.</p><div class="price">Rs. 300<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Dine-In</h3><p>Sit and eat comfortably with family and friends.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Takeaway</h3><p>Fresh food packed to take home.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Chicken Karahi (Sample)</h3><p>Desi-style chicken karahi, cooked fresh.</p><div class="price">Rs. 1,100<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Chicken Biryani (Sample)</h3><p>Fragrant biryani served with raita and salad.</p><div class="price">Rs. 320<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>BBQ Tikka (Sample)</h3><p>Charcoal-grilled tikka, served hot.</p><div class="price">Rs. 450<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Daal Fry &amp; Naan (Sample)</h3><p>Simple, homely daal fry with fresh naan.</p><div class="price">Rs. 300<small>SAMPLE</small></div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Bismillah Hotel&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Bismillah Hotel&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Bismillah Hotel</h2>
 <p>Bismillah Hotel is located at Tanzeb Chowk, Maqbool Road, Faisalabad, serving Pakistani food daily from 11 AM to 11 PM. A simple, honest place for a good desi meal — dine in or take away.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Fresh Daily</strong><br><span style="color:var(--mut)">Food cooked fresh every day, from 11 AM to 11 PM.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Desi Taste</strong><br><span style="color:var(--mut)">Classic Pakistani dishes, made the traditional way.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Easy to Reach</strong><br><span style="color:var(--mut)">Right at Tanzeb Chowk, Maqbool Road — easy to find.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Fresh Daily</strong><br><span style="color:var(--mut)">Food cooked fresh every day, from 11 AM to 11 PM.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Desi Taste</strong><br><span style="color:var(--mut)">Classic Pakistani dishes, made the traditional way.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Easy to Reach</strong><br><span style="color:var(--mut)">Right at Tanzeb Chowk, Maqbool Road — easy to find.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>What are the opening hours?</summary><p>Daily 11 AM to 11 PM.</p></details>
-<details><summary>Can I take food away?</summary><p>Yes — call or WhatsApp your order for takeaway.</p></details>
-<details><summary>Are the menu prices on this page final?</summary><p>No — these are sample prices. The hotel&#x27;s own final menu and prices will be confirmed on call or WhatsApp.</p></details>
+<details class="rv"><summary>What are the opening hours?</summary><p>Daily 11 AM to 11 PM.</p></details>
+<details class="rv"><summary>Can I take food away?</summary><p>Yes — call or WhatsApp your order for takeaway.</p></details>
+<details class="rv"><summary>Are the menu prices on this page final?</summary><p>No — these are sample prices. The hotel&#x27;s own final menu and prices will be confirmed on call or WhatsApp.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Bismillah Hotel</b> &middot; Tanzeb Chowk, Maqbool Road, Faisalabad &middot; +92 313 6719171
 <div class="fine">This is a sample website prepared for Bismillah Hotel — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>

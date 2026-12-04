@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Our Dental Services</h2>
 <p class="sub">Complete dental care for the whole family. Select a service and book on WhatsApp.</p>
 <div class="grid">
-<div class="card"><h3>General Checkup</h3><p>Complete dental examination and advice for healthy teeth and gums.</p><div class="price">Rs. 500<small>SAMPLE</small></div></div>
-<div class="card"><h3>Teeth Cleaning &amp; Polishing</h3><p>Scaling and polishing for clean, fresh and healthy teeth.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Tooth Filling</h3><p>Safe and lasting fillings for cavities and damaged teeth.</p><div class="price">Rs. 2,500<small>SAMPLE</small></div></div>
-<div class="card"><h3>Root Canal Treatment</h3><p>Painless root canal treatment to save your natural tooth.</p><div class="price">Rs. 12,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Braces &amp; Aligners</h3><p>Straighten your teeth with braces or clear aligners.</p><div class="price">Rs. 80,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Tooth Extraction</h3><p>Safe and gentle tooth removal when needed.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>General Checkup</h3><p>Complete dental examination and advice for healthy teeth and gums.</p><div class="price">Rs. 500<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Teeth Cleaning &amp; Polishing</h3><p>Scaling and polishing for clean, fresh and healthy teeth.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Tooth Filling</h3><p>Safe and lasting fillings for cavities and damaged teeth.</p><div class="price">Rs. 2,500<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Root Canal Treatment</h3><p>Painless root canal treatment to save your natural tooth.</p><div class="price">Rs. 12,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Braces &amp; Aligners</h3><p>Straighten your teeth with braces or clear aligners.</p><div class="price">Rs. 80,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Tooth Extraction</h3><p>Safe and gentle tooth removal when needed.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Asad Dental Clinic&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Asad Dental Clinic&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Asad Dental Clinic</h2>
 <p>Asad Dental Clinic is located on Jaranwala Road, Madina Town, Faisalabad. Patients can visit for a routine checkup or any dental problem — clean equipment, careful treatment and clear advice are the focus of every visit.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Easy Booking</strong><br><span style="color:var(--mut)">Confirm your visit time in minutes by call or WhatsApp.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Clean &amp; Careful Care</strong><br><span style="color:var(--mut)">Hygiene and patient comfort come first in every treatment.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Fair Guidance</strong><br><span style="color:var(--mut)">Clear advice on your treatment — no confusion, no hurry.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Easy Booking</strong><br><span style="color:var(--mut)">Confirm your visit time in minutes by call or WhatsApp.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Clean &amp; Careful Care</strong><br><span style="color:var(--mut)">Hygiene and patient comfort come first in every treatment.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Fair Guidance</strong><br><span style="color:var(--mut)">Clear advice on your treatment — no confusion, no hurry.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>Do I need an appointment before visiting?</summary><p>It is better to confirm your time by call or WhatsApp, so you do not have to wait.</p></details>
-<details><summary>Are the prices on this page final?</summary><p>No — these are sample prices. The clinic&#x27;s own final prices will be confirmed on call or WhatsApp.</p></details>
-<details><summary>What are the clinic timings?</summary><p>Daily 10 AM to 10 PM. On Friday the clinic opens at 5 PM and closes at 10 PM.</p></details>
+<details class="rv"><summary>Do I need an appointment before visiting?</summary><p>It is better to confirm your time by call or WhatsApp, so you do not have to wait.</p></details>
+<details class="rv"><summary>Are the prices on this page final?</summary><p>No — these are sample prices. The clinic&#x27;s own final prices will be confirmed on call or WhatsApp.</p></details>
+<details class="rv"><summary>What are the clinic timings?</summary><p>Daily 10 AM to 10 PM. On Friday the clinic opens at 5 PM and closes at 10 PM.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Asad Dental Clinic</b> &middot; Jaranwala Road, Madina Town, Faisalabad &middot; +92 322 7630600
 <div class="fine">This is a sample website prepared for Asad Dental Clinic — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>

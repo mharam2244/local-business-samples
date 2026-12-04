@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Fresh From the Bakery</h2>
 <p class="sub">Baked fresh every morning — sample items below. The bakery&#x27;s own items and prices will be added on the final website.</p>
 <div class="grid">
-<div class="card"><h3>Fresh Bread (Sample)</h3><p>Soft, fresh bread baked every morning.</p><div class="price">Rs. 120<small>SAMPLE</small></div></div>
-<div class="card"><h3>Cake — Per Pound (Sample)</h3><p>Fresh cream cake for birthdays and occasions.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
-<div class="card"><h3>Sweets — Per Kg (Sample)</h3><p>Fresh sweets for every day and every occasion.</p><div class="price">Rs. 700<small>SAMPLE</small></div></div>
-<div class="card"><h3>Biscuits &amp; Rusk (Sample)</h3><p>Crisp biscuits and rusk, baked fresh.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
-<div class="card"><h3>Nimko &amp; Snacks (Sample)</h3><p>Fresh nimko and snacks for tea time.</p><div class="price">Rs. 300<small>SAMPLE</small></div></div>
-<div class="card"><h3>Party Orders</h3><p>Cakes and sweets for weddings, birthdays and events — order in advance.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Fresh Bread (Sample)</h3><p>Soft, fresh bread baked every morning.</p><div class="price">Rs. 120<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Cake — Per Pound (Sample)</h3><p>Fresh cream cake for birthdays and occasions.</p><div class="price">Rs. 800<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Sweets — Per Kg (Sample)</h3><p>Fresh sweets for every day and every occasion.</p><div class="price">Rs. 700<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Biscuits &amp; Rusk (Sample)</h3><p>Crisp biscuits and rusk, baked fresh.</p><div class="price">Rs. 350<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Nimko &amp; Snacks (Sample)</h3><p>Fresh nimko and snacks for tea time.</p><div class="price">Rs. 300<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Party Orders</h3><p>Cakes and sweets for weddings, birthdays and events — order in advance.</p><div class="price" style="font-size:15px">Price on call</div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Baba Ji Bakers&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Baba Ji Bakers&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Baba Ji Bakers</h2>
 <p>Baba Ji Bakers is located on Ghosia Road, Faisalabad, and opens early — daily from 6 AM to 9 PM. Bread, cakes and sweets are baked fresh every morning for the neighbourhood.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Baked Fresh Daily</strong><br><span style="color:var(--mut)">Fresh from the oven every morning, from 6 AM.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Cakes for Occasions</strong><br><span style="color:var(--mut)">Birthday and event cakes — order in advance.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Easy Orders</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and collect fresh.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Baked Fresh Daily</strong><br><span style="color:var(--mut)">Fresh from the oven every morning, from 6 AM.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Cakes for Occasions</strong><br><span style="color:var(--mut)">Birthday and event cakes — order in advance.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Easy Orders</strong><br><span style="color:var(--mut)">Order on call or WhatsApp and collect fresh.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>What time does the bakery open?</summary><p>Daily 6 AM to 9 PM.</p></details>
-<details><summary>Can I order a cake for a birthday?</summary><p>Yes — call or WhatsApp in advance with your date and size.</p></details>
-<details><summary>Are the prices on this page final?</summary><p>No — these are sample prices. The bakery&#x27;s own final items and prices will be confirmed on call or WhatsApp.</p></details>
+<details class="rv"><summary>What time does the bakery open?</summary><p>Daily 6 AM to 9 PM.</p></details>
+<details class="rv"><summary>Can I order a cake for a birthday?</summary><p>Yes — call or WhatsApp in advance with your date and size.</p></details>
+<details class="rv"><summary>Are the prices on this page final?</summary><p>No — these are sample prices. The bakery&#x27;s own final items and prices will be confirmed on call or WhatsApp.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Baba Ji Bakers</b> &middot; Ghosia Road, Faisalabad &middot; +92 321 7800016
 <div class="fine">This is a sample website prepared for Baba Ji Bakers — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>

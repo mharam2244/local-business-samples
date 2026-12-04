@@ -69,6 +69,27 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
   section{padding:40px 0}
   .hero{padding:48px 0 40px}
 }
+/* --- Classic styling + light animations (4 Dec 2026) --- */
+/* Classic touch: a short gold rule under every section heading */
+h2{position:relative;padding-bottom:12px}
+h2::after{content:"";display:block;width:54px;height:3px;background:var(--a);border-radius:2px;margin-top:12px}
+/* Hero entrance — bold and quick */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{animation:fadeUp .6s ease both}
+.hero .lead{animation:fadeUp .6s .1s ease both}
+.hero .cta{animation:fadeUp .6s .2s ease both}
+.hero .chips{animation:fadeUp .6s .3s ease both}
+/* Scroll reveal — tiny inline JS adds .in when an element enters view */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+/* Bold hover: cards lift, buttons rise */
+.card{transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(15,23,42,.14)}
+.btn{transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(15,23,42,.2)}
+.tick b{display:inline-block;transition:transform .2s ease}
+.tick:hover b{transform:scale(1.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -97,26 +118,26 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <h2>Train With Us</h2>
 <p class="sub">Fitness for every goal — sample membership plans below. The gym&#x27;s own plans and fees will be added on the final website.</p>
 <div class="grid">
-<div class="card"><h3>Strength Training</h3><p>Weight training with proper equipment and guidance.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Cardio</h3><p>Cardio machines for stamina, fitness and fat burning.</p><div class="price" style="font-size:15px">Price on call</div></div>
-<div class="card"><h3>Monthly Membership (Sample)</h3><p>One month full gym access.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>3-Month Membership (Sample)</h3><p>Three months of training at a better rate.</p><div class="price">Rs. 8,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>6-Month Membership (Sample)</h3><p>Six months — for serious, steady results.</p><div class="price">Rs. 15,000<small>SAMPLE</small></div></div>
-<div class="card"><h3>Weight Loss &amp; Fitness (Sample)</h3><p>A guided plan for weight loss and fitness.</p><div class="price">Rs. 5,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Strength Training</h3><p>Weight training with proper equipment and guidance.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Cardio</h3><p>Cardio machines for stamina, fitness and fat burning.</p><div class="price" style="font-size:15px">Price on call</div></div>
+<div class="card rv"><h3>Monthly Membership (Sample)</h3><p>One month full gym access.</p><div class="price">Rs. 3,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>3-Month Membership (Sample)</h3><p>Three months of training at a better rate.</p><div class="price">Rs. 8,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>6-Month Membership (Sample)</h3><p>Six months — for serious, steady results.</p><div class="price">Rs. 15,000<small>SAMPLE</small></div></div>
+<div class="card rv"><h3>Weight Loss &amp; Fitness (Sample)</h3><p>A guided plan for weight loss and fitness.</p><div class="price">Rs. 5,000<small>SAMPLE</small></div></div>
 </div>
-<div class="note"><strong>Sample prices:</strong> the rates shown here are samples only — Global Fitness Gym&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
+<div class="note rv"><strong>Sample prices:</strong> the rates shown here are samples only — Global Fitness Gym&rsquo;s own prices will be added on the final website. For today&rsquo;s price, please call or WhatsApp.</div>
 </div></section>
 <section class="about" id="about"><div class="wrap">
 <h2>About Global Fitness Gym</h2>
 <p>Global Fitness Gym is located on the 2nd Floor of 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad. Open daily from 6:30 AM to 11:50 PM, so you can train before work, after work, or any time in between.</p>
 <div class="ticks">
-<div class="tick"><b>&#10003;</b><div><strong>Open Long Hours</strong><br><span style="color:var(--mut)">Daily 6:30 AM to 11:50 PM — train on your own schedule.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Full Equipment</strong><br><span style="color:var(--mut)">Strength and cardio equipment for every workout.</span></div></div>
-<div class="tick"><b>&#10003;</b><div><strong>Guidance for Every Goal</strong><br><span style="color:var(--mut)">Weight loss, muscle building or general fitness.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Open Long Hours</strong><br><span style="color:var(--mut)">Daily 6:30 AM to 11:50 PM — train on your own schedule.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Full Equipment</strong><br><span style="color:var(--mut)">Strength and cardio equipment for every workout.</span></div></div>
+<div class="tick rv"><b>&#10003;</b><div><strong>Guidance for Every Goal</strong><br><span style="color:var(--mut)">Weight loss, muscle building or general fitness.</span></div></div>
 </div>
 </div></section>
 <section id="visit"><div class="wrap">
-<div class="contact-card">
+<div class="contact-card rv">
 <div>
 <h2>Visit Us / Contact</h2>
 <p>Call or WhatsApp for booking, orders and details — we reply as soon as possible.</p>
@@ -134,13 +155,18 @@ footer .fine{opacity:.75;font-size:13px;margin-top:8px}
 <section id="faq"><div class="wrap">
 <h2>Common Questions</h2>
 <p class="sub">Quick answers — for anything else, just call or WhatsApp.</p>
-<details><summary>What are the gym timings?</summary><p>Daily 6:30 AM to 11:50 PM.</p></details>
-<details><summary>How do I join?</summary><p>Call or WhatsApp to confirm your membership — the team will guide you.</p></details>
-<details><summary>Are the membership fees on this page final?</summary><p>No — these are sample fees. The gym&#x27;s own final plans and fees will be confirmed on call or WhatsApp.</p></details>
+<details class="rv"><summary>What are the gym timings?</summary><p>Daily 6:30 AM to 11:50 PM.</p></details>
+<details class="rv"><summary>How do I join?</summary><p>Call or WhatsApp to confirm your membership — the team will guide you.</p></details>
+<details class="rv"><summary>Are the membership fees on this page final?</summary><p>No — these are sample fees. The gym&#x27;s own final plans and fees will be confirmed on call or WhatsApp.</p></details>
 </div></section>
 <footer><div class="wrap">
 <b>Global Fitness Gym</b> &middot; 2nd Floor, 99 Heights, Samundri Road, near Nagina Sweets, Faisalabad &middot; +92 307 1225243
 <div class="fine">This is a sample website prepared for Global Fitness Gym — the final website will carry the business&rsquo;s own photos, services and prices. Sample website prepared by Muhammad Haram, Faisalabad &middot; WhatsApp 0310 7520443.</div>
 </div></footer>
+<script>
+// Light scroll reveal — no libraries, ~10 lines
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});})();
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </body>
 </html>
