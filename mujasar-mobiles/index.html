@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mujasar Mobiles And Computer Repairing Lab — Mobile &amp; Computer Repair | Mansoorabad, Faisalabad</title>
+<meta name="description" content="Mujasar Mobiles And Computer Repairing Lab — mobile and computer repairing in Mansoorabad, Faisalabad. 66 Foot Bazaar, Opposite Ibrahimi Masjid. Call 0336 0001215.">
+<style>
+:root{--dark:#0d1117;--dark2:#161d27;--blue:#2f81f7;--cyan:#39c5cf;--ink:#e6edf3;--muted:#9aa7b4;--card:#1a2230;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--dark);line-height:1.65}
+h1,h2,h3{font-family:'Segoe UI',Arial,sans-serif;letter-spacing:-.3px}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1140px;margin:0 auto;padding:0 22px}
+/* header */
+header{background:rgba(13,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid #232d3b;position:sticky;top:0;z-index:50}
+header .container{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:14px;flex-wrap:wrap}
+.logo{font-size:1.2rem;font-weight:800;color:#fff}
+.logo span{color:var(--cyan)}
+.nav{display:flex;gap:26px;list-style:none;font-weight:600;font-size:.95rem}
+.nav a{color:var(--muted);transition:.25s}
+.nav a:hover{color:var(--cyan)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:12px 26px;border-radius:8px;transition:.3s;border:2px solid var(--blue)}
+.btn:hover{background:#1f6feb;transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,129,247,.4)}
+.btn.ghost{background:transparent;color:var(--cyan);border-color:var(--cyan)}
+.btn.ghost:hover{background:var(--cyan);color:#062a2e}
+/* hero — dark with glowing accent, image right */
+.hero{background:radial-gradient(ellipse at 80% 20%,rgba(47,129,247,.22) 0%,transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(57,197,207,.14) 0%,transparent 50%),var(--dark)}
+.hero .container{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding-top:76px;padding-bottom:76px}
+.hero .tag{display:inline-block;background:rgba(57,197,207,.14);color:var(--cyan);font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;border-radius:20px;border:1px solid rgba(57,197,207,.4)}
+.hero h1{font-size:2.6rem;line-height:1.15;margin:18px 0;animation:rise .8s ease both}
+.hero h1 span{color:var(--cyan)}
+.hero p{color:var(--muted);font-size:1.06rem;margin-bottom:28px;animation:rise .8s .15s ease both}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;animation:rise .8s .3s ease both}
+.hero-img{border-radius:16px;overflow:hidden;border:1px solid #2a3648;box-shadow:0 0 0 6px rgba(47,129,247,.08),0 24px 48px rgba(0,0,0,.5);animation:fadeIn 1s .2s ease both}
+.hero-img img{width:100%;height:420px;object-fit:cover;transition:transform .6s}
+.hero-img:hover img{transform:scale(1.04)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+/* stats bar */
+.stats{border-top:1px solid #232d3b;border-bottom:1px solid #232d3b;background:var(--dark2)}
+.stats .container{display:flex;justify-content:space-around;text-align:center;padding-top:28px;padding-bottom:28px;flex-wrap:wrap;gap:20px}
+.stats b{font-size:1.9rem;display:block;color:var(--cyan)}
+.stats span{font-size:.88rem;color:var(--muted)}
+/* sections */
+section{padding:70px 0}
+.sec-head{max-width:680px;margin:0 auto 44px;text-align:center}
+.sec-head h2{font-size:2rem;color:#fff;margin-bottom:10px}
+.sec-head h2 span{color:var(--cyan)}
+.sec-head p{color:var(--muted)}
+/* services — dark cards with icons */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc{background:var(--card);border:1px solid #263242;border-radius:14px;padding:30px;transition:.35s;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan));opacity:0;transition:.3s}
+.svc:hover{transform:translateY(-6px);border-color:var(--blue)}
+.svc:hover::before{opacity:1}
+.svc .ico{font-size:2rem}
+.svc h3{color:#fff;margin:12px 0 8px;font-size:1.2rem}
+.svc p{color:var(--muted);font-size:.96rem}
+.svc ul{list-style:none;margin-top:12px}
+.svc li{padding:5px 0 5px 24px;position:relative;color:#c9d4de;font-size:.95rem}
+.svc li::before{content:"▸";position:absolute;left:0;color:var(--cyan)}
+/* how it works — vertical timeline */
+.steps{max-width:760px;margin:0 auto}
+.step{display:grid;grid-template-columns:56px 1fr;gap:22px;padding-bottom:34px;position:relative}
+.step::before{content:"";position:absolute;left:27px;top:56px;bottom:0;width:2px;background:#263242}
+.step:last-child::before{display:none}
+.step .dot{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;box-shadow:0 0 0 6px rgba(47,129,247,.15)}
+.step h3{color:#fff;margin-bottom:6px}
+.step p{color:var(--muted)}
+/* gallery strip */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gal figure{border-radius:14px;overflow:hidden;border:1px solid #263242;transition:.35s}
+.gal figure:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.gal img{width:100%;height:230px;object-fit:cover}
+.gal figcaption{padding:14px 16px;background:var(--card);color:#c9d4de;font-weight:600;font-size:.95rem}
+/* contact */
+.contact{background:var(--dark2)}
+.contact .container{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.c-card{background:var(--card);border:1px solid #263242;border-radius:14px;padding:34px}
+.c-card h3{color:#fff;margin-bottom:16px;font-size:1.3rem}
+.c-card p{color:var(--muted);margin-bottom:10px}
+.c-card .big{font-size:1.35rem;font-weight:700;color:var(--cyan)}
+.c-card .btn{margin-top:14px;margin-right:10px}
+.map-card{background:linear-gradient(135deg,#12233d,#0e2a33);border:1px solid #263242;border-radius:14px;padding:34px;display:flex;flex-direction:column;justify-content:center}
+.map-card h3{color:#fff;margin-bottom:12px;font-size:1.3rem}
+.map-card p{color:var(--muted);margin-bottom:20px}
+footer{background:#080b10;color:#7d8b9b;text-align:center;padding:28px 20px;font-size:.9rem;border-top:1px solid #1c2531}
+footer a{color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){
+  .hero .container{grid-template-columns:1fr}
+  .svc-grid,.gal,.contact .container{grid-template-columns:1fr}
+  .hero h1{font-size:2.1rem}
+  .hero-img img{height:300px}
+}
+@media(max-width:560px){
+  .nav{gap:14px;font-size:.88rem}
+  .step{grid-template-columns:44px 1fr}
+  .step .dot{width:44px;height:44px;font-size:1rem}
+  .step::before{left:21px}
+}
+</style>
+</head>
+<body>
+<header><div class="container">
+  <a class="logo" href="#">Mujasar <span>Mobiles</span> <span style="color:#9aa7b4;font-weight:600;font-size:.9rem">&amp; Computer Repairing Lab</span></a>
+  <nav><ul class="nav">
+    <li><a href="#services">Repairs</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn" href="tel:+923360001215">0336 0001215</a>
+</div></header>
+
+<section class="hero"><div class="container">
+  <div>
+    <span class="tag">Mobile &amp; Computer Repairing Lab</span>
+    <h1>Broken phone or slow computer? <span>We fix it — properly.</span></h1>
+    <p>Mujasar Mobiles And Computer Repairing Lab in Mansoorabad, Faisalabad — expert repair for your mobiles and computers, at 66 Foot Bazaar, opposite Ibrahimi Masjid.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+923360001215">Call 0336 0001215</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Mujasar%20Mobiles%20And%20Computer%20Repairing%20Lab%2C%2066%20Foot%20Bazaar%2C%20Opposite%20Ibrahimi%20Masjid%2C%20Mansoorabad%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Smartphone on a workbench"></div>
+</div></section>
+
+<div class="stats"><div class="container">
+  <div><b><span class="counter" data-target="2">0</span></b><span>Repair Services — Mobiles &amp; Computers</span></div>
+  <div><b>1</b><span>Lab in Mansoorabad</span></div>
+  <div><b>100%</b><span>Checked Before Delivery</span></div>
+</div></div>
+
+<section id="services"><div class="container">
+  <div class="sec-head reveal">
+    <h2>What We <span>Repair</span></h2>
+    <p>One lab, two specialities — your mobile and your computer, repaired by people who do this every day.</p>
+  </div>
+  <div class="svc-grid">
+    <article class="svc reveal">
+      <div class="ico">📱</div>
+      <h3>Mobile Repairing</h3>
+      <p>Your phone is your whole day — calls, WhatsApp, photos, work. When it stops working, you need it back fast and fixed right.</p>
+      <ul>
+        <li>Mobile repairing — checked and repaired</li>
+      </ul>
+    </article>
+    <article class="svc reveal">
+      <div class="ico">💻</div>
+      <h3>Computer Repairing</h3>
+      <p>Slow laptop, a computer that will not start, or a machine full of errors — bring it to the lab and we will diagnose it properly.</p>
+      <ul>
+        <li>Computer repairing — checked and repaired</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="container">
+  <div class="sec-head reveal">
+    <h2>How It <span>Works</span></h2>
+    <p>Simple, honest, no surprises — three steps from broken to fixed.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><div class="dot">1</div><div><h3>Bring It In</h3><p>Visit our lab at 66 Foot Bazaar, Mansoorabad — opposite Ibrahimi Masjid. Or call 0336 0001215 first and tell us the problem.</p></div></div>
+    <div class="step reveal"><div class="dot">2</div><div><h3>We Diagnose It</h3><p>We check your mobile or computer, find the real fault, and tell you clearly what needs fixing before any work starts.</p></div></div>
+    <div class="step reveal"><div class="dot">3</div><div><h3>You Get It Back Working</h3><p>We repair it, test it, and hand it back only when it is working properly.</p></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="container">
+  <div class="sec-head reveal">
+    <h2>Inside the <span>Lab</span></h2>
+    <p>A proper repairing lab, with the tools and the know-how to handle your devices with care.</p>
+  </div>
+  <div class="gal">
+    <figure class="reveal"><img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Laptop on a repair workbench" loading="lazy"><figcaption>Computer Repairing</figcaption></figure>
+    <figure class="reveal"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Circuit board close-up" loading="lazy"><figcaption>Hardware &amp; Chip-Level Work</figcaption></figure>
+    <figure class="reveal"><img src="https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Technician repairing a device" loading="lazy"><figcaption>Expert Hands, Careful Work</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <div class="c-card reveal">
+    <h3>Visit the Lab</h3>
+    <p><strong>Address</strong><br>66 Foot Bazaar, Opposite Ibrahimi Masjid,<br>Mansoorabad, Faisalabad</p>
+    <p><strong>Phone</strong><br><a class="big" href="tel:+923360001215">0336 0001215</a></p>
+    <a class="btn" href="tel:+923360001215">Call the Lab</a>
+    <a class="btn ghost" href="https://wa.me/923360001215">WhatsApp Us</a>
+  </div>
+  <div class="map-card reveal">
+    <h3>Find Us on the Map</h3>
+    <p>We are at 66 Foot Bazaar, opposite Ibrahimi Masjid, Mansoorabad. Tap below to open our location in Google Maps and get directions.</p>
+    <div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mujasar%20Mobiles%20And%20Computer%20Repairing%20Lab%2C%2066%20Foot%20Bazaar%2C%20Opposite%20Ibrahimi%20Masjid%2C%20Mansoorabad%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  </div>
+</div></section>
+
+<footer>
+  <p>Mujasar Mobiles And Computer Repairing Lab — 66 Foot Bazaar, Opposite Ibrahimi Masjid, Mansoorabad, Faisalabad &nbsp;|&nbsp; <a href="tel:+923360001215">0336 0001215</a></p>
+  <p style="margin-top:8px;font-size:.82rem">Photos are illustrative stock images; the live site will use the business's real photos.</p>
+</footer>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.target,n=0,step=Math.max(1,Math.round(t/40));var iv=setInterval(function(){n+=step;if(n>=t){n=t;clearInterval(iv);}el.textContent=n;},30);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.counter').forEach(function(el){cio.observe(el);});
+</script>
+</body>
+</html>
