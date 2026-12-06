@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wasta Foods — Fast Food, Free Home Delivery | Sadar Bazar, Faisalabad</title>
+<meta name="description" content="Wasta Foods — fast food in Sadar Bazar, Ghulam Muhammad Abad, Faisalabad. Zinger burger, pizza, fries and free home delivery. Open every day 3 PM – 3 AM. Order on WhatsApp: 0302 8652299.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--char:#171310;--char2:#221b15;--amber:#f6a609;--amber2:#ffcf5c;--red:#e2483d;--cream:#fff7ec;--ink:#241c14;--grey:#7a6a5c;--green:#25d366}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit}
+img{display:block;max-width:100%}
+.topbar{background:var(--char);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 6vw;gap:14px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:900;letter-spacing:.14em;text-decoration:none}
+.logo span{color:var(--amber)}
+.topbar .open{font-size:.9rem;color:#ffe1a1}
+.topbar .open b{color:var(--amber)}
+.call-btn{background:var(--amber);color:var(--char);padding:9px 20px;border-radius:30px;font-weight:800;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.call-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(246,166,9,.45)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;padding:70px 6vw 64px;background:linear-gradient(115deg,var(--char) 0%,var(--char2) 62%,#3a2a12 100%);color:#fff;overflow:hidden}
+.hero-copy{animation:fadeUp 1s ease both}
+.kicker{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:.82rem;letter-spacing:.14em;padding:6px 14px;border-radius:30px;margin-bottom:18px;animation:pulse 2.2s ease-in-out infinite}
+.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);line-height:1.05;font-weight:900;text-transform:uppercase}
+.hero h1 span{color:var(--amber)}
+.hero p{color:#f0ddba;font-size:1.12rem;margin:18px 0 28px;max-width:520px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:800;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.4)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:2px solid var(--amber)}
+.hero-photos{position:relative;min-height:380px;animation:fadeUp 1s .15s ease both}
+.hero-photos .main{width:78%;height:340px;object-fit:cover;border-radius:20px;box-shadow:0 24px 48px rgba(0,0,0,.5);animation:slowZoom 18s ease-out both}
+.hero-photos .small{position:absolute;right:0;bottom:-8px;width:52%;height:210px;object-fit:cover;border-radius:16px;border:5px solid var(--cream);box-shadow:0 18px 36px rgba(0,0,0,.5)}
+.price-tag{position:absolute;left:-6px;bottom:36px;background:var(--amber);color:var(--char);font-weight:900;padding:12px 18px;border-radius:14px;box-shadow:0 12px 26px rgba(0,0,0,.45);animation:bob 2.6s ease-in-out infinite}
+.price-tag small{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.marquee{background:var(--amber);color:var(--char);overflow:hidden;white-space:nowrap;padding:13px 0;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.95rem}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(-2deg)}}
+@keyframes slowZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+section{padding:72px 6vw}
+.section-head{text-align:center;max-width:640px;margin:0 auto 42px}
+.section-head .eyebrow{color:var(--red);letter-spacing:.26em;text-transform:uppercase;font-size:.78rem;font-weight:800}
+.section-head h2{font-size:2.1rem;margin:10px 0;text-transform:uppercase}
+.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.deal{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(23,19,16,.09);transition:transform .35s,box-shadow .35s;position:relative}
+.deal:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(246,166,9,.28)}
+.deal img{width:100%;height:200px;object-fit:cover}
+.deal-body{padding:22px}
+.deal .flag{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:20px}
+.deal-body h3{font-size:1.28rem;margin-bottom:6px}
+.deal-body p{color:var(--grey);font-size:.96rem}
+.price{font-size:1.5rem;font-weight:900;color:var(--red);margin-top:12px}
+.price small{font-size:.85rem;color:var(--grey);font-weight:600}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cat{position:relative;border-radius:16px;overflow:hidden;height:250px;cursor:pointer}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cat:hover img{transform:scale(1.1)}
+.cat span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-weight:800;font-size:1.15rem}
+.cat small{display:block;font-weight:400;font-size:.85rem;color:#ffe1a1}
+.order-band{background:var(--char);color:#fff;border-radius:20px;padding:56px 6vw;text-align:center;position:relative;overflow:hidden}
+.order-band h2{font-size:2rem;text-transform:uppercase;margin-bottom:10px}
+.order-band h2 span{color:var(--amber)}
+.order-band p{color:#f0ddba;max-width:560px;margin:0 auto 30px}
+.chat-steps{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.bubble{background:#fff;color:var(--ink);border-radius:16px 16px 16px 4px;padding:14px 20px;font-weight:700;max-width:250px;text-align:left;box-shadow:0 10px 24px rgba(0,0,0,.35);animation:fadeUp .8s ease both}
+.bubble:nth-child(2){animation-delay:.15s}
+.bubble:nth-child(3){animation-delay:.3s}
+.bubble b{color:var(--green)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.visit img{width:100%;height:340px;object-fit:cover;border-radius:18px}
+.visit h2{font-size:2rem;text-transform:uppercase;margin-bottom:14px}
+.visit p{color:var(--grey);margin-bottom:12px}
+.visit address{font-style:normal;line-height:1.9}
+.visit address strong{display:block;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;color:var(--red);margin-top:16px}
+.visit a.tel{font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none}
+.visit a.tel:hover{color:var(--red)}
+.hours{list-style:none;margin-top:8px}
+.hours li{display:flex;justify-content:space-between;border-bottom:2px dashed #f0d9a8;padding:10px 0;font-weight:600}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;background:var(--green);color:#fff;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:40px;box-shadow:0 12px 28px rgba(37,211,102,.5);animation:bob 2.6s ease-in-out infinite}
+footer{background:var(--char);color:#cbb9a8;text-align:center;padding:34px 6vw;font-size:.92rem}
+footer a{color:var(--amber)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:860px){
+.hero{grid-template-columns:1fr;padding:54px 6vw}
+.hero-photos{min-height:300px}
+.hero-photos .main{height:260px}
+.deals,.cats{grid-template-columns:1fr}
+.visit{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+<a class="logo" href="#">WASTA <span>FOODS</span></a>
+<span class="open">Open Every Day · <b>3:00 PM – 3:00 AM</b></span>
+<a class="call-btn" href="tel:+923028652299">Call 0302 8652299</a>
+</div>
+
+<section class="hero">
+<div class="hero-copy">
+<span class="kicker">SADAR BAZAR · GHULAM MUHAMMAD ABAD</span>
+<h1>Fast Food,<br>Fresh &amp; Hot.<br><span>Delivered Free.</span></h1>
+<p>Wasta Foods in Sadar Bazar — zinger burgers, pizza and fries, served fresh in a modern two-floor dine-in, or delivered free to your door, every day till 3 in the morning.</p>
+<div class="hero-actions">
+<a class="btn btn-wa" href="https://wa.me/923028652299?text=Hello%20Wasta%20Foods!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=31.43869%2C73.04791" target="_blank" rel="noopener">Find Us on Maps</a>
+</div>
+</div>
+<div class="hero-photos">
+<img class="main" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Fresh burger" loading="eager">
+<img class="small" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Fresh pizza" loading="lazy">
+<div class="price-tag"><small>Zinger Burger</small>Rs 450</div>
+</div>
+</section>
+
+<div class="marquee"><span>Free Home Delivery &nbsp;•&nbsp; Open Till 3 AM &nbsp;•&nbsp; Zinger Burger Rs 450 &nbsp;•&nbsp; 4 Burgers Rs 1,000 &nbsp;•&nbsp; Large Pizza + 1L Drink Rs 1,099 – 1,750 &nbsp;•&nbsp; Free Home Delivery &nbsp;•&nbsp; Open Till 3 AM &nbsp;•&nbsp; Zinger Burger Rs 450 &nbsp;•&nbsp; 4 Burgers Rs 1,000 &nbsp;•&nbsp; Large Pizza + 1L Drink Rs 1,099 – 1,750 &nbsp;•&nbsp;</span></div>
+
+<section>
+<div class="section-head reveal">
+<p class="eyebrow">Tonight's Deals</p>
+<h2>Our Best Prices</h2>
+<p style="color:var(--grey)">The deals Wasta Foods is known for — prices as advertised by the restaurant.</p>
+</div>
+<div class="deals">
+<article class="deal reveal">
+<span class="flag">Most Ordered</span>
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Zinger burger" loading="lazy">
+<div class="deal-body"><h3>Zinger Burger</h3><p>Crispy fried chicken fillet in a soft bun — the zinger everyone in Sadar Bazar asks for.</p><p class="price">Rs 450</p></div>
+</article>
+<article class="deal reveal">
+<span class="flag">Family Deal</span>
+<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Burgers and fries" loading="lazy">
+<div class="deal-body"><h3>4 Burgers</h3><p>Four burgers in one deal — enough for the whole family, or a serious appetite.</p><p class="price">Rs 1,000</p></div>
+</article>
+<article class="deal reveal">
+<span class="flag">Pizza Night</span>
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Large pizza" loading="lazy">
+<div class="deal-body"><h3>Large Pizza + 1L Drink</h3><p>A large pizza with a 1-litre drink — pizza night, sorted in one order.</p><p class="price">Rs 1,099 – 1,750</p></div>
+</article>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="section-head reveal">
+<p class="eyebrow">The Menu</p>
+<h2>What We Serve</h2>
+</div>
+<div class="cats">
+<div class="cat reveal"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Burgers" loading="lazy"><span>Burgers<small>Zinger and more, made fresh</small></span></div>
+<div class="cat reveal"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pizza" loading="lazy"><span>Pizza<small>Hot out of the oven</small></span></div>
+<div class="cat reveal"><img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Fries" loading="lazy"><span>Fries<small>Golden and crispy</small></span></div>
+<div class="cat reveal"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Dine-in restaurant" loading="lazy"><span>Dine-In<small>Two floors, modern seating</small></span></div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="order-band reveal">
+<h2>Order on <span>WhatsApp</span></h2>
+<p>No calls, no waiting on the line — send your order on WhatsApp and it comes to your door, free delivery.</p>
+<div class="chat-steps">
+<div class="bubble"><b>1 · You:</b> "One zinger and fries, please."</div>
+<div class="bubble"><b>2 · Wasta Foods:</b> "Done! On its way."</div>
+<div class="bubble"><b>3 · You:</b> Hot food at your door.</div>
+</div>
+<a class="btn btn-wa" href="https://wa.me/923028652299?text=Hello%20Wasta%20Foods!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Chat on WhatsApp — 0302 8652299</a>
+</div>
+</section>
+
+<section class="visit reveal">
+<div>
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Modern restaurant interior" loading="lazy">
+</div>
+<div>
+<h2>Visit Us</h2>
+<p>A modern two-floor restaurant with booth seating in Sadar Bazar, Ghulam Muhammad Abad — come in, sit down, and eat fresh.</p>
+<address>
+<strong>Address</strong>
+Plot #252 B, Sadar Bazar,<br>Ghulam Muhammad Abad, Faisalabad
+<strong>Phone</strong>
+<a class="tel" href="tel:+923028652299">0302 8652299</a><br>
+<a href="https://wa.me/923028652299" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</address>
+<ul class="hours">
+<li><span>Open Every Day</span><span>3:00 PM – 3:00 AM</span></li>
+</ul>
+<p style="margin-top:20px"><a class="btn btn-ghost" style="border-color:var(--red);color:var(--red)" href="https://www.google.com/maps/search/?api=1&amp;query=31.43869%2C73.04791" target="_blank" rel="noopener">Open in Google Maps</a></p>
+</div>
+</section>
+
+<a class="wa-float" href="https://wa.me/923028652299?text=Hello%20Wasta%20Foods!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp Order</a>
+
+<footer>
+<p><strong>Wasta Foods</strong> — Plot #252 B, Sadar Bazar, Ghulam Muhammad Abad, Faisalabad · <a href="tel:+923028652299">0302 8652299</a> · Open Daily 3:00 PM – 3:00 AM</p>
+<p style="margin-top:10px">Photos are illustrative stock images; the live site will use the business's real photos.</p>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

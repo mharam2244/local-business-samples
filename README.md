@@ -11,5 +11,6 @@ Sample websites built for local businesses in Faisalabad, Pakistan, to show what
 - [Baba Ji Bakers](baba-ji-bakers/) — fresh bread, cakes and sweets, Ghosia Road. Phone: +92-321-7800016.
 - [Al Barkat Pharmacy](al-barkat-pharmacy/) — general medicines and health essentials, Plot 1026. Phone: +92-300-7652417.
 - [Hassan Mobile & Repairing Centre](hassan-mobile/) — mobile repairing, accessories and software services, 1023-C. Phone: +92-300-0144400.
+- [Wasta Foods](wasta-foods/) — fast food, dine-in and free home delivery, open 3 PM – 3 AM, Plot 252 B, Sadar Bazar, Ghulam Muhammad Abad. Phone: +92-302-8652299.
 
 Each sample is a single fully responsive HTML page. Prices shown on the samples are sample rates only; the business confirms its final rates.
