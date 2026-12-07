@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasbi Pet Clinic — Veterinary Care, Grooming &amp; Rescue | Faisalabad</title>
+<meta name="description" content="Sample website for Hasbi Pet Clinic, Faisalabad Cricket Stadium, Civil Lines, Faisalabad. Veterinary services, pet grooming and animal rescue. Open daily 9 AM–10 PM. Call +92 304 4875828.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0f2a43;--navy2:#16406b;--teal:#0e7c7b;--teal2:#12a5a3;--sky:#e8f3f3;--bg:#f7fafb;--ink:#1d2b36;--mut:#5a6b78;--line:#dbe6ea;--gold:#e8a13a;--wa:#25D366}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.banner{background:var(--navy);color:#fff;text-align:center;font-size:13px;padding:9px 12px;letter-spacing:.5px}
+.banner b{color:var(--gold)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(15,42,67,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--navy)}
+.logo .mark{width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+.navlinks{display:flex;gap:24px;font-size:14px;font-weight:600;color:var(--mut)}
+.navlinks a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:11px 22px;border-radius:8px;font-weight:700;font-size:14px;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{background:var(--teal2);transform:translateY(-2px);box-shadow:0 10px 20px rgba(14,124,123,.3)}
+.btn.navy{background:var(--navy)}
+.btn.navy:hover{background:var(--navy2)}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.emergency{background:#c0392b}
+.btn.emergency:hover{background:#d64533}
+/* hero — full-width image with overlay card */
+.hero{position:relative;min-height:520px;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,42,67,.92) 0%,rgba(15,42,67,.75) 45%,rgba(15,42,67,.25) 100%)}
+.hero .wrap{position:relative;z-index:2;color:#fff;padding-top:70px;padding-bottom:70px}
+.hero .tag{display:inline-block;background:var(--teal);color:#fff;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.12;max-width:560px;animation:rise .9s ease both}
+.hero p{font-size:18px;color:#dce9ee;max-width:520px;margin:16px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:14px}
+.trust b{display:block;font-size:20px}
+.trust .stars{color:var(--gold);letter-spacing:2px}
+/* trust bar under hero */
+.trustbar{background:#fff;border-bottom:1px solid var(--line);padding:20px 0}
+.trustbar .wrap{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;text-align:center}
+.trustbar b{display:block;font-size:30px;color:var(--navy)}
+.trustbar span{font-size:13px;color:var(--mut);letter-spacing:1px;text-transform:uppercase}
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head.center{margin:0 auto 40px;text-align:center}
+.sec-head h2{font-size:clamp(28px,4vw,38px);color:var(--navy);margin-bottom:10px}
+.sec-head p{color:var(--mut)}
+.kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:800}
+/* services — 3 cards with image tops */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(15,42,67,.14)}
+.card img{width:100%;height:200px;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:26px 24px}
+.card-body .icon{width:48px;height:48px;border-radius:12px;background:var(--sky);color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+.card-body h3{font-size:20px;color:var(--navy);margin-bottom:8px}
+.card-body p{color:var(--mut);font-size:15px}
+/* why choose us — split with image */
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.why-grid img{width:100%;height:420px;object-fit:cover;border-radius:12px;box-shadow:0 20px 40px rgba(15,42,67,.16)}
+.checks{list-style:none;margin-top:18px}
+.checks li{padding:12px 0 12px 40px;position:relative;border-bottom:1px solid var(--line);color:var(--mut)}
+.checks li:last-child{border-bottom:none}
+.checks li::before{content:"✓";position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.checks li b{color:var(--ink)}
+/* hours + visit — two panels */
+.panels{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px 30px}
+.panel.navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel.navy h3{color:#fff}
+.panel h3{font-size:22px;color:var(--navy);margin-bottom:16px}
+.hours-row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours-row:last-child{border-bottom:none}
+.hours-row b{color:var(--teal)}
+.panel.navy p{color:#cfe0ea}
+.panel.navy .big{font-size:22px;color:#fff;font-weight:700}
+.panel .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+/* emergency strip */
+.emergency{background:#c0392b;color:#fff;padding:26px 0}
+.emergency .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.emergency h3{font-size:22px}
+.emergency p{opacity:.92;font-size:15px}
+.emergency .btn{background:#fff;color:#c0392b}
+.emergency .btn:hover{background:#f5e6e3;box-shadow:none}
+/* footer */
+footer{background:var(--navy);color:#b9cbd8;padding:44px 0 26px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:28px}
+footer h4{color:#fff;font-size:15px;margin-bottom:12px}
+footer p,footer a{font-size:14px;line-height:1.8}
+footer a:hover{color:var(--gold)}
+.fine{border-top:1px solid #24405e;padding-top:18px;font-size:12.5px;color:#8ba3b5;text-align:center}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .25s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:820px){
+.services,.why-grid,.panels{grid-template-columns:1fr}
+.why-grid img{height:300px}
+.navlinks{display:none}
+.hero{min-height:460px}
+section{padding:48px 0}
+footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="banner"><b>SAMPLE WEBSITE</b> — a preview made for Hasbi Pet Clinic. The live site will use the clinic's real photos.</div>
+<header><div class="nav">
+<a class="logo" href="#"><span class="mark">🐾</span>Hasbi Pet Clinic</a>
+<nav class="navlinks"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#hours">Hours &amp; Visit</a></nav>
+<a class="btn" href="https://wa.me/923044875828?text=Assalam-o-Alaikum%2C%20I%20need%20an%20appointment%20for%20my%20pet.">Book Appointment</a>
+</div></header>
+
+<section class="hero">
+<div class="hero-bg"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1600&q=80&auto=format&fit=crop" alt="Happy dogs running together" loading="eager"></div>
+<div class="wrap">
+<span class="tag">Veterinary Care · Faisalabad</span>
+<h1>Care your pet can count on, every single day.</h1>
+<p>Hasbi Pet Clinic looks after your household pets with quality veterinary services, grooming, and rescue care — right next to Faisalabad Cricket Stadium.</p>
+<div class="hero-cta">
+<a class="btn" href="https://wa.me/923044875828?text=Assalam-o-Alaikum%2C%20I%20need%20an%20appointment%20for%20my%20pet.">WhatsApp the Clinic</a>
+<a class="btn ghost" style="border-color:#fff;color:#fff" href="tel:+923044875828">Call 0304 4875828</a>
+</div>
+<div class="trust">
+<div><b>4.7 / 5</b><span class="stars">★★★★★</span><br>Google rating</div>
+<div><b>216</b>Google reviews</div>
+<div><b>9 AM – 10 PM</b>Open daily</div>
+</div>
+</div>
+</section>
+
+<div class="trustbar"><div class="wrap">
+<div class="reveal"><b><span class="count" data-target="216">0</span></b><span>Google Reviews</span></div>
+<div class="reveal"><b>4.7<span style="font-size:18px"> / 5</span></b><span>Google Rating</span></div>
+<div class="reveal"><b><span class="count" data-target="13">0</span></b><span>Hours Open Daily</span></div>
+<div class="reveal"><b><span class="count" data-target="3">0</span></b><span>Core Services</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<div class="sec-head center reveal"><p class="kicker">What We Do</p><h2>Everything your pet needs, in one place</h2><p>Three services, one team, and the same care for every animal that walks through our door.</p></div>
+<div class="services">
+<article class="card reveal">
+<img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=900&q=80&auto=format&fit=crop" alt="A dog being examined at a veterinary clinic" loading="lazy">
+<div class="card-body"><div class="icon">🩺</div><h3>Veterinary Services</h3><p>Quality veterinary care for your household pets — check-ups, treatment, and honest advice when your pet is unwell.</p></div>
+</article>
+<article class="card reveal">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=900&q=80&auto=format&fit=crop" alt="A clean, well-groomed cat" loading="lazy">
+<div class="card-body"><div class="icon">✂️</div><h3>Pet Grooming</h3><p>Grooming that keeps your pet clean, comfortable, and looking its best — handled gently by people who know animals.</p></div>
+</article>
+<article class="card reveal">
+<img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?w=900&q=80&auto=format&fit=crop" alt="A rescued cat resting safely" loading="lazy">
+<div class="card-body"><div class="icon">❤️</div><h3>Animal Rescue Service</h3><p>When an animal is in trouble, we help. Our rescue service is there for animals that need urgent care and a safe place.</p></div>
+</article>
+</div>
+</div></section>
+
+<section id="why" class="why"><div class="wrap why-grid">
+<div class="reveal">
+<p class="kicker">Why Hasbi</p>
+<h2 style="font-size:clamp(28px,4vw,38px);color:var(--navy);margin:10px 0">A clinic pet owners trust</h2>
+<p style="color:var(--mut)">With 216 Google reviews and a 4.7 out of 5 rating, Hasbi Pet Clinic is one of Faisalabad's most trusted places for pet care — and we work every day to keep it that way.</p>
+<ul class="checks">
+<li><b>Open every day, 9 AM to 10 PM</b> — long hours, so help is there when you need it.</li>
+<li><b>Easy to find</b> — right at Faisalabad Cricket Stadium, Civil Lines.</li>
+<li><b>Care for household pets</b> — the animals you live with are the animals we know best.</li>
+<li><b>One call away</b> — call or WhatsApp <b>0304 4875828</b> for appointments and questions.</li>
+</ul>
+</div>
+<div class="reveal"><img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=1000&q=80&auto=format&fit=crop" alt="A happy dog with its owner" loading="lazy"></div>
+</div></section>
+
+<section id="hours"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">Visit Us</p><h2>Hours &amp; location</h2><p>Walk in during opening hours, or message us first to book a time.</p></div>
+<div class="panels">
+<div class="panel reveal">
+<h3>Opening Hours</h3>
+<div class="hours-row"><span>Monday – Sunday</span><b>9:00 AM – 10:00 PM</b></div>
+<div class="hours-row"><span>Appointments</span><b>Call or WhatsApp</b></div>
+<div class="hours-row"><span>Consultation charges</span><b>Price on call</b></div>
+<p style="margin-top:16px;color:var(--mut);font-size:15px">Open daily, including weekends. If your pet needs urgent care, call us first so we can be ready for you.</p>
+</div>
+<div class="panel navy reveal">
+<h3>Find the Clinic</h3>
+<p class="big">Hasbi Pet Clinic</p>
+<p>Faisalabad Cricket Stadium,<br>Civil Lines, Faisalabad</p>
+<p style="margin-top:10px">Phone: <a href="tel:+923044875828" style="color:#fff;font-weight:700">0304 4875828</a></p>
+<div class="cta-row">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hasbi%20Pet%20Clinic%2C%20Faisalabad%20Cricket%20Stadium%2C%20Civil%20Lines%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+<a class="btn ghost" style="border-color:#fff;color:#fff" href="https://wa.me/923044875828?text=Assalam-o-Alaikum%2C%20I%20need%20an%20appointment%20for%20my%20pet.">WhatsApp Us</a>
+</div>
+</div>
+</div>
+</div></section>
+
+<div class="emergency"><div class="wrap">
+<div><h3>Is your pet unwell right now?</h3><p>Do not wait — call the clinic and tell us what is happening.</p></div>
+<a class="btn" href="tel:+923044875828">Call 0304 4875828</a>
+</div></div>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><h4>Hasbi Pet Clinic</h4><p>Quality veterinary services for your household pets — veterinary care, grooming, and animal rescue in Faisalabad.</p></div>
+<div><h4>Contact</h4><p><a href="tel:+923044875828">0304 4875828</a><br>Faisalabad Cricket Stadium,<br>Civil Lines, Faisalabad</p></div>
+<div><h4>Hours</h4><p>Open daily<br>9:00 AM – 10:00 PM<br><a href="https://wa.me/923044875828">WhatsApp the clinic</a></p></div>
+</div>
+<p class="fine">Sample website preview — photos shown are stock photos for illustration. The live website will use Hasbi Pet Clinic's real photos. © 2026 Hasbi Pet Clinic.</p>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/923044875828?text=Assalam-o-Alaikum%2C%20I%20need%20an%20appointment%20for%20my%20pet." aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.1 1.5h.2c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 24.5c-2 0-4-.6-5.7-1.6l-.4-.3-4.6 1.2 1.2-4.5-.3-.4C5.1 20.2 4.5 18.4 4.5 16.5 4.5 10.2 9.7 5 16 5s11.5 5.2 11.5 11.5S22.3 27.5 16 27.5zm6.3-8.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.target,n=0,step=Math.max(1,Math.round(t/40));var iv=setInterval(function(){n+=step;if(n>=t){n=t;clearInterval(iv);}el.textContent=n;},28);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el)});
+</script>
+</body>
+</html>

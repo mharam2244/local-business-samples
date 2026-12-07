@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madina Car Driving Center — Learn to Drive | Narwala Road, Faisalabad</title>
+<meta name="description" content="Sample website for Madina Car Driving Center, Awami Colony No. 2, Qabrastan Chowk, Main Narwala Road, Faisalabad. Car driving lessons — call or WhatsApp +92 300 6635246 for admission and timings.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0b1526;--navy2:#12233f;--amber:#f5a623;--amber2:#ffc94d;--red:#d63c2f;--bg:#f4f6f9;--ink:#16202e;--mut:#5b6a7d;--line:#dde4ec;--wa:#25D366}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.banner{background:var(--red);color:#fff;text-align:center;font-size:13px;padding:9px 12px;letter-spacing:.5px;font-weight:600}
+.banner b{color:#ffe9a8}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--navy);box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-weight:900;font-size:20px;color:#fff;letter-spacing:.4px}
+.logo span{color:var(--amber)}
+.navlinks{display:flex;gap:24px;font-size:14px;font-weight:600;color:#b9c6d6}
+.navlinks a:hover{color:var(--amber)}
+.btn{display:inline-block;background:var(--amber);color:#1a1200;padding:12px 24px;border-radius:6px;font-weight:800;font-size:14px;letter-spacing:.3px;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(245,166,35,.4)}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.dark:hover{background:var(--navy2);box-shadow:0 10px 22px rgba(11,21,38,.35)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+/* hero — angled split: text on navy, photo panel with slanted edge */
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;min-height:540px}
+.hero-txt{padding:72px 40px 72px 20px;display:flex;flex-direction:column;justify-content:center;max-width:600px;margin-left:auto}
+.hero-txt .tag{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;padding:7px 14px;border-radius:4px;margin-bottom:18px;align-self:flex-start}
+.hero-txt h1{font-size:clamp(36px,4.6vw,56px);line-height:1.06;font-weight:900;animation:rise .9s ease both}
+.hero-txt h1 span{color:var(--amber)}
+.hero-txt p{font-size:18px;color:#c3d0de;margin:18px 0 28px;max-width:480px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:26px;font-size:14px;color:#8fa2b5;border-left:3px solid var(--amber);padding-left:14px}
+.hero-img{position:relative;min-height:320px}
+.hero-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-img::before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:60px;background:var(--navy);clip-path:polygon(0 0,100% 0,0 100%);z-index:2}
+.hero-img .plate{position:absolute;right:18px;bottom:18px;z-index:3;background:#fff;color:var(--navy);font-weight:900;font-size:15px;letter-spacing:2px;padding:10px 16px;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+/* marquee strip */
+.strip{background:var(--amber);color:#1a1200;overflow:hidden;padding:12px 0;font-weight:800;letter-spacing:2px;font-size:14px;text-transform:uppercase;white-space:nowrap}
+.strip span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+/* stats band */
+.stats{background:#fff;border-bottom:1px solid var(--line);padding:40px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.stat .num{font-size:52px;font-weight:900;color:var(--navy);line-height:1}
+.stat .num em{color:var(--red);font-style:normal}
+.stat p{font-weight:700;color:var(--mut);margin-top:8px;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:660px;margin-bottom:40px}
+.sec-head.center{margin:0 auto 40px;text-align:center}
+.sec-head h2{font-size:clamp(28px,4vw,38px);font-weight:900;color:var(--navy);margin:10px 0}
+.sec-head p{color:var(--mut)}
+.kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--red);font-weight:800}
+/* steps — horizontal numbered timeline */
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.timeline::before{content:"";position:absolute;top:34px;left:12%;right:12%;height:4px;background:var(--line);z-index:0}
+.tstep{position:relative;z-index:1;text-align:center;padding:0 20px}
+.tstep .dot{width:68px;height:68px;margin:0 auto 18px;border-radius:50%;background:var(--navy);color:var(--amber);font-size:28px;font-weight:900;display:flex;align-items:center;justify-content:center;border:5px solid #fff;box-shadow:0 8px 20px rgba(11,21,38,.2);transition:transform .3s,background .3s}
+.tstep:hover .dot{transform:scale(1.12);background:var(--red);color:#fff}
+.tstep h3{font-size:19px;color:var(--navy);margin-bottom:8px}
+.tstep p{color:var(--mut);font-size:15px}
+/* learn section — dark panel with image cards */
+.learn{background:var(--navy);color:#fff}
+.learn h2{color:#fff}
+.learn .sec-head p{color:#b9c6d6}
+.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.learn-card{border-radius:10px;overflow:hidden;position:relative;min-height:280px;display:flex;align-items:flex-end;transition:transform .3s}
+.learn-card:hover{transform:translateY(-6px)}
+.learn-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.learn-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,21,38,0) 30%,rgba(11,21,38,.92) 100%)}
+.learn-card div{position:relative;z-index:2;padding:22px}
+.learn-card h3{font-size:20px;margin-bottom:6px}
+.learn-card p{font-size:14.5px;color:#d5dee8}
+/* join / contact — split card */
+.join-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+.join-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px 30px}
+.join-card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.join-card h3{font-size:23px;color:var(--navy);margin-bottom:14px}
+.join-card.dark h3{color:#fff}
+.join-card p{color:var(--mut);margin-bottom:10px}
+.join-card.dark p{color:#c3d0de}
+.join-card .big{font-size:21px;color:var(--navy);font-weight:800}
+.join-card.dark .big{color:#fff}
+.faq{margin-top:8px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer;font-size:16px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--red);font-size:20px;font-weight:900}
+.faq p{color:var(--mut);font-size:15px;margin-top:8px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+/* footer */
+footer{background:#070d18;color:#93a5b8;padding:44px 0 26px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:28px}
+footer h4{color:#fff;font-size:15px;margin-bottom:12px}
+footer p,footer a{font-size:14px;line-height:1.8}
+footer a:hover{color:var(--amber)}
+.fine{border-top:1px solid #1c2c44;padding-top:18px;font-size:12.5px;color:#6b7f95;text-align:center}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .25s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:820px){
+.hero-grid{grid-template-columns:1fr}
+.hero-txt{padding:56px 20px}
+.hero-img{min-height:280px}
+.hero-img::before{display:none}
+.stats-grid,.timeline,.learn-grid,.join-grid{grid-template-columns:1fr}
+.timeline::before{display:none}
+.tstep{padding:0 0 28px}
+.navlinks{display:none}
+section{padding:48px 0}
+footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="banner"><b>SAMPLE WEBSITE</b> — a preview made for Madina Car Driving Center. The live site will use the center's real photos.</div>
+<header><div class="nav">
+<a class="logo" href="#">MADINA <span>DRIVING</span> CENTER</a>
+<nav class="navlinks"><a href="#how">How to Join</a><a href="#learn">What You Learn</a><a href="#join">Admission</a></nav>
+<a class="btn" href="https://wa.me/923006635246?text=Assalam-o-Alaikum%2C%20I%20want%20admission%20for%20car%20driving%20lessons.">WhatsApp Us</a>
+</div></header>
+
+<section class="hero"><div class="hero-grid">
+<div class="hero-txt">
+<span class="tag">Driving School · Narwala Road</span>
+<h1>Learn to drive.<br><span>Drive with confidence.</span></h1>
+<p>Madina Car Driving Center teaches car driving lessons on Main Narwala Road, Faisalabad — practical, patient, and built around real road driving.</p>
+<div class="hero-cta">
+<a class="btn" href="https://wa.me/923006635246?text=Assalam-o-Alaikum%2C%20I%20want%20admission%20for%20car%20driving%20lessons.">Get Admission on WhatsApp</a>
+<a class="btn ghost" href="tel:+923006635246">Call 0300 6635246</a>
+</div>
+<p class="hero-note">Opposite A.G University, near Mobilink Office, Qabrastan Chowk — easy to reach from anywhere on Narwala Road.</p>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1400&q=80&auto=format&fit=crop" alt="Hands on the steering wheel while driving" loading="eager">
+<div class="plate">LEARN · PRACTICE · DRIVE</div>
+</div>
+</div></section>
+
+<div class="strip"><span>Car Driving Lessons &nbsp;•&nbsp; Main Narwala Road, Faisalabad &nbsp;•&nbsp; Call 0300 6635246 &nbsp;•&nbsp; Car Driving Lessons &nbsp;•&nbsp; Main Narwala Road, Faisalabad &nbsp;•&nbsp; Call 0300 6635246 &nbsp;•&nbsp;</span></div>
+
+<div class="stats"><div class="wrap stats-grid">
+<div class="stat reveal"><div class="num"><span class="count" data-target="3">0</span></div><p>Simple Steps to Start</p></div>
+<div class="stat reveal"><div class="num"><em>1</em></div><p>Focus — Car Driving Lessons</p></div>
+<div class="stat reveal"><div class="num"><span class="count" data-target="100">0</span><em>%</em></div><p>Practical, On-Road Training</p></div>
+</div></div>
+
+<section id="how"><div class="wrap">
+<div class="sec-head center reveal"><p class="kicker">How to Join</p><h2>Three steps, and you're behind the wheel</h2><p>No complicated process. No long forms. Just call, visit, and start learning.</p></div>
+<div class="timeline">
+<div class="tstep reveal"><div class="dot">1</div><h3>Call or WhatsApp</h3><p>Message us on <b>0300 6635246</b> and ask about admission and timings — we will tell you everything you need to know.</p></div>
+<div class="tstep reveal"><div class="dot">2</div><h3>Visit the Center</h3><p>Come to Awami Colony No. 2, Qabrastan Chowk, Main Narwala Road — opposite A.G University, near Mobilink Office.</p></div>
+<div class="tstep reveal"><div class="dot">3</div><h3>Start Your Lessons</h3><p>Begin your car driving lessons and build your confidence on the road, one lesson at a time.</p></div>
+</div>
+</div></section>
+
+<section id="learn" class="learn"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">What You Learn</p><h2>Real driving, on real roads</h2><p>Our lessons are about one thing: making you a confident, safe driver — not just someone who can pass a test.</p></div>
+<div class="learn-grid">
+<article class="learn-card reveal">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=900&q=80&auto=format&fit=crop" alt="A car on the road" loading="lazy">
+<div><h3>Car Control</h3><p>Steering, gears, brakes, and clutch — the basics, practised until they feel natural.</p></div>
+</article>
+<article class="learn-card reveal">
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=900&q=80&auto=format&fit=crop" alt="Driver holding the steering wheel" loading="lazy">
+<div><h3>Road Confidence</h3><p>Driving in real Faisalabad traffic, so the first time you drive alone, it is not your first time on the road.</p></div>
+</article>
+<article class="learn-card reveal">
+<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=900&q=80&auto=format&fit=crop" alt="Car driving along an open road" loading="lazy">
+<div><h3>Safe Driving Habits</h3><p>The habits that keep you — and everyone around you — safe, every time you drive.</p></div>
+</article>
+</div>
+</div></section>
+
+<section id="join"><div class="wrap">
+<div class="sec-head reveal"><p class="kicker">Admission</p><h2>Ready to start?</h2><p>Call or WhatsApp for admission and timings — fees are shared on call.</p></div>
+<div class="join-grid">
+<div class="join-card reveal">
+<h3>Visit the Center</h3>
+<p class="big">Madina Car Driving Center</p>
+<p>Awami Colony No. 2, Qabrastan Chowk,<br>near Mobilink Office, opposite A.G University,<br>Main Narwala Road, Faisalabad</p>
+<p style="margin-top:12px">Phone: <a href="tel:+923006635246" style="color:var(--red);font-weight:800">0300 6635246</a></p>
+<p>Timings: call or WhatsApp for admission and timings.</p>
+<div class="cta-row">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Madina%20Car%20Driving%20Center%2C%20Awami%20Colony%20No.%202%2C%20Qabrastan%20Chowk%2C%20Main%20Narwala%20Road%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+<a class="btn dark" href="tel:+923006635246">Call Now</a>
+</div>
+</div>
+<div class="join-card dark reveal">
+<h3>Questions? Ask us.</h3>
+<div class="faq">
+<details><summary>How do I take admission?</summary><p>Call or WhatsApp us on 0300 6635246. We will guide you about admission and the next available timings.</p></details>
+<details><summary>Where is the center located?</summary><p>On Main Narwala Road, Awami Colony No. 2, Qabrastan Chowk — near Mobilink Office, opposite A.G University, Faisalabad.</p></details>
+<details><summary>What do the lessons cover?</summary><p>Car driving lessons — practical, on-road training that builds real driving confidence.</p></details>
+<details><summary>What are the fees?</summary><p>Fees are shared on call, according to the lessons you need. Message us on WhatsApp and we will tell you.</p></details>
+</div>
+<div class="cta-row">
+<a class="btn" href="https://wa.me/923006635246?text=Assalam-o-Alaikum%2C%20I%20want%20admission%20for%20car%20driving%20lessons.">Message on WhatsApp</a>
+</div>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><h4>Madina Car Driving Center</h4><p>Car driving lessons on Main Narwala Road, Faisalabad. Learn to drive with confidence — practical training on real roads.</p></div>
+<div><h4>Contact</h4><p><a href="tel:+923006635246">0300 6635246</a><br>Awami Colony No. 2, Qabrastan Chowk,<br>Main Narwala Road, Faisalabad</p></div>
+<div><h4>Quick Links</h4><p><a href="#how">How to Join</a><br><a href="#learn">What You Learn</a><br><a href="#join">Admission</a><br><a href="https://wa.me/923006635246">WhatsApp</a></p></div>
+</div>
+<p class="fine">Sample website preview — photos shown are stock photos for illustration. The live website will use Madina Car Driving Center's real photos. © 2026 Madina Car Driving Center.</p>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/923006635246?text=Assalam-o-Alaikum%2C%20I%20want%20admission%20for%20car%20driving%20lessons." aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.1 1.5h.2c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 24.5c-2 0-4-.6-5.7-1.6l-.4-.3-4.6 1.2 1.2-4.5-.3-.4C5.1 20.2 4.5 18.4 4.5 16.5 4.5 10.2 9.7 5 16 5s11.5 5.2 11.5 11.5S22.3 27.5 16 27.5zm6.3-8.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,t=+el.dataset.target,n=0,step=Math.max(1,Math.round(t/40));var iv=setInterval(function(){n+=step;if(n>=t){n=t;clearInterval(iv);}el.textContent=n;},28);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(el){cio.observe(el)});
+</script>
+</body>
+</html>

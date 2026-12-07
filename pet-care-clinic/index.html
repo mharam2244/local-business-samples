@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Care Clinic — Veterinary Care in D-Ground, Faisalabad</title>
+<meta name="description" content="Sample website for Pet Care Clinic, Vega Tower, Small D-Ground, Faisalabad. General medical care for dogs, cats, birds, fish and exotic animals. Open daily 3 PM–10 PM. Call +92 321 6665542.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--blue:#0b3d91;--blue2:#1256c4;--sky:#eaf2fd;--sky2:#dbe9fb;--tx:#17222e;--mut:#54626f;--wa:#25D366;--gold:#f5a623}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--tx);background:#fff;line-height:1.65}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Sora',sans-serif;color:var(--blue);line-height:1.2}
+.banner{background:var(--blue);color:#fff;text-align:center;font-size:14px;padding:9px 12px}
+.banner b{color:#ffd166}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid #e3eaf2;backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:21px;color:var(--blue)}
+.logo span{color:var(--blue2)}
+.nav a{color:var(--blue);text-decoration:none;font-weight:700;font-size:15px;margin-left:18px}
+.nav a.call{background:var(--blue);color:#fff;padding:9px 16px;border-radius:999px}
+/* Hero — image left, text right (mirrored vs other samples) */
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:center;padding:60px 0 56px}
+.hero-img{position:relative;animation:fadeIn .9s ease both}
+.hero-img img{border-radius:24px;box-shadow:0 24px 50px rgba(11,61,145,.22);aspect-ratio:1/1.02;object-fit:cover;width:100%}
+.rating-card{position:absolute;right:-14px;bottom:24px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 30px rgba(11,61,145,.22);animation:float 3.4s ease-in-out infinite}
+.rating-card b{font-family:'Sora',sans-serif;font-size:24px;color:var(--blue);display:block}
+.rating-card .stars{color:var(--gold);letter-spacing:2px}
+.rating-card span{font-size:13px;color:var(--mut);font-weight:700}
+.hero-text{animation:rise .8s .1s ease both}
+.eyebrow{display:inline-block;background:var(--sky);color:var(--blue);font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.hero-text h1{font-size:clamp(36px,5vw,54px);margin:18px 0 14px}
+.hero-text p{font-size:18px;color:var(--mut)}
+.hero-text p b{color:var(--blue)}
+.hours-pill{display:inline-flex;align-items:center;gap:8px;background:#e9f9ef;color:#157347;font-weight:800;font-size:15px;padding:9px 16px;border-radius:999px;margin-top:18px}
+.hours-pill .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,61,145,.22)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-ghost{background:#fff;border:2px solid var(--blue);color:var(--blue)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+section{padding:60px 0}
+.sec-head{max-width:640px;margin:0 auto 40px;text-align:center}
+.sec-head h2{font-size:clamp(28px,4vw,40px)}
+.sec-head p{color:var(--mut);margin-top:10px}
+/* Trust bar */
+.trust{background:var(--sky);border-radius:22px;padding:36px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.trust b{font-family:'Sora',sans-serif;font-size:clamp(30px,4vw,44px);color:var(--blue);display:block}
+.trust span{font-weight:700;color:var(--mut);font-size:14px}
+/* Services by animal — horizontal rows */
+.animal-list{display:flex;flex-direction:column;gap:16px}
+.animal{display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:center;background:#fff;border:1px solid #e3eaf2;border-radius:20px;padding:16px 22px 16px 16px;transition:transform .3s,box-shadow .3s}
+.animal:hover{transform:translateX(8px);box-shadow:0 14px 30px rgba(11,61,145,.14)}
+.animal img{width:110px;height:110px;object-fit:cover;border-radius:14px}
+.animal h3{font-size:21px}
+.animal p{color:var(--mut);font-size:15px;margin-top:4px}
+.animal .tag{float:right;background:var(--sky);color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+/* Why choose us — three columns with icons */
+.why{background:var(--sky)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:#fff;border-radius:20px;padding:30px;box-shadow:0 10px 26px rgba(11,61,145,.08);transition:transform .3s}
+.why-card:hover{transform:translateY(-7px)}
+.why-card .icon{width:56px;height:56px;border-radius:16px;background:var(--blue);color:#fff;font-size:26px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.why-card h3{font-size:20px;margin-bottom:8px}
+.why-card p{color:var(--mut);font-size:15px}
+/* Visit — hours table + map */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-box{background:#fff;border:1px solid #e3eaf2;border-radius:20px;padding:34px}
+.visit-box h2{font-size:26px;margin-bottom:16px}
+.visit-box p{color:var(--mut);margin-bottom:8px}
+.visit-box p b{color:var(--blue)}
+table{width:100%;border-collapse:collapse;margin-top:14px}
+td{padding:11px 4px;border-bottom:1px solid #eef2f7;font-weight:600}
+td:last-child{text-align:right;color:var(--blue)}
+.map-box{background:var(--blue);color:#fff;border-radius:20px;padding:34px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px}
+.map-box h2{color:#fff;font-size:26px}
+.map-box p{opacity:.88}
+.map-box .btn-ghost{background:transparent;border-color:#fff;color:#fff}
+footer{background:#0a2c66;color:#b9cdea;padding:36px 0 26px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+.note{font-size:13px;color:#8aa5c9;margin-top:14px;max-width:1120px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;padding:44px 0}
+.trust{grid-template-columns:1fr 1fr;gap:28px}
+.why-grid{grid-template-columns:1fr}
+.visit{grid-template-columns:1fr}
+.animal{grid-template-columns:84px 1fr}
+.animal img{width:84px;height:84px}
+.nav a:not(.call){display:none}
+.rating-card{right:8px}
+}
+</style>
+</head>
+<body>
+<div class="banner">✦ <b>SAMPLE WEBSITE</b> — a preview made for Pet Care Clinic. The live site will use the clinic's real photos.</div>
+<header>
+  <nav class="nav">
+    <div class="logo">🐾 Pet Care <span>Clinic</span></div>
+    <div>
+      <a href="#care">Care</a>
+      <a href="#why">Why Us</a>
+      <a href="#visit">Visit Us</a>
+      <a class="call" href="tel:+923216665542">Call Now</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero wrap">
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1200&q=80" alt="Happy dogs playing" loading="eager">
+    <div class="rating-card"><span class="stars">★★★★★</span><b>4.7 / 5</b><span>122 Google reviews</span></div>
+  </div>
+  <div class="hero-text">
+    <span class="eyebrow">Faisalabad's First Private Pet Care Facility</span>
+    <h1>Care your pet can trust, every single day.</h1>
+    <p><b>Pet Care Clinic</b> in Small D-Ground offers general medical care for dogs, cats, birds, fish and exotic animals — check-ups, injections and everyday pet care, all under one roof.</p>
+    <div class="hours-pill"><span class="dot"></span> Open Daily · 3:00 PM – 10:00 PM</div>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/923216665542">WhatsApp Us</a>
+      <a class="btn btn-blue" href="tel:+923216665542">+92 321 6665542</a>
+      <a class="btn btn-ghost" href="#visit">Find the Clinic</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap reveal">
+  <div class="trust">
+    <div><b>4.7</b><span>Google Rating (out of 5)</span></div>
+    <div><b><span class="count" data-count="122">0</span></b><span>Google Reviews</span></div>
+    <div><b><span class="count" data-count="5">0</span></b><span>Animal Types Treated</span></div>
+    <div><b>3–10 PM</b><span>Open Daily</span></div>
+  </div>
+</section>
+
+<section id="care" class="wrap">
+  <div class="sec-head reveal">
+    <h2>Care For Every Kind of Pet</h2>
+    <p>General medical care, check-ups, injections and pet care — for the animals Faisalabad families love most.</p>
+  </div>
+  <div class="animal-list">
+    <article class="animal reveal"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80" alt="Dog" loading="lazy"><div><span class="tag">Check-ups · Injections</span><h3>Dogs</h3><p>General medical care, routine check-ups and injections for your dog — from puppies to old friends.</p></div></article>
+    <article class="animal reveal"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=80" alt="Cat" loading="lazy"><div><span class="tag">Check-ups · Injections</span><h3>Cats</h3><p>Gentle general care and check-ups for cats, with injections and everyday pet care.</p></div></article>
+    <article class="animal reveal"><img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=400&q=80" alt="Bird" loading="lazy"><div><span class="tag">General Care</span><h3>Birds</h3><p>General medical care for pet birds — check-ups and guidance on keeping them healthy.</p></div></article>
+    <article class="animal reveal"><img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=400&q=80" alt="Small pet" loading="lazy"><div><span class="tag">Check-ups · Care</span><h3>Fish &amp; Exotic Animals</h3><p>Care for fish and exotic animals too — because every pet deserves a vet who understands them.</p></div></article>
+  </div>
+  <p class="reveal" style="text-align:center;margin-top:24px;color:var(--mut)">Treatment charges depend on your pet's needs — <b style="color:var(--blue)">price on call</b>. Call or WhatsApp before your visit.</p>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Why Pet Owners Choose Us</h2>
+      <p>Faisalabad's first private pet care facility — built around your pet's comfort.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="icon">♥</div><h3>All Pets Welcome</h3><p>Dogs, cats, birds, fish and exotic animals — one clinic for the whole family of pets.</p></div>
+      <div class="why-card reveal"><div class="icon">✓</div><h3>Trusted by Owners</h3><p>Rated 4.7 out of 5 across 122 Google reviews — pet owners across Faisalabad recommend us.</p></div>
+      <div class="why-card reveal"><div class="icon">◷</div><h3>Open Every Evening</h3><p>Open daily from 3 PM to 10 PM — easy to visit after school or work, seven days a week.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="wrap">
+  <div class="visit">
+    <div class="visit-box reveal">
+      <h2>Visit the Clinic</h2>
+      <p><b>Address:</b> Shop # 41 &amp; 42, Ground Floor, Vega Tower, Small D-Ground, Block A, People's Colony No 1, Faisalabad</p>
+      <p><b>Phone:</b> <a href="tel:+923216665542">+92 321 6665542</a></p>
+      <table>
+        <tr><td>Monday – Sunday</td><td>3:00 PM – 10:00 PM</td></tr>
+      </table>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/923216665542">WhatsApp Us</a>
+        <a class="btn btn-blue" href="tel:+923216665542">Call Now</a>
+      </div>
+    </div>
+    <div class="map-box reveal">
+      <div style="font-size:42px">📍</div>
+      <h2>Find Us on the Map</h2>
+      <p>Vega Tower, Small D-Ground, People's Colony No 1, Faisalabad — tap below for directions to the clinic.</p>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Pet%20Care%20Clinic%2C%20Shop%20%2341%20%26%2042%2C%20Vega%20Tower%2C%20Small%20D-Ground%2C%20People%27s%20Colony%20No%201%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </div>
+  <p class="reveal" style="margin-top:26px;text-align:center"><img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=1200&q=80" alt="Veterinary care for a dog" loading="lazy" style="border-radius:20px;max-height:340px;width:100%;object-fit:cover"></p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">Pet Care Clinic</b><br>Vega Tower, Small D-Ground, People's Colony No 1, Faisalabad<br><a href="tel:+923216665542">+92 321 6665542</a> · Open Daily 3 PM – 10 PM</div>
+    <div>Dogs · Cats · Birds · Fish · Exotic Animals<br>Check-ups · Injections · Pet Care</div>
+  </div>
+  <p class="note wrap">Sample website preview. Photos are freely usable stock photos for illustration only — the live site will use the clinic's real photos. Prices are not listed; please call or WhatsApp for charges. Rating (4.7/5) and review count (122) are as shown on the clinic's public listing.</p>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(t/40));const id=setInterval(()=>{n+=step;if(n>=t){n=t;clearInterval(id)}el.textContent=n},30);cio.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
