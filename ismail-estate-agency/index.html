@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ismail Estate Agency — Property &amp; Real Estate Services | Khayaban Colony, Faisalabad</title>
+<meta name="description" content="Ismail Estate Agency, Shop P 257, Imtiaz Shaheed Road, Khayaban Colony, Faisalabad — property and real estate services. Call 0300 9667904.">
+<style>
+:root{--navy:#0f2440;--navy2:#16345c;--gold:#c9a227;--gold-l:#e7c65a;--cream:#f7f5f0;--white:#fff;--ink:#1c2733;--muted:#5b6b7c;--line:#dfe5ec}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.25}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{max-width:1140px;margin:0 auto;padding:0 22px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+/* top bar */
+.topbar{background:var(--navy);color:#cdd8e4;font-size:.86rem}
+.topbar .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}
+.topbar a{color:#fff;font-weight:600}
+.topbar a:hover{color:var(--gold-l)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 22px;max-width:1140px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--navy)}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:'Segoe UI',Arial,sans-serif;font-size:.66rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600;color:var(--navy)}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s ease}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:12px 26px;border-radius:6px;font-weight:700;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;box-shadow:0 6px 18px rgba(15,36,64,.25)}
+.btn:hover{background:var(--navy2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,36,64,.32)}
+.btn.gold{background:var(--gold);color:#1c2733;box-shadow:0 6px 18px rgba(201,162,39,.35)}
+.btn.gold:hover{background:var(--gold-l)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;box-shadow:none}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+/* hero — split dark panel */
+.hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 62%,#1d4a7a 100%);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.hero-copy{padding:72px 40px 72px 0}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold-l);margin-bottom:14px}
+.hero-copy h1{font-size:clamp(2.2rem,4.2vw,3.3rem);margin-bottom:18px}
+.hero-copy h1 span{color:var(--gold-l)}
+.hero-copy p{color:#d5deea;font-size:1.06rem;margin-bottom:28px;max-width:520px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative;overflow:hidden;min-height:420px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 9s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,36,64,.35),transparent 55%)}
+.hero-tag{position:absolute;left:22px;bottom:22px;z-index:2;background:rgba(15,36,64,.88);border-left:4px solid var(--gold);padding:14px 18px;border-radius:6px}
+.hero-tag b{display:block;font-family:Georgia,serif;font-size:1.1rem}
+.hero-tag span{font-size:.85rem;color:#cdd8e4}
+/* stats band */
+.band{background:#fff;border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:34px 0;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:2.3rem;color:var(--navy)}
+.stat b i{font-style:normal;color:var(--gold)}
+.stat span{font-size:.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+/* sections */
+section{padding:74px 0}
+.sec-head{max-width:660px;margin:0 auto 46px;text-align:center}
+.sec-head h2{font-size:2.1rem;color:var(--navy);margin-bottom:12px}
+.sec-head h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:16px auto 0}
+.sec-head p{color:var(--muted)}
+/* services — horizontal rows */
+.rows{display:flex;flex-direction:column;gap:22px}
+.row{display:grid;grid-template-columns:220px 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.row:hover{transform:translateX(6px);box-shadow:0 16px 34px rgba(15,36,64,.13)}
+.row img{width:100%;height:100%;min-height:210px;object-fit:cover}
+.row-body{padding:30px 32px}
+.row-body .num{font-family:Georgia,serif;font-size:1rem;font-weight:700;color:var(--gold)}
+.row-body h3{font-size:1.35rem;color:var(--navy);margin:6px 0 8px}
+.row-body p{color:var(--muted);font-size:.97rem}
+/* steps */
+.steps{background:var(--navy);color:#fff}
+.steps .sec-head h2{color:#fff}
+.steps .sec-head p{color:#c4d0de}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:30px 26px;transition:transform .3s ease,background .3s ease}
+.step:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
+.step .n{font-family:Georgia,serif;font-size:2.4rem;color:var(--gold-l);line-height:1}
+.step h3{margin:14px 0 8px;font-size:1.2rem}
+.step p{color:#c4d0de;font-size:.95rem}
+/* visit */
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.visit-card h2{font-size:1.8rem;color:var(--navy);margin-bottom:14px}
+.visit-card p{color:var(--muted);margin-bottom:8px}
+.visit-card address{font-style:normal;color:var(--ink);font-weight:600;margin-bottom:18px;line-height:1.7}
+.hours{width:100%;border-collapse:collapse;margin-bottom:22px}
+.hours td{padding:8px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.hours td:last-child{text-align:right;font-weight:700}
+.visit-btns{display:flex;gap:12px;flex-wrap:wrap}
+.visit-side{background:var(--navy);color:#fff;border-radius:12px;padding:28px;text-align:center}
+.visit-side b{display:block;font-family:Georgia,serif;font-size:1.5rem;margin-bottom:6px}
+.visit-side p{color:#c4d0de;font-size:.92rem;margin-bottom:18px}
+footer{background:#0b1b30;color:#b9c6d4;padding:44px 0 26px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.foot h3{color:#fff;margin-bottom:10px;font-size:1.1rem}
+.foot p,.foot a{font-size:.93rem;color:#aebccb}
+.foot a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.82rem;color:#8ba0b5;text-align:center}
+@media(max-width:860px){
+.hero-grid{grid-template-columns:1fr}
+.hero-copy{padding:52px 0 46px}
+.hero-img{min-height:300px}
+.stats{grid-template-columns:repeat(2,1fr)}
+.row{grid-template-columns:1fr}
+.row img{min-height:190px}
+.steps-grid{grid-template-columns:1fr}
+.visit-card{grid-template-columns:1fr;padding:30px 24px}
+.nav-links{display:none}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <span>Shop P 257, Imtiaz Shaheed Road, Khayaban Colony, Faisalabad</span>
+    <span>Call: <a href="tel:+923009667904">0300 9667904</a></span>
+  </div>
+</div>
+<header>
+  <div class="nav">
+    <a class="logo" href="#">Ismail <span>Estate Agency</span><small>Property &amp; Real Estate</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#how">How We Help</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn" href="https://wa.me/923009667904">WhatsApp Us</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:0">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Khayaban Colony &middot; Faisalabad</p>
+          <h1 class="reveal d1">Property guidance you can <span>trust.</span></h1>
+          <p class="reveal d2">Ismail Estate Agency helps you buy, sell and rent property in Faisalabad — with honest guidance at every step, from the first call to the final deal.</p>
+          <div class="hero-cta reveal d3">
+            <a class="btn gold" href="tel:+923009667904">Call 0300 9667904</a>
+            <a class="btn ghost" href="#services">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-img reveal d1">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=70" alt="House keys and a model home — property services" fetchpriority="high">
+          <div class="hero-tag"><b>Ismail Estate Agency</b><span>Property &amp; real estate services</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="container stats">
+      <div class="stat reveal"><b><span class="count" data-target="6">0</span><i> days</i></b><span>Open Every Week</span></div>
+      <div class="stat reveal d1"><b><span class="count" data-target="10">0</span><i> AM</i></b><span>Opens Daily</span></div>
+      <div class="stat reveal d2"><b><span class="count" data-target="8">0</span><i> PM</i></b><span>Closes Daily</span></div>
+      <div class="stat reveal d3"><b><span class="count" data-target="1">0</span><i> call</i></b><span>Is All It Takes</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What We Do</p>
+        <h2>Property &amp; real estate services</h2>
+        <p>One agency for your property needs in Khayaban Colony and across Faisalabad.</p>
+      </div>
+      <div class="rows">
+        <article class="row reveal">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=70" alt="Modern house exterior" loading="lazy">
+          <div class="row-body"><span class="num">01</span><h3>Buying a Property</h3><p>Looking for a house or plot in Faisalabad? Tell us what you need and we will guide you through the options — call us to discuss your requirements.</p></div>
+        </article>
+        <article class="row reveal d1">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=70" alt="Bright home interior" loading="lazy">
+          <div class="row-body"><span class="num">02</span><h3>Selling a Property</h3><p>Want to sell your house, plot or commercial property? We help you present it to genuine buyers and handle the process with you.</p></div>
+        </article>
+        <article class="row reveal d2">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=70" alt="Apartment interior" loading="lazy">
+          <div class="row-body"><span class="num">03</span><h3>Renting a Property</h3><p>Need a home or shop on rent? Get in touch and we will help you find a suitable property in your area and budget.</p></div>
+        </article>
+        <article class="row reveal">
+          <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=70" alt="Family home with garden" loading="lazy">
+          <div class="row-body"><span class="num">04</span><h3>Property Advice</h3><p>Unsure about an area, a price or a deal? Visit our office on Imtiaz Shaheed Road or call us — honest, straightforward advice before you decide.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">How We Help</p>
+        <h2>Three simple steps</h2>
+        <p>Property decisions feel complicated. We keep the process simple and clear.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal"><div class="n">1</div><h3>Tell Us What You Need</h3><p>Call or visit our office and tell us what you are looking for — buying, selling or renting.</p></div>
+        <div class="step reveal d1"><div class="n">2</div><h3>We Guide You</h3><p>We discuss the options with you honestly, so you can compare and choose with confidence.</p></div>
+        <div class="step reveal d2"><div class="n">3</div><h3>Close With Confidence</h3><p>We stay with you through the deal, so nothing is left unclear at the end.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="container">
+      <div class="visit-card reveal">
+        <div>
+          <p class="eyebrow">Visit Us</p>
+          <h2>Our office in Khayaban Colony</h2>
+          <address>Shop P 257, Near Zeshaan Road,<br>Imtiaz Shaheed Road, Khayaban Colony,<br>Faisalabad</address>
+          <table class="hours">
+            <tr><td>Monday – Thursday</td><td>10:00 AM – 8:00 PM</td></tr>
+            <tr><td>Saturday – Sunday</td><td>10:00 AM – 8:00 PM</td></tr>
+            <tr><td>Friday</td><td>Closed</td></tr>
+          </table>
+          <div class="visit-btns">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=Ismail+Estate+Agency%2C+Shop+P+257%2C+Imtiaz+Shaheed+Road%2C+Khayaban+Colony%2C+Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn" href="tel:+923009667904">Call 0300 9667904</a>
+          </div>
+        </div>
+        <div class="visit-side">
+          <b>Talk to us first</b>
+          <p>One call is enough to start. We are happy to answer your property questions.</p>
+          <a class="btn gold" href="https://wa.me/923009667904">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <h3>Ismail Estate Agency</h3>
+        <p>Property &amp; Real Estate Services<br>Shop P 257, Imtiaz Shaheed Road,<br>Khayaban Colony, Faisalabad</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+923009667904">0300 9667904</a><br>WhatsApp: <a href="https://wa.me/923009667904">Message us</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>10:00 AM – 8:00 PM daily<br>Closed on Friday</p>
+      </div>
+    </div>
+    <p class="copy">Ismail Estate Agency — Khayaban Colony, Faisalabad.</p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.target;let c=0;const step=Math.max(1,Math.round(t/40));const iv=setInterval(()=>{c+=step;if(c>=t){c=t;clearInterval(iv);}el.textContent=c;},30);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>

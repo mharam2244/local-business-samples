@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saleemi Friends — Book Centre &amp; Stationery | Satyana Road, Faisalabad</title>
+<meta name="description" content="Saleemi Friends Book Centre on Satyana Road, Faisalabad — books, school curriculum, student stationery, school uniforms, art supplies, gifts and toys.">
+<style>
+:root{--ink:#2b2118;--cream:#faf6ef;--paper:#fffdf8;--green:#2e5339;--green-d:#1e3a27;--gold:#b98a2f;--gold-l:#e8cf9a;--muted:#6f6156;--line:#e6dccb}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:700;line-height:1.25}
+p,li,span,a,td{font-family:'Segoe UI',Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{max-width:1120px;margin:0 auto;padding:0 22px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1120px;margin:0 auto}
+.logo{font-size:1.35rem;font-weight:700;color:var(--green);letter-spacing:.5px}
+.logo em{font-style:normal;color:var(--gold)}
+.logo small{display:block;font-family:'Segoe UI',Arial,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s ease}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;box-shadow:0 6px 18px rgba(46,83,57,.28)}
+.btn:hover{background:var(--green-d);transform:translateY(-2px);box-shadow:0 10px 24px rgba(46,83,57,.35)}
+.btn.gold{background:var(--gold);box-shadow:0 6px 18px rgba(185,138,47,.3)}
+.btn.gold:hover{background:#a37a28}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green);box-shadow:none}
+.btn.ghost:hover{background:var(--green);color:#fff}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);margin-bottom:18px}
+.hero h1 span{color:var(--green);font-style:italic}
+.hero p.lead{font-size:1.08rem;color:#4a3f35;margin-bottom:26px;max-width:520px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+.hero-meta b{color:var(--ink)}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:18px;box-shadow:0 24px 50px rgba(43,33,24,.25);animation:heroFloat 7s ease-in-out infinite}
+@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero-badge{position:absolute;left:-18px;bottom:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 14px 30px rgba(43,33,24,.18);animation:heroFloat 7s ease-in-out infinite reverse}
+.hero-badge b{display:block;font-family:Georgia,serif;font-size:1.25rem;color:var(--green)}
+.hero-badge span{font-size:.82rem;color:var(--muted)}
+/* strip */
+.strip{background:var(--green);color:#f3efe6;padding:44px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:2.6rem;color:var(--gold-l)}
+.stat span{font-size:.92rem;letter-spacing:1px;text-transform:uppercase;opacity:.9}
+/* sections */
+section{padding:72px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.sec-head h2{font-size:2.1rem;margin-bottom:12px}
+.sec-head h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:16px auto 0;border-radius:2px}
+.sec-head p{color:var(--muted)}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.cat:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(43,33,24,.14)}
+.cat img{width:100%;height:190px;object-fit:cover;transition:transform .5s ease}
+.cat:hover img{transform:scale(1.05)}
+.cat-body{padding:20px 22px 24px}
+.cat-body h3{font-size:1.15rem;margin-bottom:6px;color:var(--green)}
+.cat-body p{font-size:.93rem;color:var(--muted)}
+.cat-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.chip{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:center;font-weight:600;font-size:.93rem;transition:all .3s ease}
+.chip:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,33,24,.1)}
+/* visit */
+.visit{background:var(--paper);border:1px solid var(--line);border-radius:20px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.visit img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.visit-body{padding:44px 40px}
+.visit-body h2{font-size:1.8rem;margin-bottom:18px}
+.visit-body p{color:var(--muted);margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin-bottom:22px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.hours td:last-child{text-align:right;font-weight:700}
+.visit-btns{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--green-d);color:#dfe8dd;padding:44px 0 26px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.foot h3{color:#fff;margin-bottom:10px}
+.foot p,.foot a{font-size:.93rem;color:#c8d4c6}
+.foot a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:32px;padding-top:18px;font-size:.82rem;color:#9fb39b;text-align:center}
+@media(max-width:860px){
+.hero{grid-template-columns:1fr;padding:44px 0 56px}
+.hero-img img{height:340px}
+.hero-badge{left:10px}
+.cats,.cat-list{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:1fr;gap:26px}
+.visit{grid-template-columns:1fr}
+.nav-links{display:none}
+}
+@media(max-width:540px){.cats,.cat-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#">Saleemi <em>Friends</em><small>Book Centre &amp; Stationery</small></a>
+    <nav class="nav-links">
+      <a href="#categories">What We Stock</a>
+      <a href="#visit">Visit Us</a>
+      <a href="tel:+923336506115">0333 6506115</a>
+    </nav>
+    <a class="btn" href="https://wa.me/923336506115">WhatsApp Us</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="hero">
+      <div>
+        <p class="eyebrow reveal">Satyana Road &middot; Faisalabad</p>
+        <h1 class="reveal d1">Every book, every school essential — <span>under one roof.</span></h1>
+        <p class="lead reveal d2">Saleemi Friends Book Centre is your neighbourhood stop for school books and curriculum, student stationery, uniforms, art supplies, gifts and toys — right on Satyana Road, near MCB Bank.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn" href="tel:+923336506115">Call 0333 6506115</a>
+          <a class="btn ghost" href="#categories">See What We Stock</a>
+        </div>
+        <div class="hero-meta reveal d3">
+          <span>Open <b>7 days a week</b></span>
+          <span>Mon <b>10 AM – 11 PM</b></span>
+          <span>Tue – Sun <b>10 AM – 10 PM</b></span>
+        </div>
+      </div>
+      <div class="hero-img reveal d1">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=70" alt="Shelves full of books in a bookshop" fetchpriority="high">
+        <div class="hero-badge"><b>Books &amp; Stationery</b><span>School curriculum &amp; more</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="container stats">
+      <div class="stat reveal"><b><span class="count" data-target="9">0</span></b><span>Product Categories</span></div>
+      <div class="stat reveal d1"><b><span class="count" data-target="7">0</span></b><span>Days Open Every Week</span></div>
+      <div class="stat reveal d2"><b><span class="count" data-target="13">0</span></b><span>Hours Open on Mondays</span></div>
+    </div>
+  </div>
+
+  <section id="categories">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What We Stock</p>
+        <h2>Everything a student needs</h2>
+        <p>From the first page of the school year to the last gift on the list — one friendly shop, everything in its place.</p>
+      </div>
+      <div class="cats">
+        <article class="cat reveal">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=70" alt="Stack of books" loading="lazy">
+          <div class="cat-body"><h3>Books &amp; School Curriculum</h3><p>School books and curriculum titles for students of all classes — the core of the shop.</p></div>
+        </article>
+        <article class="cat reveal d1">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=70" alt="Open books and stationery" loading="lazy">
+          <div class="cat-body"><h3>Student Stationery</h3><p>Notebooks, pens, pencils and everyday stationery supplies for school and college.</p></div>
+        </article>
+        <article class="cat reveal d2">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1200&q=70" alt="Art supplies and paint brushes" loading="lazy">
+          <div class="cat-body"><h3>Art Supplies &amp; Crafts</h3><p>Art supplies, art &amp; crafts materials for school projects and young artists.</p></div>
+        </article>
+      </div>
+      <div class="cat-list">
+        <div class="chip reveal">School Uniform</div>
+        <div class="chip reveal d1">Bags &amp; Lunchboxes</div>
+        <div class="chip reveal d2">Water Bottles</div>
+        <div class="chip reveal">Gift Items</div>
+        <div class="chip reveal d1">Birthday Items</div>
+        <div class="chip reveal d2">Toys</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="container">
+      <div class="visit reveal">
+        <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=1200&q=70" alt="A reader with an open book" loading="lazy">
+        <div class="visit-body">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Find us on Satyana Road</h2>
+          <p>Saleemi Friends Book Centre, near MCB Bank, Satyana Road, Faisalabad. Call or message us on WhatsApp before you visit.</p>
+          <table class="hours">
+            <tr><td>Monday</td><td>10:00 AM – 11:00 PM</td></tr>
+            <tr><td>Tuesday – Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
+          </table>
+          <div class="visit-btns">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=Saleemi+Friends+Book+Centre%2C+Satyana+Road%2C+Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn" href="tel:+923336506115">Call 0333 6506115</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <h3>Saleemi Friends</h3>
+        <p>Book Centre &amp; Stationery<br>Near MCB Bank, Satyana Road, Faisalabad</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+923336506115">0333 6506115</a><br>WhatsApp: <a href="https://wa.me/923336506115">Message us</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Monday: 10 AM – 11 PM<br>Tuesday – Sunday: 10 AM – 10 PM</p>
+      </div>
+    </div>
+    <p class="copy">Saleemi Friends Book Centre — Satyana Road, Faisalabad.</p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.target;let c=0;const step=Math.max(1,Math.round(t/40));const iv=setInterval(()=>{c+=step;if(c>=t){c=t;clearInterval(iv);}el.textContent=c;},30);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghousia Juice Shop — Fresh Juices, Shakes &amp; Smoothies | Susan Road, Madina Town, Faisalabad</title>
+<meta name="description" content="Ghousia Juice Shop on Main Susan Road, Madina Town, Faisalabad — fresh juices, fruit chaat, ice cream shakes, smoothies and fish burger. Free home delivery. Open 11 AM – 11:30 PM daily.">
+<style>
+:root{--green:#2f7a3d;--green-d:#1f5c2b;--orange:#f08c1e;--orange-d:#d9730d;--cream:#fdf9f0;--white:#fff;--ink:#22301f;--muted:#5f6d5b;--line:#e7e2cf}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.25}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{max-width:1140px;margin:0 auto;padding:0 22px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(253,249,240,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1140px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.4rem;font-weight:700;color:var(--green)}
+.logo span{color:var(--orange)}
+.logo small{display:block;font-family:'Segoe UI',Arial,sans-serif;font-size:.66rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--orange);transition:width .3s ease}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;box-shadow:0 6px 18px rgba(47,122,61,.3)}
+.btn:hover{background:var(--green-d);transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,122,61,.38)}
+.btn.orange{background:var(--orange);box-shadow:0 6px 18px rgba(240,140,30,.35)}
+.btn.orange:hover{background:var(--orange-d)}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green);box-shadow:none}
+.btn.ghost:hover{background:var(--green);color:#fff}
+/* hero — full-width image with overlay */
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 10s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,40,18,.15) 0%,rgba(20,40,18,.55) 60%,rgba(20,40,18,.85) 100%)}
+.hero-inner{position:relative;z-index:2;padding:60px 0 56px;width:100%}
+.hero-inner .eyebrow{color:#ffd9a0}
+.hero-inner h1{font-size:clamp(2.3rem,5vw,3.6rem);max-width:720px;margin-bottom:16px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero-inner h1 span{color:#ffd9a0;font-style:italic}
+.hero-inner p{font-size:1.08rem;color:#f2f6ef;max-width:620px;margin-bottom:26px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta .btn.ghost{color:#fff;border-color:#fff}
+.hero-cta .btn.ghost:hover{background:#fff;color:var(--green)}
+/* delivery ribbon */
+.ribbon{background:var(--orange);color:#fff;text-align:center;padding:16px 20px;font-weight:700;font-size:1.02rem;letter-spacing:.4px}
+.ribbon span{opacity:.92;font-weight:600}
+/* menu */
+section{padding:74px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
+.sec-head h2{font-size:2.1rem;color:var(--green-d);margin-bottom:12px}
+.sec-head h2::after{content:"";display:block;width:64px;height:3px;background:var(--orange);margin:16px auto 0;border-radius:2px}
+.sec-head p{color:var(--muted)}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dish{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.dish:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 18px 36px rgba(34,48,31,.15)}
+.dish img{width:100%;height:200px;object-fit:cover;transition:transform .5s ease}
+.dish:hover img{transform:scale(1.06)}
+.dish-body{padding:22px 22px 26px}
+.dish-body h3{font-size:1.2rem;color:var(--green-d);margin-bottom:6px}
+.dish-body p{font-size:.94rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--orange-d);margin-bottom:8px}
+/* fruit strip */
+.fruit{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.fruit img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.fruit-body{padding:46px 42px}
+.fruit-body h2{font-size:1.9rem;color:var(--green-d);margin-bottom:16px}
+.fruit-body p{color:var(--muted);margin-bottom:22px}
+.checks{list-style:none;margin-bottom:26px}
+.checks li{padding:8px 0 8px 34px;position:relative;font-weight:600}
+.checks li::before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+/* counters */
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.counter b{display:block;font-family:Georgia,serif;font-size:2.6rem;color:var(--orange)}
+.counter span{font-size:.9rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+/* visit */
+.visit{background:var(--green-d);color:#fff;border-radius:20px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.visit h2{font-size:1.9rem;margin-bottom:14px}
+.visit p{color:#d7e8d5;margin-bottom:8px}
+.visit address{font-style:normal;font-weight:600;line-height:1.7;margin-bottom:20px}
+.visit-btns{display:flex;gap:12px;flex-wrap:wrap}
+.visit-btns .btn.ghost{color:#fff;border-color:#fff}
+.visit-btns .btn.ghost:hover{background:#fff;color:var(--green-d)}
+.hours-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:26px;text-align:center}
+.hours-box b{display:block;font-family:Georgia,serif;font-size:1.4rem;margin-bottom:4px}
+.hours-box p{color:#d7e8d5;font-size:.93rem;margin-bottom:16px}
+footer{background:#17301a;color:#bcd2b8;padding:44px 0 26px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.foot h3{color:#fff;margin-bottom:10px;font-size:1.1rem}
+.foot p,.foot a{font-size:.93rem;color:#a9c2a4}
+.foot a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.82rem;color:#8aa583;text-align:center}
+@media(max-width:860px){
+.menu{grid-template-columns:repeat(2,1fr)}
+.fruit{grid-template-columns:1fr}
+.visit{grid-template-columns:1fr;padding:34px 26px}
+.counters{grid-template-columns:1fr;gap:26px}
+.hero{min-height:480px}
+.nav-links{display:none}
+}
+@media(max-width:540px){.menu{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#">Ghousia <span>Juice Shop</span><small>Juices &middot; Shakes &middot; Smoothies</small></a>
+    <nav class="nav-links">
+      <a href="#menu">Our Menu</a>
+      <a href="#fresh">Fresh &amp; Daily</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn" href="https://wa.me/923008294211">Order on WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1600&q=70" alt="Fresh orange juice in a glass" fetchpriority="high">
+    <div class="hero-inner container">
+      <p class="eyebrow reveal">Main Susan Road &middot; Madina Town</p>
+      <h1 class="reveal d1">Fresh juice, real fruit — <span>made while you wait.</span></h1>
+      <p class="reveal d2">Ghousia Juice Shop serves fresh juices, fruit chaat, ice cream shakes and smoothies on Main Susan Road, Madina Town — open late, every day, with free home delivery.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn orange" href="tel:+923008294211">Call 0300 8294211</a>
+        <a class="btn ghost" href="#menu">See the Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ribbon">FREE HOME DELIVERY <span>&nbsp;·&nbsp; Call or WhatsApp 0300 8294211 &nbsp;·&nbsp; Open Daily 11 AM – 11:30 PM</span></div>
+
+  <section id="menu">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Our Menu</p>
+        <h2>Fresh, cold &amp; made to order</h2>
+        <p>Juices, shakes, smoothies and more — everything served fresh at Ghousia Juice Shop.</p>
+      </div>
+      <div class="menu">
+        <article class="dish reveal">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=1200&q=70" alt="Fresh fruit smoothie" loading="lazy">
+          <div class="dish-body"><span class="tag">Fresh</span><h3>Fresh Juices</h3><p>Fresh fruit juices, squeezed and served cold — the classic Ghousia favourite.</p></div>
+        </article>
+        <article class="dish reveal d1">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=1200&q=70" alt="Fruit drink with fresh fruit" loading="lazy">
+          <div class="dish-body"><span class="tag">Cool &amp; Creamy</span><h3>Ice Cream Shakes</h3><p>Thick, creamy ice cream shakes — a cool treat for Faisalabad evenings.</p></div>
+        </article>
+        <article class="dish reveal d2">
+          <img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=1200&q=70" alt="Fresh mixed fruit" loading="lazy">
+          <div class="dish-body"><span class="tag">Seasonal</span><h3>Fruit Chaat</h3><p>Fresh fruit chaat made with seasonal fruit — light, fresh and full of flavour.</p></div>
+        </article>
+        <article class="dish reveal">
+          <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=70" alt="Fresh berries and fruit" loading="lazy">
+          <div class="dish-body"><span class="tag">Healthy</span><h3>Smoothies</h3><p>Smooth, blended smoothies made with fresh fruit — a healthy pick-me-up any time of day.</p></div>
+        </article>
+        <article class="dish reveal d1">
+          <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1200&q=70" alt="Fresh juice served cold" loading="lazy">
+          <div class="dish-body"><span class="tag">Savoury</span><h3>Fish Burger</h3><p>A savoury fish burger to go with your juice — a full snack, not just a drink.</p></div>
+        </article>
+        <article class="dish reveal d2" style="background:var(--green-d);border-color:var(--green-d)">
+          <div class="dish-body" style="padding:34px 26px">
+            <span class="tag" style="color:#ffd9a0">Free Delivery</span>
+            <h3 style="color:#fff">Free Home Delivery</h3>
+            <p style="color:#d7e8d5">Enjoy your favourite juice at home. Call or message us on WhatsApp and we will deliver — free.</p>
+            <div style="margin-top:20px"><a class="btn orange" href="https://wa.me/923008294211">Order on WhatsApp</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fresh" style="padding-top:0">
+    <div class="container">
+      <div class="fruit reveal">
+        <img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=1200&q=70" alt="Fresh fruit selection" loading="lazy">
+        <div class="fruit-body">
+          <p class="eyebrow">Fresh &amp; Daily</p>
+          <h2>Why people come back</h2>
+          <ul class="checks">
+            <li>Fresh fruit, made to order</li>
+            <li>Open late — till 11:30 PM, every day</li>
+            <li>Free home delivery</li>
+            <li>On Main Susan Road, Madina Town</li>
+          </ul>
+          <a class="btn" href="tel:+923008294211">Call 0300 8294211</a>
+        </div>
+      </div>
+      <div class="counters" style="margin-top:60px">
+        <div class="counter reveal"><b><span class="count" data-target="5">0</span></b><span>Menu Categories</span></div>
+        <div class="counter reveal d1"><b><span class="count" data-target="7">0</span></b><span>Days Open Every Week</span></div>
+        <div class="counter reveal d2"><b><span class="count" data-target="12">0</span>.5</b><span>Hours Open Every Day</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="container">
+      <div class="visit reveal">
+        <div>
+          <p class="eyebrow">Visit Us</p>
+          <h2>Find us on Susan Road</h2>
+          <address>Ghousia Juice Shop,<br>Main Susan Road, Madina Town,<br>Faisalabad</address>
+          <p>Instagram: @ghosia_juice_faisalabad</p>
+          <div class="visit-btns">
+            <a class="btn orange" href="https://www.google.com/maps/search/?api=1&amp;query=Ghousia+Juice+Shop%2C+Main+Susan+Road%2C+Madina+Town%2C+Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="btn ghost" href="tel:+923008294211">Call 0300 8294211</a>
+          </div>
+        </div>
+        <div class="hours-box">
+          <b>Open Every Day</b>
+          <p>11:00 AM – 11:30 PM<br>Monday to Sunday</p>
+          <a class="btn orange" href="https://wa.me/923008294211">Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <h3>Ghousia Juice Shop</h3>
+        <p>Juices · Shakes · Smoothies<br>Main Susan Road, Madina Town, Faisalabad</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+923008294211">0300 8294211</a><br>WhatsApp: <a href="https://wa.me/923008294211">Order now</a><br>Instagram: @ghosia_juice_faisalabad</p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Every day: 11 AM – 11:30 PM<br>Free home delivery</p>
+      </div>
+    </div>
+    <p class="copy">Ghousia Juice Shop — Main Susan Road, Madina Town, Faisalabad.</p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.target;let c=0;const step=Math.max(1,Math.round(t/40));const iv=setInterval(()=>{c+=step;if(c>=t){c=t;clearInterval(iv);}el.textContent=c;},30);cio.unobserve(el);})},{threshold:.5});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>

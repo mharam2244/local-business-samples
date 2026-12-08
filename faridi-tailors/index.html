@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faridi Tailors — Bespoke Tailoring Since 1980 | Gulistan Colony, Faisalabad</title>
+<meta name="description" content="Faridi Tailors — custom men's suits, ladies' dresses and bespoke tailoring in Gulistan Colony, Faisalabad. Serving customers since 1980. Open daily 8 AM – 10 PM.">
+<style>
+  :root{
+    --ink:#14161f; --navy:#1b2236; --navy2:#232c47; --gold:#c9a24b; --gold-soft:#e6c98a;
+    --cream:#f7f3ea; --paper:#fffdf7; --muted:#6b6f7d; --line:#e4ddcb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65}
+  h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+  .sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--ink);color:#cfd2dc;font-family:'Segoe UI',Arial,sans-serif;font-size:.82rem;letter-spacing:.06em}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{color:var(--gold-soft)}
+  .topbar a:hover{color:#fff}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .brand{font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+  .brand b{color:var(--gold)}
+  .brand small{display:block;font-family:'Segoe UI',Arial,sans-serif;font-size:.62rem;letter-spacing:.34em;color:var(--muted);text-transform:uppercase;margin-top:2px}
+  nav{display:flex;gap:26px;font-family:'Segoe UI',Arial,sans-serif;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
+  nav a{padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+  nav a:hover{color:var(--gold);border-color:var(--gold)}
+  .btn{display:inline-block;background:var(--navy);color:#fff;font-family:'Segoe UI',Arial,sans-serif;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;padding:12px 26px;border-radius:2px;transition:.3s;border:1px solid var(--navy)}
+  .btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,162,75,.35)}
+  .btn.gold{background:var(--gold);border-color:var(--gold);color:#1b2236}
+  .btn.gold:hover{background:#b8933f;color:#fff}
+  .btn.ghost{background:transparent;color:var(--navy)}
+  .btn.ghost:hover{background:var(--navy);color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{background:linear-gradient(115deg,var(--navy) 0%,var(--navy2) 58%,#2c3554 100%);color:#f2efe6;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+  .eyebrow{font-family:'Segoe UI',Arial,sans-serif;font-size:.78rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold-soft)}
+  .hero h1{font-size:clamp(2.4rem,4.6vw,3.9rem);line-height:1.08;margin:18px 0 20px;font-weight:400}
+  .hero h1 em{color:var(--gold-soft);font-style:italic}
+  .hero p.lead{font-family:'Segoe UI',Arial,sans-serif;font-size:1.06rem;color:#d8d5c8;max-width:520px}
+  .hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .hero .cta .btn.ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+  .hero .cta .btn.ghost:hover{background:#fff;color:var(--navy)}
+  .hero .since{margin-top:34px;display:flex;gap:26px;font-family:'Segoe UI',Arial,sans-serif}
+  .hero .since div{border-left:2px solid var(--gold);padding-left:14px}
+  .hero .since b{display:block;font-size:1.5rem;color:#fff;font-family:Georgia,serif}
+  .hero .since span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#b9b6a8}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:520px;object-fit:cover;border-radius:3px;box-shadow:0 30px 60px rgba(0,0,0,.45);animation:heroZoom 9s ease-in-out infinite alternate}
+  @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.05)}}
+  .hero-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:3px;pointer-events:none}
+  .hero-badge{position:absolute;left:-14px;bottom:26px;background:var(--gold);color:#1b2236;font-family:'Segoe UI',Arial,sans-serif;padding:12px 20px;border-radius:2px;box-shadow:0 12px 26px rgba(0,0,0,.35);z-index:2}
+  .hero-badge b{font-size:1.35rem;font-family:Georgia,serif;display:block;line-height:1}
+  .hero-badge span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  /* ---------- sections ---------- */
+  section{padding:84px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 54px}
+  .section-head .eyebrow{color:#a07f2e}
+  .section-head h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:400;color:var(--navy);margin:14px 0 14px}
+  .section-head p{color:var(--muted);font-family:'Segoe UI',Arial,sans-serif}
+  .rule{width:64px;height:2px;background:var(--gold);margin:18px auto 0}
+
+  /* heritage strip */
+  .heritage{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .heritage .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .heritage img{width:100%;height:420px;object-fit:cover;border-radius:3px;box-shadow:0 18px 40px rgba(27,34,54,.18)}
+  .heritage h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:400;color:var(--navy);margin:12px 0 16px}
+  .heritage p{color:#4d5261;font-family:'Segoe UI',Arial,sans-serif;margin-bottom:14px}
+  .heritage .quote{border-left:3px solid var(--gold);padding:6px 0 6px 18px;font-style:italic;color:var(--navy);font-size:1.15rem;margin-top:22px}
+
+  /* services */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .service{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.35s;box-shadow:0 4px 14px rgba(27,34,54,.05)}
+  .service:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(27,34,54,.16);border-color:var(--gold)}
+  .service img{width:100%;height:220px;object-fit:cover;transition:transform .6s ease}
+  .service:hover img{transform:scale(1.06)}
+  .service .body{padding:26px 26px 30px}
+  .service .num{font-family:'Segoe UI',Arial,sans-serif;font-size:.75rem;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+  .service h3{font-size:1.35rem;font-weight:400;color:var(--navy);margin:10px 0 10px}
+  .service p{color:var(--muted);font-family:'Segoe UI',Arial,sans-serif;font-size:.95rem}
+
+  /* counters */
+  .stats{background:var(--navy);color:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+  .stat b{font-size:clamp(2.4rem,4.5vw,3.4rem);font-weight:400;color:var(--gold-soft);display:block;line-height:1.1}
+  .stat span{font-family:'Segoe UI',Arial,sans-serif;font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;color:#c6c9d4}
+
+  /* gallery strip */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gallery img{width:100%;height:260px;object-fit:cover;border-radius:3px;transition:.4s;cursor:pointer}
+  .gallery img:hover{transform:scale(1.03);box-shadow:0 16px 32px rgba(27,34,54,.22)}
+
+  /* visit */
+  .visit{background:var(--cream);border-top:1px solid var(--line)}
+  .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .visit h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:400;color:var(--navy);margin:12px 0 18px}
+  .visit p{color:#4d5261;font-family:'Segoe UI',Arial,sans-serif;margin-bottom:12px}
+  .info-row{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);font-family:'Segoe UI',Arial,sans-serif}
+  .info-row:last-of-type{border-bottom:none}
+  .info-row .icon{width:42px;height:42px;flex:0 0 42px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1.1rem}
+  .info-row b{display:block;color:var(--navy);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+  .info-row span{color:var(--muted)}
+  .info-row a{color:var(--navy);font-weight:600}
+  .info-row a:hover{color:var(--gold)}
+  .visit .cta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .hours-card{background:var(--navy);color:#f2efe6;border-radius:4px;padding:34px 32px;box-shadow:0 20px 44px rgba(27,34,54,.25)}
+  .hours-card h3{font-size:1.4rem;font-weight:400;color:var(--gold-soft);margin-bottom:6px}
+  .hours-card p{font-family:'Segoe UI',Arial,sans-serif;color:#c6c9d4;font-size:.92rem;margin-bottom:20px}
+  .hours-card table{width:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:.95rem;border-collapse:collapse}
+  .hours-card td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .hours-card td:last-child{text-align:right;color:var(--gold-soft)}
+  .hours-card tr:last-child td{border-bottom:none}
+  .open-now{display:inline-block;margin-top:20px;background:rgba(201,162,75,.16);border:1px solid var(--gold);color:var(--gold-soft);font-family:'Segoe UI',Arial,sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:20px}
+
+  footer{background:var(--ink);color:#9aa0b0;font-family:'Segoe UI',Arial,sans-serif;font-size:.88rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+  footer b{color:#e8e6dc;letter-spacing:.12em;text-transform:uppercase}
+  footer a{color:var(--gold-soft)}
+  .fine{font-size:.78rem;color:#7c8194}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;padding-top:52px;padding-bottom:52px}
+    .hero-img img{height:380px}
+    .heritage .wrap,.visit .wrap{grid-template-columns:1fr;gap:36px}
+    .services-grid{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    nav{display:none}
+  }
+  @media (max-width:560px){
+    .stats .wrap{grid-template-columns:1fr;gap:28px}
+    section{padding:60px 0}
+    .gallery img{height:190px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Open Daily &nbsp;·&nbsp; 8:00 AM – 10:00 PM</span>
+    <span>Call us: <a href="tel:+923007618180">0300 7618180</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Faridi <b>Tailors</b><small>Est. 1980 · Faisalabad</small></a>
+    <nav>
+      <a href="#craft">The Craft</a>
+      <a href="#services">Services</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn" href="tel:+923007618180">Call Now</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Tailoring Since 1980</span>
+      <h1>Clothes cut with care, <em>stitched to fit you perfectly.</em></h1>
+      <p class="lead">Faridi Tailors has dressed Faisalabad for over four decades — custom men's suits, ladies' dresses and bespoke tailoring, made by hand in Gulistan Colony.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://wa.me/923007618180">Message on WhatsApp</a>
+        <a class="btn ghost" href="#services">Our Services</a>
+      </div>
+      <div class="since">
+        <div><b>1980</b><span>Established</span></div>
+        <div><b>8 AM – 10 PM</b><span>Open Daily</span></div>
+        <div><b>Gulistan Colony</b><span>Faisalabad</span></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1200&q=70" alt="A finely tailored men's suit" fetchpriority="high">
+      <div class="hero-badge"><b>Since 1980</b><span>46 Years of Craft</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="heritage" id="craft">
+  <div class="wrap">
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1200&q=70" alt="A tailor's rack of carefully made garments" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Our Heritage</span>
+      <h2>Four decades of honest tailoring</h2>
+      <p>Established in 1980, Faridi Tailors is a renowned tailor in Faisalabad. Our team of skilled artisans specialises in custom men's and ladies' clothing, ensuring each piece is tailored to perfection.</p>
+      <p>From your first measurement to the final fitting, every garment passes through careful hands — cut, stitched and finished the traditional way.</p>
+      <p class="quote">"A good suit is not bought. It is made — for one person, and one person only."</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Tailoring, done properly</h2>
+      <div class="rule"></div>
+      <p>Three crafts, one standard — a perfect fit, every time.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=70" alt="A gentleman in a tailored suit" loading="lazy">
+        <div class="body">
+          <span class="num">01 — Men</span>
+          <h3>Custom Men's Suits</h3>
+          <p>Bespoke suits for any occasion — measured, cut and stitched to your exact shape, from everyday wear to formal occasions.</p>
+        </div>
+      </article>
+      <article class="service reveal">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=70" alt="An elegant ladies' dress" loading="lazy">
+        <div class="body">
+          <span class="num">02 — Women</span>
+          <h3>Ladies' Dresses</h3>
+          <p>Ladies' dresses tailored with the same care and precision — comfortable, flattering and finished to a high standard.</p>
+        </div>
+      </article>
+      <article class="service reveal">
+        <img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1200&q=70" alt="Fine fabric ready for tailoring" loading="lazy">
+        <div class="body">
+          <span class="num">03 — Bespoke</span>
+          <h3>Bespoke Tailoring</h3>
+          <p>Bring your own fabric, or choose with us. Every piece is made to your measurements — no two garments are ever the same.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="stats" style="padding:64px 0">
+  <div class="wrap">
+    <div class="stat reveal"><b><span class="count" data-target="46">0</span></b><span>Years of Experience</span></div>
+    <div class="stat reveal"><b><span class="count" data-target="14">0</span></b><span>Hours Open Every Day</span></div>
+    <div class="stat reveal"><b><span class="count" data-target="7">0</span></b><span>Days a Week</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Workroom</span>
+      <h2>Cut, stitched &amp; pressed — by hand</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="gallery reveal">
+      <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=70" alt="Rolls of quality fabric" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70" alt="Garments hanging in a tailor's shop" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="Neatly folded stitched garments" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=800&q=70" alt="Tailoring work in progress" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Come in for a fitting</h2>
+      <p>Walk in any day of the week. Bring your fabric, or choose from what is available — we will take your measurements and guide you through the style.</p>
+      <div class="info-row">
+        <div class="icon">◈</div>
+        <div><b>Address</b><span>494, 495, Block G, Gulistan Colony 1, Faisalabad</span></div>
+      </div>
+      <div class="info-row">
+        <div class="icon">✆</div>
+        <div><b>Phone</b><a href="tel:+923007618180">0300 7618180</a></div>
+      </div>
+      <div class="info-row">
+        <div class="icon">◷</div>
+        <div><b>Hours</b><span>Monday – Sunday: 8:00 AM – 10:00 PM</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=494%2C%20495%2C%20Block%20G%2C%20Gulistan%20Colony%201%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn ghost" href="https://wa.me/923007618180">WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="hours-card reveal">
+      <h3>Opening Hours</h3>
+      <p>We are open every day of the week — including weekends.</p>
+      <table>
+        <tr><td>Monday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Tuesday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Wednesday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Thursday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Friday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Sunday</td><td>8:00 AM – 10:00 PM</td></tr>
+      </table>
+      <span class="open-now">● Open 7 Days a Week</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Faridi Tailors</b> &nbsp;·&nbsp; Est. 1980 &nbsp;·&nbsp; Gulistan Colony, Faisalabad</div>
+    <div><a href="tel:+923007618180">0300 7618180</a></div>
+  </div>
+  <div class="wrap" style="padding-top:0">
+    <span class="fine">Sample website. Photographs shown are illustrative and are not the business's own photos.</span>
+  </div>
+</footer>
+
+<script>
+  // Fade-in on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Animated counters
+  const cio = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el=e.target, target=+el.dataset.target, dur=1400, t0=performance.now();
+      const tick=(t)=>{ const p=Math.min((t-t0)/dur,1), ease=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*ease); if(p<1) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick); cio.unobserve(el);
+    });
+  },{threshold:.5});
+  document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jannat Arts Faisalabad — Stitched &amp; Unstitched Clothing | Sitara Plaza, Lal Mill Road</title>
+<meta name="description" content="Jannat Arts Faisalabad — an online clothing store at Sitara Plaza, Lal Mill Road. Stitched & unstitched lawn, linen & seasonal wear; fancy, casual, embroidered and digital printed clothes. MasterCopy & replica of clothing brands.">
+<style>
+  :root{
+    --rose:#c65d7b; --rose-deep:#a8445f; --lav:#8e6bbf; --blush:#fdf2f5; --cream:#fffafc;
+    --ink:#3d2f36; --muted:#7d6a72; --line:#f0dce2; --gold:#d9a441;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+
+  /* top ribbon */
+  .ribbon{background:linear-gradient(90deg,var(--rose),var(--lav));color:#fff;font-size:.83rem;letter-spacing:.04em}
+  .ribbon .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .ribbon a{font-weight:700;color:#fff;text-decoration:underline}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,250,252,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .brand{font-family:Georgia,serif;font-size:1.55rem;color:var(--rose-deep);letter-spacing:.06em}
+  .brand i{color:var(--lav);font-style:italic}
+  .brand small{display:block;font-family:'Segoe UI',Arial,sans-serif;font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+  nav{display:flex;gap:26px;font-size:.9rem;font-weight:600;letter-spacing:.05em}
+  nav a{padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+  nav a:hover{color:var(--rose);border-color:var(--rose)}
+  .btn{display:inline-block;background:var(--rose);color:#fff;font-size:.88rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:13px 26px;border-radius:30px;transition:.3s;border:2px solid var(--rose)}
+  .btn:hover{background:var(--rose-deep);border-color:var(--rose-deep);transform:translateY(-2px);box-shadow:0 12px 24px rgba(198,93,123,.35)}
+  .btn.lav{background:var(--lav);border-color:var(--lav)}
+  .btn.lav:hover{background:#7a55a8;border-color:#7a55a8;box-shadow:0 12px 24px rgba(142,107,191,.35)}
+  .btn.outline{background:transparent;color:var(--rose-deep)}
+  .btn.outline:hover{background:var(--rose);color:#fff}
+
+  /* hero — soft gradient with floating image card */
+  .hero{background:linear-gradient(135deg,#fdeef2 0%,#f6ecfb 55%,#fdf2f5 100%);overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding-top:70px;padding-bottom:70px}
+  .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+  .hero h1{font-size:clamp(2.3rem,4.6vw,3.7rem);line-height:1.12;margin:16px 0 18px;font-weight:400;color:#4a2c38}
+  .hero h1 em{color:var(--rose);font-style:italic}
+  .hero p.lead{color:var(--muted);font-size:1.05rem;max-width:520px}
+  .hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .hero .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .hero .tags span{background:#fff;border:1px solid var(--line);color:var(--rose-deep);font-size:.8rem;font-weight:700;padding:7px 15px;border-radius:20px;box-shadow:0 3px 10px rgba(198,93,123,.08)}
+  .hero-img{position:relative}
+  .hero-img img.main{width:100%;height:500px;object-fit:cover;border-radius:200px 200px 18px 18px;box-shadow:0 30px 60px rgba(168,68,95,.25);animation:floaty 7s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .hero-img .mini{position:absolute;left:-24px;bottom:34px;width:168px;height:200px;object-fit:cover;border-radius:14px;border:5px solid #fff;box-shadow:0 18px 36px rgba(60,30,45,.3);animation:floaty 8s ease-in-out infinite reverse}
+  .hero-img .badge{position:absolute;right:-8px;top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:0 14px 30px rgba(60,30,45,.16);text-align:center}
+  .hero-img .badge b{display:block;font-family:Georgia,serif;font-size:1.3rem;color:var(--rose-deep)}
+  .hero-img .badge span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  section{padding:80px 0}
+  .head{text-align:center;max-width:660px;margin:0 auto 50px}
+  .head .kicker{color:var(--rose);font-size:.78rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase}
+  .head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);color:#4a2c38;margin:12px 0 12px;font-weight:400}
+  .head p{color:var(--muted)}
+  .head .flourish{font-family:Georgia,serif;color:var(--gold);font-size:1.4rem;letter-spacing:.4em;margin-top:14px}
+
+  /* collection grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.4s;box-shadow:0 4px 16px rgba(168,68,95,.06)}
+  .tile:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 24px 48px rgba(168,68,95,.18);border-color:#eec3cf}
+  .tile img{width:100%;height:230px;object-fit:cover;transition:transform .7s ease}
+  .tile:hover img{transform:scale(1.07)}
+  .tile .body{padding:24px 26px 28px;text-align:center}
+  .tile .cat{font-size:.72rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--lav)}
+  .tile h3{font-size:1.3rem;color:#4a2c38;margin:8px 0 8px;font-weight:400}
+  .tile p{color:var(--muted);font-size:.94rem}
+
+  /* about band */
+  .about{background:var(--blush);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  .about img{width:100%;height:420px;object-fit:cover;border-radius:18px;box-shadow:0 20px 44px rgba(168,68,95,.18)}
+  .about h2{font-size:clamp(1.8rem,3vw,2.4rem);color:#4a2c38;margin:12px 0 16px;font-weight:400}
+  .about p{color:var(--muted);margin-bottom:14px}
+  .about .note{background:#fff;border-left:4px solid var(--lav);border-radius:0 12px 12px 0;padding:16px 20px;font-size:.95rem;color:#5b4750;box-shadow:0 6px 18px rgba(142,107,191,.1)}
+  .about .note b{color:var(--rose-deep)}
+
+  /* counters */
+  .stats{background:linear-gradient(120deg,var(--rose),var(--lav));color:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+  .stat b{font-family:Georgia,serif;font-size:clamp(2.4rem,4.5vw,3.4rem);display:block;line-height:1.1}
+  .stat span{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+
+  /* shop strip */
+  .shop-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .shop-strip img{width:100%;height:240px;object-fit:cover;border-radius:16px;transition:.4s}
+  .shop-strip img:hover{transform:scale(1.04) rotate(.5deg);box-shadow:0 16px 32px rgba(168,68,95,.22)}
+
+  /* visit */
+  .visit{background:var(--blush);border-top:1px solid var(--line)}
+  .visit .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:start}
+  .visit h2{font-size:clamp(1.8rem,3vw,2.4rem);color:#4a2c38;margin:12px 0 16px;font-weight:400}
+  .visit p{color:var(--muted);margin-bottom:12px}
+  .info{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+  .info:last-of-type{border-bottom:none}
+  .info .ic{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:#fff;border:1px solid #eec3cf;color:var(--rose);display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+  .info b{display:block;color:#4a2c38;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+  .info span{color:var(--muted)}
+  .info a{color:var(--rose-deep);font-weight:700}
+  .info a:hover{color:var(--lav)}
+  .visit .cta{margin-top:24px;display:flex;gap:14px;flex-wrap:wrap}
+  .order-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px 30px;box-shadow:0 18px 40px rgba(168,68,95,.12)}
+  .order-card h3{color:#4a2c38;font-size:1.4rem;margin-bottom:6px}
+  .order-card p{color:var(--muted);font-size:.94rem;margin-bottom:20px}
+  .order-card ol{list-style:none;counter-reset:step}
+  .order-card li{counter-increment:step;padding:12px 0 12px 52px;position:relative;border-bottom:1px dashed var(--line);font-size:.96rem}
+  .order-card li:last-child{border-bottom:none}
+  .order-card li::before{content:counter(step);position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--rose);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+  .order-card li:nth-child(2)::before{background:var(--lav)}
+  .order-card li:nth-child(3)::before{background:var(--gold)}
+  .order-card .btn{margin-top:22px;width:100%;text-align:center}
+
+  footer{background:#3d2b33;color:#cbb9c1;font-size:.88rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+  footer b{color:#fff;letter-spacing:.06em}
+  footer a{color:#f0c9d6}
+  .fine{font-size:.78rem;color:#9c8590}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;padding-top:52px;padding-bottom:52px}
+    .hero-img img.main{height:400px}
+    .hero-img .mini{display:none}
+    .grid{grid-template-columns:1fr}
+    .shop-strip{grid-template-columns:repeat(2,1fr)}
+    .about .wrap,.visit .wrap{grid-template-columns:1fr;gap:36px}
+    nav{display:none}
+  }
+  @media (max-width:560px){
+    .stats .wrap{grid-template-columns:1fr;gap:28px}
+    section{padding:58px 0}
+    .shop-strip img{height:180px}
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span>Stitched &amp; Unstitched Clothing · Online Clothing Store</span>
+    <span>Call us: <a href="tel:+923247733229">0324 7733229</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Jannat <i>Arts</i><small>Faisalabad · Clothing Store</small></a>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn" href="tel:+923247733229">Call Now</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Faisalabad · Sitara Plaza</span>
+      <h1>Beautiful clothes, <em>stitched &amp; unstitched,</em> for every season.</h1>
+      <p class="lead">Jannat Arts Faisalabad is an online clothing store — lawn, linen and seasonal wear in fancy, casual, embroidered and digital printed styles, including MasterCopy &amp; replica of clothing brands.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/923247733229">Order on WhatsApp</a>
+        <a class="btn outline" href="#collection">Browse Collection</a>
+      </div>
+      <div class="tags">
+        <span>Stitched</span><span>Unstitched</span><span>Lawn</span><span>Linen</span><span>Embroidered</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img class="main" src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1200&q=70" alt="A beautiful clothing collection on display" fetchpriority="high">
+      <img class="mini" src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=70" alt="A lady wearing an elegant dress" loading="lazy">
+      <div class="badge"><b>Shop 35</b><span>Sitara Plaza</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">Our Collection</span>
+      <h2>Something for every wardrobe</h2>
+      <div class="flourish">✦ ✦ ✦</div>
+      <p>Stitched and unstitched pieces in soft lawn, warm linen and seasonal fabrics — fancy, casual, embroidered and digital printed.</p>
+    </div>
+    <div class="grid">
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=70" alt="Neatly folded colourful clothing" loading="lazy">
+        <div class="body">
+          <span class="cat">Stitched &amp; Unstitched</span>
+          <h3>Lawn Collection</h3>
+          <p>Soft, breathable lawn in stitched and unstitched cuts — ready to wear or ready to stitch your way.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=70" alt="An elegant fancy dress" loading="lazy">
+        <div class="body">
+          <span class="cat">Fancy Wear</span>
+          <h3>Fancy &amp; Embroidered</h3>
+          <p>Fancy and embroidered pieces for occasions — detailed work and graceful designs.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=70" alt="Casual everyday fashion" loading="lazy">
+        <div class="body">
+          <span class="cat">Everyday Wear</span>
+          <h3>Casual &amp; Digital Print</h3>
+          <p>Casual and digital printed clothes for everyday comfort — fresh prints and easy styles.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=70" alt="Seasonal fashion" loading="lazy">
+        <div class="body">
+          <span class="cat">Seasonal Wear</span>
+          <h3>Linen &amp; Seasonal</h3>
+          <p>Linen and seasonal wear for changing weather — comfortable fabrics for every season.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=70" alt="A lady shopping for clothes" loading="lazy">
+        <div class="body">
+          <span class="cat">Shop Online</span>
+          <h3>Order From Anywhere</h3>
+          <p>As an online clothing store, you can browse and order from home — message us on WhatsApp to place your order.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70" alt="Shopping for new clothes" loading="lazy">
+        <div class="body">
+          <span class="cat">Visit the Shop</span>
+          <h3>See It in Person</h3>
+          <p>Visit our shop on the first floor of Sitara Plaza, Lal Mill Road, to see the collection up close.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=70" alt="Inside a clothing store" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">About Jannat Arts</span>
+      <h2>Clothing for every woman, every season</h2>
+      <p>Jannat Arts Faisalabad is an online clothing store based at Sitara Plaza on Lal Mill Road. Our collection covers both stitched and unstitched lawn, linen and other seasonal wear — with a wide range of fancy, casual, embroidered and digital printed clothes.</p>
+      <p>Whether you want a ready-to-wear dress or fabric to stitch yourself, you will find it here.</p>
+      <div class="note"><b>MasterCopy &amp; Replica:</b> we sell MasterCopy &amp; replica of all clothing brands — as described by the store itself.</div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" style="padding:62px 0">
+  <div class="wrap">
+    <div class="stat reveal"><b><span class="count" data-target="7">0</span></b><span>Collection Styles</span></div>
+    <div class="stat reveal"><b><span class="count" data-target="2">0</span></b><span>Stitched &amp; Unstitched</span></div>
+    <div class="stat reveal"><b><span class="count" data-target="35">0</span></b><span>Shop No. — Sitara Plaza</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="kicker">In the Shop</span>
+      <h2>A look at the collection</h2>
+      <div class="flourish">✦ ✦ ✦</div>
+    </div>
+    <div class="shop-strip reveal">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="Elegant fashion" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=70" alt="Beautiful fabric" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=70" alt="Casual clothing style" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="Folded clothes ready to wear" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Find us at Sitara Plaza</h2>
+      <p>We are on the first floor of Sitara Plaza on Lal Mill Road, Faisalabad. You can also order online — just message us on WhatsApp.</p>
+      <div class="info">
+        <div class="ic">⌖</div>
+        <div><b>Address</b><span>First Floor, Shop 35, Sitara Plaza, Lal Mill Road, Faisalabad</span></div>
+      </div>
+      <div class="info">
+        <div class="ic">✆</div>
+        <div><b>Phone</b><a href="tel:+923247733229">0324 7733229</a></div>
+      </div>
+      <div class="info">
+        <div class="ic">✉</div>
+        <div><b>Order Online</b><span>Message us on WhatsApp to order from anywhere</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=First%20Floor%2C%20Shop%2035%2C%20Sitara%20Plaza%2C%20Lal%20Mill%20Road%2C%20Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn lav" href="https://wa.me/923247733229">WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="order-card reveal">
+      <h3>How to Order</h3>
+      <p>Ordering is simple — three easy steps.</p>
+      <ol>
+        <li><b>Message us on WhatsApp</b> — tell us what you are looking for.</li>
+        <li><b>Choose your style</b> — stitched or unstitched, lawn, linen or seasonal.</li>
+        <li><b>Place your order</b> — or visit Shop 35, Sitara Plaza, to see it in person.</li>
+      </ol>
+      <a class="btn" href="https://wa.me/923247733229">Order on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Jannat Arts Faisalabad</b> &nbsp;·&nbsp; Sitara Plaza, Lal Mill Road, Faisalabad</div>
+    <div><a href="tel:+923247733229">0324 7733229</a></div>
+  </div>
+  <div class="wrap" style="padding-top:0">
+    <span class="fine">Sample website. Photographs shown are illustrative and are not the business's own photos.</span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  const cio = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el=e.target, target=+el.dataset.target, dur=1400, t0=performance.now();
+      const tick=(t)=>{ const p=Math.min((t-t0)/dur,1), ease=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*ease); if(p<1) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick); cio.unobserve(el);
+    });
+  },{threshold:.5});
+  document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
