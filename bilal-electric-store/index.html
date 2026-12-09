@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bilal Electric Store — Sargodha Road, Lasani Town, Faisalabad</title>
+<meta name="description" content="Bilal Electric Store — electrical products store on Sargodha Road, Lasani Pully, Lasani Town, Faisalabad. Open 9 AM to 9 PM daily except Friday. Call 0300 7284874.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#0d1117;--dark2:#151b24;--panel:#1a212c;--yellow:#ffd60a;--yellow2:#ffe45c;--blue:#2f6fb2;--cream:#f4f5f6;--ink:#1c222b;--muted:#5a6470;--line:#e2e6ea;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Archivo',sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(255,214,10,.55)}70%{box-shadow:0 0 0 16px rgba(255,214,10,0)}100%{box-shadow:0 0 0 0 rgba(255,214,10,0)}}
+/* top bar */
+.topbar{background:var(--yellow);color:var(--dark);font-size:.86rem;font-weight:600}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar a{font-weight:800;text-decoration:underline}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:var(--dark);border-bottom:3px solid var(--yellow)}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:13px;padding-bottom:13px}
+.brand{font-family:'Archivo',sans-serif;font-weight:900;font-size:1.3rem;color:#fff;text-transform:uppercase;letter-spacing:.02em}
+.brand span{color:var(--yellow)}
+nav.links{display:flex;gap:26px;font-weight:600;font-size:.92rem}
+nav.links a{color:#d6dde6;position:relative;padding:4px 0}
+nav.links a:hover{color:var(--yellow)}
+.callpill{background:var(--yellow);color:var(--dark);padding:10px 18px;border-radius:8px;font-weight:800;font-size:.9rem;transition:transform .25s,background .25s;animation:pulse-ring 2.6s infinite}
+.callpill:hover{transform:translateY(-2px);background:var(--yellow2)}
+/* hero */
+.hero{background:var(--dark);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch}
+.hero-copy{padding:84px 44px 84px 0;display:flex;flex-direction:column;justify-content:center}
+.hero-copy .tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:18px;animation:fadeUp .8s ease both}
+.hero-copy .tag::before{content:"";width:26px;height:3px;background:var(--yellow);display:inline-block}
+.hero-copy h1{color:#fff;font-size:clamp(2.5rem,5.4vw,4.1rem);text-transform:uppercase;animation:fadeUp .8s .12s ease both}
+.hero-copy h1 em{color:var(--yellow);font-style:normal}
+.hero-copy p{color:#c3ccd7;margin:20px 0 30px;font-size:1.1rem;max-width:520px;animation:fadeUp .8s .24s ease both}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .8s .36s ease both}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font-weight:800;transition:transform .25s,background .25s,color .25s}
+.btn-yellow{background:var(--yellow);color:var(--dark)}
+.btn-yellow:hover{background:var(--yellow2);transform:translateY(-3px)}
+.btn-ghost{border:2px solid #fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--dark);transform:translateY(-3px)}
+.hero-photo{position:relative;min-height:420px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0%,transparent 22%)}
+.hours-chip{position:absolute;right:20px;bottom:20px;z-index:2;background:var(--yellow);color:var(--dark);border-radius:10px;padding:14px 18px;font-weight:800;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.hours-chip span{display:block;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+/* trust strip */
+.trust{background:var(--dark2);color:#fff;border-top:1px solid #262f3c}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:26px;padding-bottom:26px;text-align:center}
+.trust .num{font-family:'Archivo',sans-serif;font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:900;color:var(--yellow)}
+.trust .lbl{font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;color:#aeb8c4;margin-top:2px}
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:640px;margin:0 auto 48px;text-align:center}
+.sec-head .kicker{color:var(--blue);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:10px 0 12px;text-transform:uppercase}
+.sec-head p{color:var(--muted)}
+/* category tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tile{border-radius:16px;overflow:hidden;position:relative;min-height:380px;display:flex;align-items:flex-end;background:var(--dark);box-shadow:0 16px 38px rgba(13,17,23,.18);transition:transform .35s}
+.tile:hover{transform:translateY(-8px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform .6s ease,opacity .3s}
+.tile:hover img{transform:scale(1.07);opacity:1}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,17,23,.05) 35%,rgba(13,17,23,.9))}
+.tile .txt{position:relative;z-index:2;color:#fff;padding:28px}
+.tile .n{font-family:'Archivo',sans-serif;font-weight:900;color:var(--yellow);font-size:.85rem;letter-spacing:.14em}
+.tile h3{color:#fff;font-size:1.5rem;text-transform:uppercase;margin:6px 0 8px}
+.tile p{color:#d3dae2;font-size:.94rem}
+.tile .go{display:inline-block;margin-top:14px;font-weight:800;color:var(--yellow);font-size:.9rem}
+.tile .go::after{content:" \2192";transition:margin-left .25s}
+.tile:hover .go::after{margin-left:6px}
+/* why strip */
+.why{background:var(--dark);color:#fff}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#aeb8c4}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-card{background:var(--panel);border:1px solid #2a3442;border-top:4px solid var(--yellow);border-radius:14px;padding:32px 26px;transition:transform .3s,border-color .3s}
+.why-card:hover{transform:translateY(-6px);border-top-color:var(--blue)}
+.why-card .ic{font-size:2rem;margin-bottom:14px}
+.why-card h3{color:#fff;font-size:1.25rem;margin-bottom:10px;text-transform:uppercase}
+.why-card p{color:#aeb8c4;font-size:.95rem}
+/* hours + visit */
+.hours-visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.hours-card{background:var(--dark);color:#fff;border-radius:18px;padding:36px 32px;box-shadow:0 20px 44px rgba(13,17,23,.2)}
+.hours-card h2{color:#fff;font-size:1.6rem;text-transform:uppercase;margin-bottom:6px}
+.hours-card>p{color:#aeb8c4;margin-bottom:22px}
+.hours-card table{width:100%;border-collapse:collapse}
+.hours-card td{padding:13px 2px;border-bottom:1px solid #2a3442;font-size:.97rem}
+.hours-card tr:last-child td{border-bottom:none}
+.hours-card td:last-child{text-align:right;font-weight:800;color:var(--yellow)}
+.hours-card .closed{color:#ff9a8a}
+.visit h2{font-size:clamp(1.8rem,3.2vw,2.4rem);text-transform:uppercase;margin-bottom:14px}
+.visit p{color:var(--muted);margin-bottom:20px}
+.info-row{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+.info-row .ic{flex:0 0 46px;height:46px;border-radius:10px;background:#fff7cc;display:flex;align-items:center;justify-content:center;font-size:1.25rem}
+.info-row b{display:block}
+.info-row span{color:var(--muted);font-size:.95rem}
+.visit-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-dark:hover{background:var(--yellow);color:var(--dark);transform:translateY(-3px)}
+.btn-out{border:2px solid var(--dark);color:var(--dark)}
+.btn-out:hover{background:var(--dark);color:#fff;transform:translateY(-3px)}
+/* footer */
+footer{background:var(--dark);color:#8b98a8;padding:44px 0 30px}
+footer .wrap{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+footer h4{color:#fff;font-family:'Archivo',sans-serif;font-size:1.15rem;margin-bottom:10px;text-transform:uppercase}
+footer p,footer a{font-size:.92rem}
+footer a{color:var(--yellow)}
+footer a:hover{color:#fff}
+.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid #262f3c;font-size:.8rem;color:#6b7887}
+@media(max-width:860px){
+  nav.links{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-copy{padding:60px 0}
+  .hero-photo{min-height:300px}
+  .trust .wrap{grid-template-columns:repeat(2,1fr);gap:28px 12px}
+  .tiles{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .hours-visit{grid-template-columns:1fr}
+  section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>Electrical Products &middot; Sargodha Road, Lasani Town, Faisalabad</span>
+    <span>Call us: <a href="tel:+923007284874">0300 7284874</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#">Bilal <span>Electric</span> Store</a>
+    <nav class="links">
+      <a href="#products">Products</a>
+      <a href="#why">Why Us</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="callpill" href="tel:+923007284874">&#9889; 0300 7284874</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="tag">Electrical Products Store</span>
+      <h1>Power up your home. <em>We have the parts.</em></h1>
+      <p>Bilal Electric Store on Sargodha Road, Lasani Pully &mdash; a wide range of electrical products for your home, shop and workshop. Walk in, ask us, and take what you need today.</p>
+      <div class="hero-cta">
+        <a class="btn btn-yellow" href="tel:+923007284874">Call 0300 7284874</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bilal+Electric+Store+Sargodha+Rd+Lasani+Pully+Lasani+Town+Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1400&q=80&auto=format&fit=crop" alt="Electrician working on an electrical panel" loading="eager">
+      <div class="hours-chip"><span>Open today</span>9:00 AM &ndash; 9:00 PM</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="reveal"><div class="num"><span class="count" data-target="12">0</span></div><div class="lbl">Hours open daily</div></div>
+    <div class="reveal"><div class="num"><span class="count" data-target="6">0</span></div><div class="lbl">Days open a week</div></div>
+    <div class="reveal"><div class="num"><span class="count" data-target="3">0</span></div><div class="lbl">Product ranges</div></div>
+    <div class="reveal"><div class="num"><span class="count" data-target="1">0</span></div><div class="lbl">Store on Sargodha Road</div></div>
+  </div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">What We Stock</span>
+      <h2>Electrical products, ready to go</h2>
+      <p>From wiring to lighting &mdash; the everyday electrical items every home and shop needs, available in store.</p>
+    </div>
+    <div class="tiles">
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1200&q=80&auto=format&fit=crop" alt="Electrical wiring and panels" loading="lazy">
+        <div class="txt"><span class="n">RANGE 01</span><h3>Wires &amp; Cables</h3><p>Wiring and cables for home and shop installations &mdash; ask in store for the size you need.</p><span class="go">Ask in store</span></div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1200&q=80&auto=format&fit=crop" alt="Electrician fitting a switch" loading="lazy">
+        <div class="txt"><span class="n">RANGE 02</span><h3>Switches &amp; Sockets</h3><p>Switches, sockets and fittings for every room &mdash; simple, safe and ready to install.</p><span class="go">Ask in store</span></div>
+      </article>
+      <article class="tile reveal">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80&auto=format&fit=crop" alt="Light bulbs" loading="lazy">
+        <div class="txt"><span class="n">RANGE 03</span><h3>Lights &amp; Bulbs</h3><p>Lighting for homes and shops &mdash; bright, warm and energy-saving options in store.</p><span class="go">Ask in store</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Why Bilal Electric Store</span>
+      <h2>Straightforward, local, reliable</h2>
+      <p>No fuss, no waiting &mdash; just the electrical products you need, on Sargodha Road.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="ic">&#9889;</div><h3>Wide Range</h3><p>A wide range of high-quality electrical products &mdash; wiring, switches, sockets and lighting, all in one place.</p></div>
+      <div class="why-card reveal"><div class="ic">&#128205;</div><h3>Easy to Reach</h3><p>Right on Sargodha Road at Lasani Pully, Lasani Town &mdash; easy to find, easy to park, easy to visit.</p></div>
+      <div class="why-card reveal"><div class="ic">&#9742;</div><h3>Call Ahead</h3><p>Not sure what you need? Call 0300 7284874 first and we will tell you what is in stock.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap hours-visit">
+    <div class="hours-card reveal">
+      <h2>Opening Hours</h2>
+      <p>Open long hours, six days a week.</p>
+      <table>
+        <tr><td>Monday &ndash; Thursday</td><td>9:00 AM &ndash; 9:00 PM</td></tr>
+        <tr><td>Friday</td><td class="closed">Closed</td></tr>
+        <tr><td>Saturday &ndash; Sunday</td><td>9:00 AM &ndash; 9:00 PM</td></tr>
+      </table>
+    </div>
+    <div class="visit reveal">
+      <h2>Visit us on Sargodha Road</h2>
+      <p>Call ahead or just walk in. We will help you find the right electrical product for your home or shop.</p>
+      <div class="info-row"><div class="ic">&#128205;</div><div><b>Address</b><span>Sargodha Rd, Lasani Pully, Lasani Town, Block A Muslim Town, Faisalabad</span></div></div>
+      <div class="info-row"><div class="ic">&#9742;</div><div><b>Phone</b><span><a href="tel:+923007284874" style="color:var(--blue);font-weight:700">0300 7284874</a></span></div></div>
+      <div class="info-row"><div class="ic">&#9889;</div><div><b>What we do</b><span>Electrical products store</span></div></div>
+      <div class="visit-cta">
+        <a class="btn btn-dark" href="tel:+923007284874">Call the Store</a>
+        <a class="btn btn-out" href="https://www.google.com/maps/search/?api=1&amp;query=Bilal+Electric+Store+Sargodha+Rd+Lasani+Pully+Lasani+Town+Faisalabad" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>Bilal Electric Store</h4>
+      <p>Sargodha Rd, Lasani Pully, Lasani Town, Block A Muslim Town, Faisalabad</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Phone: <a href="tel:+923007284874">0300 7284874</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bilal+Electric+Store+Sargodha+Rd+Lasani+Pully+Lasani+Town+Faisalabad" target="_blank" rel="noopener">Find us on Google Maps</a></p>
+    </div>
+  </div>
+  <div class="wrap sample-note">Sample website prepared for Bilal Electric Store. Photos shown are stock photos for illustration &mdash; the live website will use the store&rsquo;s real photos.</div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const el=e.target,t=+el.dataset.target;let c=0;const step=Math.max(1,Math.round(t/40));const iv=setInterval(()=>{c+=step;if(c>=t){c=t;clearInterval(iv)}el.textContent=c},28);cio.unobserve(el)}})},{threshold:.5});
+document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
